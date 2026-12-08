@@ -1,0 +1,183 @@
+{
+  "sample_rows": 20,
+  "rows_matching_validation": 20,
+  "membership": [
+    {
+      "direction": "North→English",
+      "source": "Ano yung pangaran mo?",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "6",
+        "920"
+      ]
+    },
+    {
+      "direction": "North→English",
+      "source": "Yung mga bata gaadar sa eskwelahan.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "10"
+      ]
+    },
+    {
+      "direction": "North→English",
+      "source": "Nagbakar ako ning bagas sa saod.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "11"
+      ]
+    },
+    {
+      "direction": "North→English",
+      "source": "Galinig kami ning among baray.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "32"
+      ]
+    },
+    {
+      "direction": "North→English",
+      "source": "Nagkaon ang mga bata sa kusina.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "42"
+      ]
+    },
+    {
+      "direction": "South→English",
+      "source": "Ano an saimong ngaran?",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "6"
+      ]
+    },
+    {
+      "direction": "South→English",
+      "source": "So ama gatrabaho sa bulod.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "10"
+      ]
+    },
+    {
+      "direction": "South→English",
+      "source": "Nagbakal ako nin bagas sa saud.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "11"
+      ]
+    },
+    {
+      "direction": "South→English",
+      "source": "Galimpya kami sa halong.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "32"
+      ]
+    },
+    {
+      "direction": "South→English",
+      "source": "Nagkakaon ang mga aki sa kusina.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "42"
+      ]
+    },
+    {
+      "direction": "English→North",
+      "source": "What is your name?",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "6",
+        "920"
+      ]
+    },
+    {
+      "direction": "English→North",
+      "source": "The children are studying at school.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "10"
+      ]
+    },
+    {
+      "direction": "English→North",
+      "source": "I bought rice at the market.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "11"
+      ]
+    },
+    {
+      "direction": "English→North",
+      "source": "We are cleaning our house.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "32"
+      ]
+    },
+    {
+      "direction": "English→North",
+      "source": "The kids are eating in the kitchen.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "42"
+      ]
+    },
+    {
+      "direction": "English→South",
+      "source": "What is your name?",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "6"
+      ]
+    },
+    {
+      "direction": "English→South",
+      "source": "The children are studying at school.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "10"
+      ]
+    },
+    {
+      "direction": "English→South",
+      "source": "I bought rice at the market.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "11"
+      ]
+    },
+    {
+      "direction": "English→South",
+      "source": "We are cleaning our house.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "32"
+      ]
+    },
+    {
+      "direction": "English→South",
+      "source": "The kids are eating in the kitchen.",
+      "in_supplied_validation_split": true,
+      "source_rows": [
+        "42"
+      ]
+    }
+  ],
+  "adapter_numeric_checks": {
+    "lora_A": {
+      "tensors": 72,
+      "nonzero_tensors": 72,
+      "all_finite": true,
+      "absolute_sum": 42034.96204843889
+    },
+    "lora_B": {
+      "tensors": 72,
+      "nonzero_tensors": 72,
+      "all_finite": true,
+      "absolute_sum": 20020.849833036707
+    }
+  },
+  "scope": "Numeric sanity and file membership do not establish training provenance or translation performance."
+}

@@ -1,0 +1,107 @@
+# Catanduanes Bikol NMT capstone
+
+This project packages the group's existing NLLB LoRA adapter and original data splits, with a local web interface, API, feedback storage and reproducible evaluation code. The dataset was not reconciled with another workbook and training was not repeated.
+
+**Read `SUBMISSION_STATUS.txt` before submitting.** Files and logs being present do not establish completed model evaluation. The report distinguishes supplied training evidence, executed checks and unavailable measurements.
+
+## Contents
+
+- `train.py`, `bikol_nmt.py`: original group training/preprocessing source.
+- `adapter/`: unchanged adapter weights/config, restored official tokenizer, supplied training config.
+- `data/`: unchanged raw/cleaned corpus, grouped train/validation/test files and analyses.
+- `ml_runtime.py`: real adapter inference; no dictionary or invented-output fallback.
+- `main.py`, `static/index.html`: FastAPI translation interface and SQLite feedback.
+- `evaluate.py`: primary Southern Bikol to English baseline/adapter test comparison, latency and actual API check.
+- `audit_data.py`, `plot_loss.py`: independent split audit and plot of supplied training logs.
+- `notebooks/Appendix_C_Full_Code.ipynb`: reconstructed full code notebook, not the original training notebook.
+- `results/`: logs, audits, figure and any actual measured results.
+- `GroupName_Surnames_Capstone_Report.docx`: report using the instructor's Part B structure. Fill the cover and rename it to the required student/group naming pattern.
+
+## Windows setup
+
+Open PowerShell in the extracted project folder. Python 3.12 is recommended. No API key is required for the public base model.
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
+.\.venv\Scripts\python.exe -m pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe audit_data.py
+.\.venv\Scripts\python.exe plot_loss.py
+.\.venv\Scripts\python.exe -m pytest tests -q
+```
+
+The CPU PyTorch command is for CPU Windows. GPU machines should install the appropriate PyTorch build for their driver. `requirements-lock.txt`, when present, records the actual assembly/check environment. The historical group's package versions and hardware were not supplied.
+
+## Download and verify the base model
+
+The LoRA adapter is approximately 9.46 MB and is not a complete standalone model. The matching public NLLB base weights are approximately 2.46 GB. A slow download does not mean the adapter is being retrained.
+
+```powershell
+.\.venv\Scripts\python.exe download_base.py
+.\.venv\Scripts\python.exe check_model.py
+```
+
+The pinned base revision is `f8d333a098d19b4fd9a8b18f94170487ad3f821d`. `download_base.py` verifies the official SHA256 and stores the base under `runtime/base_model/`, which is excluded from Git. Alternatively, the Transformers cache can obtain the same revision on first inference. `BIKOL_BASE_MODEL` can point to an existing complete local copy.
+
+## Start the website and API
+
+```powershell
+.\.venv\Scripts\python.exe -m uvicorn main:app --host 127.0.0.1 --port 8000
+```
+
+Open `http://127.0.0.1:8000`. API documentation is at `http://127.0.0.1:8000/docs`. Choose English and one Bikol dialect, translate, copy the output, or report a problem. Sentences and feedback are stored locally in `runtime/feedback.sqlite3`.
+
+Request format:
+
+```json
+{"source_text":"Kumusta ka?","source_lang":"bcl_South","target_lang":"eng_Latn"}
+```
+
+The API returns status, translated text, a token-probability score, measured inference latency and a translation identifier. A model-loading error is returned as an error, not replaced by an example translation. The isolated API tests use a clearly named test double only inside `tests/`; they do not establish translation quality.
+
+## Measure final performance
+
+After fixing the evaluation protocol, run:
+
+```powershell
+.\.venv\Scripts\python.exe evaluate.py --batch-size 8
+```
+
+The script preserves the supplied 223-row test set, compares untuned and adapter conditions using identical source tags/token mapping/decoding, and writes BLEU, chrF++, TER, predictions, metric signatures and latency. Latency includes tokenization/generation/decoding but excludes loading, uses batch one, warmup and three measured repetitions. The benchmark's repeated greeting inputs and actual token counts are recorded.
+
+Interrupted inference resumes missing rows only when the recorded protocol exactly matches. A completed run is not silently overwritten. Error candidates are not confirmed errors: inspect 30–50 genuine mistakes, assign the required categories and save a reviewed log. Do not label correct sentences as errors just to reach a quota. `sample_translations_val.csv` contains 20 group-provided validation examples; those are not held-out test results or a baseline comparison.
+
+## Preserve the experimental limitations
+
+The supplied corpus has 1,492 rows, with 1,491 filled English pairs for each Bikol variant, below the required 1,500 minimum. Nineteen rows remain flagged for review. Its original cleaning strips Bikol diacritics. Source permissions and original collection dates were not provided. Confirm rights and remove real identifying information before publishing the dataset.
+
+The original code's `bcl_Latn` string is **not** an NLLB language token: it maps to unknown token ID 3. The runtime preserves this inherited proxy and plain-text `[north]` / `[south]` tags to keep the existing checkpoint's convention. This is not native pretrained support for Catanduanes Bikol. A different token strategy would be a new training experiment; it was not silently substituted here.
+
+## Notebook and report
+
+Open `notebooks/Appendix_C_Full_Code.ipynb` in Jupyter or a compatible notebook editor from the extracted project folder. It contains the complete code and reconstructs it into a separate folder. Original training is optional and disabled. No claim is made that the historical group notebook or a fresh Colab run was reproduced.
+
+Fill the report cover, review the reflection/AI disclosure, and keep unmeasured results visibly unavailable. The report must not present unit-test output, validation samples or supplied training losses as a measured test-set comparison.
+
+## Repository and LMS submission
+
+1. Create a GitHub/GitLab repository on your account. Use a visibility/access setting your instructor can open.
+2. Upload the project contents, including subfolders. Do not upload `.venv/`, `runtime/`, API keys or passwords.
+3. Confirm corpus/model redistribution permission. The NLLB base has its own CC-BY-NC-4.0 terms; retain attribution. No full base weights are bundled here.
+4. Upload the adapter archive as a repository release if required and insert the actual release/repository URLs in the report.
+5. Test the repository link in a private browser window. Fill names/IDs/section/instructor/date and rename the report as instructed.
+6. Upload the report to the LMS, paste the repository link and save the confirmation screenshot.
+
+The local assembly history, if included, records only actual current assembly work. It does not replace or fabricate the group's earlier weekly commits.
+
+## Sources
+
+- NLLB model and tokenizer: https://huggingface.co/facebook/nllb-200-distilled-600M
+- NLLB documentation: https://huggingface.co/docs/transformers/model_doc/nllb
+- PEFT loading: https://huggingface.co/docs/peft/en/package_reference/peft_model
+- SacreBLEU: https://github.com/mjpost/sacrebleu
+- FastAPI testing: https://fastapi.tiangolo.com/tutorial/testing/
+- PyTorch installation: https://pytorch.org/get-started/locally/
+
+AI assistance was used for assembly, diagnostics, new application/evaluation code, notebook reconstruction and report drafting. See Section 7 and the file manifests; the group must disclose any additional tools it used.

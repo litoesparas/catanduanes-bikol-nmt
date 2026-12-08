@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "test_kind": "Real browser and actual API/SQLite, using explicit test-fixture engine. No NMT inference.",
+  "side_by_side_pass": true,
+  "language_dropdowns_pass": true,
+  "copy_pass": true,
+  "feedback_pass": true,
+  "stale_output_cleared": true,
+  "model_inference_tested": false
+}

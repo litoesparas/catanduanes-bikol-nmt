@@ -1,0 +1,5 @@
+evidence,direction,samples,BLEU,chrF++,TER
+"Group-provided sample outputs, not newly generated; not final test results",North→English,5,67.4081503023932,74.70122947737033,21.428571428571427
+"Group-provided sample outputs, not newly generated; not final test results",South→English,5,62.185608732354304,67.29731645360351,25.0
+"Group-provided sample outputs, not newly generated; not final test results",English→North,5,62.12624316163626,76.32697608827294,29.629629629629626
+"Group-provided sample outputs, not newly generated; not final test results",English→South,5,34.00357665242293,51.95172055980185,52.0

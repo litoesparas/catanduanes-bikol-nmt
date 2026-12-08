@@ -1,0 +1,34 @@
+CURRENT EVIDENCE PACKAGE — FINAL MODEL EVALUATION DEFERRED
+
+Completed or supplied
+- Original group corpus and unchanged grouped splits: 1,492 rows, train 1,045 / validation 224 / test 223.
+- Independent exact normalized sentence leakage and partition-coverage checks passed.
+- Original LoRA adapter, configuration and 20-epoch training log are included unchanged.
+- Adapter numeric sanity checks passed: all144 tensors finite; all72LoRA B tensors nonzero. This does not prove training provenance or performance.
+- Complete matching official NLLB tokenizer restored and loading/tokenization tested.
+- FastAPI translation service, browser interface, SQLite feedback implementation.
+- Two isolated API tests and browser control/clipboard/feedback tests passed with explicit test fixtures.
+- Screenshots are watermarked UI fixture tests; they are not actual translations.
+- Loss chart generated from the supplied group log (best validation epoch17,1.3323; run ends20).
+- All20provided validation sample pairs matched the validation partition; diagnostic scores are labelled as supplied-sample diagnostics.
+- Full reconstructed source notebook and instructor-template report draft are included.
+- Cover fields are blank at the user's request.
+
+Still required for a fully evidenced final submission
+1. Download the matching 2.46GB base weights and run check_model.py.
+2. Run evaluate.py on the frozen test set to measure baseline and LoRA BLEU, chrF++ and TER.
+3. Measure actual model latency and collect a genuine API request/response.
+4. Complete30–50actual model error annotations from the generated test predictions.
+5. Replace report fields marked Not measured/Pending and rerender the final report.
+6. Fill names/IDs/section/instructor/date, review the reflection and complete the group's additional AI disclosure.
+7. Create and upload a GitHub/GitLab repository and adapter release; insert actual links and test instructor access.
+8. Confirm source redistribution permission and original training provenance. Historical group notebook/weekly commits were not supplied.
+
+Known limitations retained by explicit user choice
+- Corpus remains below the required1,500aligned-pair minimum; each English–Bikol direction has1,491filled pairs.
+- Nineteen data-quality flags remain unresolved; original diacritics stripping is retained.
+- bcl_Latn is not a native NLLB language token. The original implementation maps it to unknown ID3 plus text dialect tags; the supplied adapter convention is preserved.
+- No original training notebook, exact historical package/hardware record or multi-week commit history is fabricated.
+- Google Colab fresh-clone testing was not performed; the user has no Colab access.
+
+Read README.md for setup, model-download, evaluation and upload steps.

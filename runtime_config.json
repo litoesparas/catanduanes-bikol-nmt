@@ -1,0 +1,9 @@
+{
+  "base_model": "facebook/nllb-200-distilled-600M",
+  "base_revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+  "adapter_path": "adapter",
+  "num_beams": 1,
+  "max_new_tokens": 64,
+  "torch_threads": 4,
+  "language_mapping": "original_unk_proxy"
+}

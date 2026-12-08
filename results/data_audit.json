@@ -1,0 +1,58 @@
+{
+  "corpus_rows": 1492,
+  "complete_triples": 1490,
+  "filled_southern_english_pairs": 1491,
+  "filled_northern_english_pairs": 1491,
+  "split_counts": {
+    "train": 1045,
+    "val": 224,
+    "test": 223
+  },
+  "leakage": [
+    {
+      "columns": "english",
+      "split_a": "train",
+      "split_b": "val",
+      "shared_sentences": 0
+    },
+    {
+      "columns": "english",
+      "split_a": "train",
+      "split_b": "test",
+      "shared_sentences": 0
+    },
+    {
+      "columns": "english",
+      "split_a": "val",
+      "split_b": "test",
+      "shared_sentences": 0
+    },
+    {
+      "columns": "southern+northern",
+      "split_a": "train",
+      "split_b": "val",
+      "shared_sentences": 0
+    },
+    {
+      "columns": "southern+northern",
+      "split_a": "train",
+      "split_b": "test",
+      "shared_sentences": 0
+    },
+    {
+      "columns": "southern+northern",
+      "split_a": "val",
+      "split_b": "test",
+      "shared_sentences": 0
+    }
+  ],
+  "flagged_rows": 19,
+  "files_sha256": {
+    "data/cleaned_parallel_corpus.csv": "80f159ab2e3b1481d0ce90af0cf3f33ef6e51ff3123aa121cc53d80724205aa9",
+    "data/splits/train.csv": "200f03e0e3c9faddc83352fcc0a77b2fbc4e2ca5fbe29eaba528cd01c35da23a",
+    "data/splits/val.csv": "54203edd5bb05d44b6b8d5c5c6b3368ec2e24351ddcb6c494e9dca0dcc05db8f",
+    "data/splits/test.csv": "a0f8c5d50c2e2f39057cc095ccfcd5ef48054c974c629a915b36e093f3495e90"
+  },
+  "minimum_1500_aligned_pairs_met": false,
+  "corpus_changed": false
+}

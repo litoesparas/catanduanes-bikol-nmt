@@ -1,0 +1,20 @@
+REPOSITORY AND LMS UPLOAD — DO AFTER REVIEWING SUBMISSION_STATUS.txt
+
+1. Create/sign in to your own GitHub account, then create a new repository.
+2. Choose a project name such as catanduanes-bikol-nmt.
+3. Set access so your instructor can open it. Confirm data/model redistribution rights before public upload.
+4. Upload this folder's CONTENTS, including data/, results/, adapter/, notebooks/, static/ and tests/.
+   Do not upload only the project ZIP as the source repository. Do not include .git/, runtime/, .venv/ or credentials.
+5. The included local folder also has an actual assembly Git history. If using Git instead of browser upload:
+   git remote add origin YOUR_ACTUAL_REPOSITORY_URL
+   git push -u origin main
+   Do not replace YOUR_ACTUAL_REPOSITORY_URL with a made-up link in the report.
+6. Upload the supplied adapter ZIP as a repository release if the instructor requires a release link.
+7. Fill the real repository/release URLs and cover fields in the report. Rename it to:
+   GroupName_Surname1_Surname2_Capstone_Report.docx
+   Put members' surnames in alphabetical order, following the instructor's pattern.
+8. Review all results marked unmeasured/pending. This package deliberately has no invented final test scores.
+9. Test repository access in a private browser window and follow the LMS upload steps.
+10. Save the LMS submission confirmation screenshot.
+
+The original group's multi-week commit history was not supplied. Current assembly commits must not be presented as their historical work.
