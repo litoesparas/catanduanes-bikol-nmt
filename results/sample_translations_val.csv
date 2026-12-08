@@ -1,0 +1,21 @@
+direction,source,target,hypothesis,confidence
+North→English,Ano yung pangaran mo?,What is your name?,What is your name?,0.9720563888549805
+North→English,Yung mga bata gaadar sa eskwelahan.,The children are studying at school.,The children came from the school.,0.8635834455490112
+North→English,Nagbakar ako ning bagas sa saod.,I bought rice at the market.,I bought rice at the market.,0.9286812543869019
+North→English,Galinig kami ning among baray.,We are cleaning our house.,We are cleaning our house.,0.9636717438697815
+North→English,Nagkaon ang mga bata sa kusina.,The kids are eating in the kitchen.,The children ate in the kitchen.,0.9754247665405273
+South→English,Ano an saimong ngaran?,What is your name?,What is your name?,0.9865633845329285
+South→English,So ama gatrabaho sa bulod.,The children are studying at school.,Father works at the farm.,0.7687726616859436
+South→English,Nagbakal ako nin bagas sa saud.,I bought rice at the market.,I bought rice at the market.,0.9506080746650696
+South→English,Galimpya kami sa halong.,We are cleaning our house.,We are cleaning the house.,0.9131776094436646
+South→English,Nagkakaon ang mga aki sa kusina.,The kids are eating in the kitchen.,The children are eating in the kitchen.,0.9200428128242493
+English→North,What is your name?,Ano yung pangaran mo?,Ano ngaran mo?,0.6712246537208557
+English→North,The children are studying at school.,Yung mga bata gaadar sa eskwelahan.,Yung mga bata gaadar sa eskwelahan.,0.7364554405212402
+English→North,I bought rice at the market.,Nagbakar ako ning bagas sa saod.,Nagbakal ako ning bagas sa saod.,0.913352906703949
+English→North,We are cleaning our house.,Galinig kami ning among baray.,Naglilinig kami ning baray namo.,0.7399522662162781
+English→North,The kids are eating in the kitchen.,Nagkaon ang mga bata sa kusina.,Gakaon yung mga bata sa kusina.,0.7528256177902222
+English→South,What is your name?,Ano an saimong ngaran?,Ano an ngaran mo?,0.8373636603355408
+English→South,The children are studying at school.,So ama gatrabaho sa bulod.,Nag-aadal ang mga aki sa eskwelahan.,0.8558698892593384
+English→South,I bought rice at the market.,Nagbakal ako nin bagas sa saud.,Nagbakal ako nin bagas sa saod.,0.879193902015686
+English→South,We are cleaning our house.,Galimpya kami sa halong.,Naglilinig kami ning harong namo.,0.7056518197059631
+English→South,The kids are eating in the kitchen.,Nagkakaon ang mga aki sa kusina.,Nagkakaon an mga aki sa kusina.,0.8954634070396423

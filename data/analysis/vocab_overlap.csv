@@ -1,0 +1,6 @@
+corpus_column,compared_with,types_a,types_b,shared_types,jaccard,type_coverage_of_a,token_coverage_of_a
+northern,Northern vs Southern (this corpus),1523,1481,596,0.2475,0.3913,0.6762
+northern,Central Bikol (bcl Wikipedia),1523,33971,646,0.0185,0.4242,0.6498
+southern,Central Bikol (bcl Wikipedia),1481,33971,829,0.0239,0.5598,0.8501
+northern,Tagalog (tl Wikipedia),1523,101165,667,0.0065,0.438,0.7248
+southern,Tagalog (tl Wikipedia),1481,101165,678,0.0066,0.4578,0.7403

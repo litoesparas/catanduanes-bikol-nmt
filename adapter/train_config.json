@@ -1,0 +1,36 @@
+{
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "epochs": 20,
+  "batch_size": 16,
+  "lr": 0.0003,
+  "warmup_ratio": 0.06,
+  "seed": 42,
+  "early_stopping_patience": null,
+  "base_model": "facebook/nllb-200-distilled-600M",
+  "directions": [
+    [
+      "bcl_North",
+      "eng_Latn"
+    ],
+    [
+      "bcl_South",
+      "eng_Latn"
+    ],
+    [
+      "eng_Latn",
+      "bcl_North"
+    ],
+    [
+      "eng_Latn",
+      "bcl_South"
+    ]
+  ],
+  "best_epoch": 17,
+  "best_val_loss": 1.3323
+}

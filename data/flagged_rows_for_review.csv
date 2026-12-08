@@ -1,0 +1,20 @@
+source_row,english,southern,northern,issues
+10,The children are studying at school.,So ama gatrabaho sa bulod.,Yung mga bata gaadar sa eskwelahan.,southern: near-copy of previous row (possible misalignment)
+198,It looks like it's going to rain later.,Garo mauran atiyan.,Baging mauran aban-aban.,southern: length ratio 0.38 vs English; northern: length ratio 0.38 vs English
+398,The pharmacy closes early on Sunday.,,Agap gasirado ang botika kapag domingo.,southern: missing
+621,Please sit down.,Pakitukaw.,Mag untad ka mona.,southern: length ratio 0.33 vs English
+689,Good morning.,Marhay na aga,Madyag na aga.,southern: near-copy of previous row (possible misalignment); northern: near-copy of previous row (possible misalignment)
+698,Do you already have a spouse?,May agomkana,Mi agom ka na?,southern: length ratio 0.33 vs English
+719,Don't touch it,Dae mo hiroon,Mii mo paghiwason,northern: near-copy of previous row (possible misalignment)
+737,I'm already feeling lazy / I don't feel like it anymore,Nangalas na lamang ako,Naharang na ako,northern: length ratio 0.30 vs English
+740,That's itchy / That will make you itchy,Magatol an,Magator an,southern: length ratio 0.29 vs English; northern: length ratio 0.29 vs English
+745,Since before / A long time ago,Kang dati pa an,Kaidto pa,northern: length ratio 0.33 vs English
+756,Where exactly is that? / Which part is that?,Sain dapit ito,Siin dapit ito,southern: length ratio 0.38 vs English; northern: length ratio 0.38 vs English
+759,I won't go in / I won't go to work / school,Dae ako malaog,Mae ako maraog,southern: length ratio 0.30 vs English; northern: length ratio 0.30 vs English
+779,Why are you laughing at him/her / making fun of him/her,Ta pay guloan mo man,Ta yaparguroan mo man,northern: length ratio 0.33 vs English
+788,It's really so lazy just lying down over and over.,Kangangalas man magpay higda,Kahaharang talaga magpay higda,southern: near-copy of previous row (possible misalignment)
+1111,He/She will go to the town center.,Maadto siya sa sentro.,Nagpa sentro ako,northern: length ratio 0.38 vs English
+1129,He/She will go to the terminal.,Maadto siya sa terminal.,Mapunta sya sa terminal,northern: near-copy of previous row (possible misalignment)
+1220,He/She is at the mountain.,Yaon siya sa bukid.,Nagpanukid siya,northern: length ratio 0.33 vs English
+1421,We have milk at home.,May gatas kami sa harong.,Ikan kaming gatas sa baray,northern: near-copy of previous row (possible misalignment)
+1428,Banana is needed every day.,Kinahanglan an saging sa adlaw-adlaw.,,northern: missing

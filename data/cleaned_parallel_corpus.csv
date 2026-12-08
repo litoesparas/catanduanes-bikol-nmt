@@ -1,0 +1,1493 @@
+source_row,english,southern,northern,split,group_id
+2,Good morning,Mayad na aga,Marhay na aga.,train,0
+3,How are you?,Kamusta ka?,Kumusta ka?,test,1
+4,I am fine.,Ayos man ako,Ayos man ako.,train,2
+5,Where is your house?,Hain an harong mo?,Ahiin yung baray mo?,train,3
+6,What is your name?,Ano an saimong ngaran?,Ano yung pangaran mo?,val,4
+7,The child is playing.,So mga aki gakarawat.,Gapaninyaw yung bata,train,5
+8,The mother is cooking food.,So ina galuto ning kakanon.,Yung ina galuto ning pagkaon.,test,6
+9,The father is working in the field.,So ama gatrabaho sa burod.,Yung ama gatrabaho sa uma.,train,7
+10,The children are studying at school.,So ama gatrabaho sa bulod.,Yung mga bata gaadar sa eskwelahan.,val,8
+11,I bought rice at the market.,Nagbakal ako nin bagas sa saud.,Nagbakar ako ning bagas sa saod.,val,9
+12,The water is clean.,So tubig malinig.,Yung tubig malinig.,train,10
+13,The weather is hot.,Mainit an panahon.,Mainit ang panahon ninto.,train,11
+14,The rain is heavy at night.,So uran makusog kasubanggi.,Makusog ang uran sa gabi.,train,12
+15,The people are walking on the road.,So mga tawo galakaw ss dalan.,Yung mga taho gapanaw sa daran.,test,13
+16,The fisherman is catching fish.,Gadakop ning sila yung mangingisda.,Yung parpangisda nandadakop ning isda.,test,14
+17,The farmer is planting rice.,Yung gapaytalok gatanom ning paloy,Yung para uma gatanom ning paray.,train,15
+18,The chicken is crowing in the morning.,Yu manok gatiktilakok pag aga,Yung manok ga tilaok pagaka aga.,train,16
+19,The cat is sleeping at home.,So kuting gakatulog sa harong.,Yung kuting gakaturog sa baray.,train,17
+20,We are eating food.,Gakakan kami nin pagkaon.,Gakaon kami ning pagkaon.,train,18
+21,He or she is drinking water.,Gainom siya non tubig.,Ga inom siya ning tubig.,train,19
+22,They are helping each other.,Gatuwangan snda.,Gatarabangan ang mga pag-iriba.,train,20
+23,I want to read a book.,Gusto ko magbasa nin libro.,Gusto ko magbasa ning libro.,train,21
+24,I do not know the answer.,Dae ko alam so simbag.,Mai ako aram ang simbag.,train,22
+25,Can you help me?,Pwede mo akong tuwangan?,Pwede mo ako tabangan?,test,23
+26,Please pass the book.,Pakiabot su libro.,Pakiabot yung libro.,train,24
+27,Wait here.,Halatan mo ako uya.,Maghurat ka uya.,train,25
+28,The family is getting along at home.,Yu pamilya gaurugma sa halong.,yung pamilya gakaurogmahan.,train,26
+29,The seashore in Pandan is beautiful.,Su baybayon ning Pandan magayunon.,Magayon ang baybay sa Pandan.,train,27
+30,The students are writing on paper.,Su mga estudyante gasulat sa papel.,Yung mga estudyante gasurat sa papel.,train,28
+31,The grandmother is telling stories to the children.,So lola gaistorya sa mga kaakian.,Yung lola gaistorya sa mga bata.,train,29
+32,We are cleaning our house.,Galimpya kami sa halong.,Galinig kami ning among baray.,val,30
+33,The plants are growing in the garden.,So mga pananom gadakula sa hardin.,Ang mga tinanaman nagdakuro sa hardin.,train,31
+34,Mother is cooking fish.,Galuto ning sila si mama.,Galuto nin isda si nanay.,train,32
+35,The vendor is selling vegetables.,So paratinda gapabakal ning gulay.,Gapabakar ning utanon yung partinda.,train,33
+36,The people are preparing for the fiesta.,Ang mga tawo nag-aandam para sa piyesta.,Yung mga tao gahanda para sa pista.,train,34
+37,The boat is sailing on the sea.,Ang baroto naglalayag sa dagat.,Galayag ang bangka sa dagat.,train,35
+38,The price of rice is expensive.,Mahal ang presyo ning bagas.,Mahar yung presyo ning bagas.,train,36
+39,I am resting after working.,Nagpapahingalo ako pagkatapos magtrabaho.,Gapahingaro ako pagkatapos magtrabaho.,train,37
+40,I woke up in the morning.,Nagmata ako ning aga.,Nagmata ako ning aga.,train,38
+41,Mother prepared breakfast.,Nag-andam ning pamahaw si Nanay.,Naghanda si mama ning pamahaw.,test,39
+42,The kids are eating in the kitchen.,Nagkakaon ang mga aki sa kusina.,Nagkaon ang mga bata sa kusina.,val,40
+43,I drank hot coffee.,Nag-inom ako ning mainit na kape.,Nag-inom ako ning mainit na kape.,train,41
+44,Father cleaned the front of the house.,Nilinig ni Tatay ang atubangan ning harong.,Naglinis si tatay ning atubangan ning baray.,train,42
+45,The children are playing outside.,Nagkakawat ang mga aki sa luwas.,Yung mga bata gapaninyaw sa luwas.,test,43
+46,I helped my mother.,Nagtabang ako sa sakong nanay.,Nagtabang ako sa akong ina.,train,44
+47,My older brother bought vegetables at the market.,Nagbakal ning mga gulay ang sakong manoy sa saod.,Nagbakar si kuya ning utan sa saud.,train,45
+48,My older sister washed the clothes.,Naglaba ning mga bado ang sakong manay.,Naglaba si ate ning mga bado.,train,46
+49,The clothes are hanging outside.,Nakasampay ang mga bado sa luwas.,Yung mga bado nakasabray sa luwas.,train,47
+50,We prepared food for the visitors.,Nag-andam kami ning pagkaon para sa mga bisita.,Nag-handa kami ning pagkaon para sa bisita.,train,48
+51,The visitor arrived in the afternoon.,Nag-abot ang bisita ning hapon.,Yung bisita nag-abot ning hapon.,train,49
+52,The friends talked at home.,Nag-iristoryahan ang mga mag-aramigo sa harong.,Gaistoryahan yung mag barkada sa baray.,train,50
+53,The children laughed at the story.,Nagngirisi ang mga aki sa istorya.,Nakaguro yung mga mga bata sa istorya.,test,51
+54,I wrote a letter to my friend.,Nagsurat ako ning surat para sa sakong amigo.,Nagsurat ako ning liham para sa saakong barkada.,val,52
+55,The teacher teaches mathematics.,Nagtutukdo ning matematika ang maestra.,Yung maistro gahuno ning matematiko.,train,53
+56,The student is reviewing for the examination.,Nag-aadal ang estudyante para sa eksaminasyon.,Yung estudyante gaadar para sa eksaminasyon.,test,54
+57,The students arrived before eight o'clock.,Nag-abot ang mga estudyante bago mag-alas otso.,Nag-abot yung mga estudyante bago mag alas otso.,train,55
+58,The school closed after class.,Nagsara ang eskwelahan pagkatapos ning klase.,Nagsara yung eskwelahan pagkatapos ning klase.,train,56
+59,Father brought wood from the field.,Nagdara ning kahoy si Tatay hali sa uma.,Nagdara si tatay ning kahoy harian sa uma.,train,57
+60,The farmer harvested rice.,Nag-ani ning paroy ang parauma.,Yung para-uma nag-ani ning paray.,val,58
+61,The family raises chickens.,Nag-aataman ning mga manok ang pamilya.,Gaparok ning mga manok yung pamilya.,val,59
+62,The carabaos are eating grass.,Nagkakaon ning doot ang mga karabaw.,Yung mga karbaw nagkaon ning damo.,train,60
+63,Mother is watering the plants.,Nagbabaribi ning mga tanom si Nanay.,Nag baribhi si nanay ning mga tinanaman.,test,61
+64,The banana is already ripe.,Hinog na ang batag.,Yung saging hinog na.,val,62
+65,I bought soap and shampoo.,Nagbakal ako ning sabon buda syampu.,Nagbakar ako ning sabon buda shampoo.,train,63
+66,My older brother traveled to Virac.,Nagbiyahe ang sakong manoy pasiring sa Virac.,Nagbiyahe si kuya papuntang Virac.,test,64
+67,I paid for my purchase.,Nagbayad ako para sa sakong binakal.,Nagbayad ako ning akong pinamakar.,test,65
+68,The residents cleaned the shore.,Nilinig ning mga residente ang baybayon.,Naglimpya yung mga residente sa baybay.,train,66
+69,The barangay officials held a meeting.,Naghimo ning miting ang mga opisyales ning barangay.,Nagmiting yung mga opisyal ning barangay.,train,67
+70,The people helped their neighbors.,Nagtarabangan ang mga tawo sa saindang mga kataraid.,Tinabangan ning mga taho ang kapitbahay.,train,68
+71,There is a fiesta in our barangay.,Igwang piyesta sa samong barangay.,May pista sa among barangay.,val,69
+72,The people talked after the program.,Nag-iristoryahan ang mga tawo pagkatapos ning programa.,Naghuron yung mga taho pagkatapos ning programa.,val,70
+73,The wind is cold in the morning.,Malipot ang duros ning aga.,Malipot yung hangin kapag aga.,train,71
+74,Mother prepared an umbrella.,Nag-andam ning payong si Nanay.,Nag handa si nanay ning payong.,train,72
+75,The road is wet after the rain.,Basa ang tinampo pagkatapos ning uran.,Labo yung daran pagkatapos mag uran.,train,73
+76,The people crossed the bridge.,Nagbalyo ang mga tawo sa tulay.,Nag-agi yung mga taho sa tulay.,val,74
+77,The children are happy while playing.,Maugma ang mga aki mantang nagkakawat.,Maugma yung mga bata pag paninyaw.,val,75
+78,Father prepared food for the family.,Nag-andam ning pagkaon si Tatay para sa pamilya.,Nag handa si tatay ning pagkaon para sa pamilya.,train,76
+79,The children are eating bread.,Nagkakaon ning tinapay ang mga aki.,Nagkaon ning tinapay yung mga bata.,train,77
+80,The child drank milk.,Nag-inom ning gatas ang aki.,Nag-inom ning gatas yung mga bata.,train,78
+81,Mother brought water to the kitchen.,Nagdara ning tubig si Nanay sa kusina.,Nagdara si nanay ning tubig sa kusina.,train,79
+82,My older sister closed the door.,Sinara ning sakong manay ang pinto.,Nagsara si ate ning purtahan.,train,80
+83,I arranged the books on the shelf.,Inayos ko ang mga libro sa istante.,Nag ayos ako ning mga libro sa istante.,train,81
+84,She found the pencil on the table.,Nahanap niya ang lapis sa lamesa.,Nakuha niya ang lapis sa lamesa.,val,82
+85,Father sliced an onion.,Naggiris ning sibulyas si Tatay.,Naghiwa si tatay ning sibuyas.,val,83
+86,The food is still hot.,Mainit pa ang pagkaon.,Yung pagkaon mainit pa.,train,84
+87,Mother washed the plates.,Naghugas ning mga plato si Nanay.,Nag hugas si nanay ning mga plato.,train,85
+88,I wiped the table.,Pinahidan ko ang lamesa.,Nagpunas ako ning lamesa.,train,86
+89,My older sister swept the floor.,Nagsighid ning salog ang sakong manay.,Nagsighid si ate ning sarog.,train,87
+90,My older brother threw away the garbage.,Inapon ning sakong manoy ang basura.,Nag sabod si kuya ning basura.,test,88
+91,Our house is clean now.,Malinig na ang samong harong ngunyan.,Malinig na yung baray namo ninto.,train,89
+92,The child went to school.,Nagduman sa eskwelahan ang aki.,Nag punta yung sa eskwelahan.,train,90
+93,He or she brought a bag and a book.,Nagdara siya ning bag buda libro.,Nagdara siya ning bag buda libro.,train,91
+94,The teacher entered the classroom.,Naglaog sa klasrum ang maestra. (Use maestro if male),Nag loog yung maistro sa klasrum.,train,92
+95,The students greeted the teacher.,Nagbati ang mga estudyante sa maestra.,Igbati ning mga estudyante yung maestra.,test,93
+96,The teacher read a story.,Nagbasa ning istorya ang maestra.,Nagbasa yung maistro ning istorya.,val,94
+97,The students listened to the lesson.,Nagdangog ang mga estudyante sa leksyon.,Gadungog yung mga estudyante sa leksyon.,train,95
+98,The student raised a hand.,Nagtaas ning kamot ang estudyante.,Nag-taas ning kamot ang estudyante.,test,96
+99,He or she answered the question.,Sinimbag niya ang hapot.,Nag-simbag siya ning hingunay.,train,97
+100,The children wrote in their notebooks.,Nagsurat ang mga aki sa saindang mga notbuk.,Nag-surat yung mga bata sa papel.,train,98
+101,We studied for the examination.,Nag-adal kami para sa eksaminasyon.,Nag-adar kami para sa eksaminasyon.,train,99
+102,Mother went to the market.,Nagduman sa saod si Nanay.,Nagpunta si nanay sa saod.,train,100
+103,She bought tomatoes and onions.,Nagbakal siya ning kamatis buda sibulyas.,Nagbakar siya ning kamatis buda sibuyas.,train,101
+104,The price of meat is expensive.,Mahal ang presyo ning karne.,Mahar yung presyo ning karne.,val,102
+105,I selected good fruits.,Nagpili ako ning maray na mga prutas.,Nagpili ako ning maayos na prutas.,val,103
+106,The man paid the saleswoman.,Nagbayad ang lalaki sa tindera.,Nagbayad ang laraki sa tindera.,train,104
+107,Mother returned home.,Nag-uli na si Nanay sa harong.,Nagbarik si nanay sa baray.,train,105
+108,She brought a large basket.,Nagdara siya ning dakulang basket.,Nagdara siya ning masarig na basket.,val,106
+109,The basket was filled with vegetables.,Pano ning mga gulay ang basket.,Nabuta yung basket ning mga utan.,train,107
+110,I helped carry the purchases.,Nagtabang ako sa pagdara ning mga binakal.,Nag tabang ako pag-bitbit ning binakaran.,train,108
+111,The farmer went to the field.,Nagduman sa uma ang parauma.,Nagpunta yung para-uma sa uma.,val,109
+112,He prepared the farming tools.,Nag-andam siya ning mga gamit sa pag-uma.,Nag-handa siya ning mga gamit sa pag-uma.,val,110
+113,He brought a shovel and a sickle.,Nagdara siya ning pala buda garab.,Nagdara siya ning pala buda karit.,train,111
+114,The farmer cleaned the surroundings of the field.,Nilinig ning parauma ang palibot ning uma.,Naglimpya yung parauma sa palibot ning uma.,train,112
+115,They planted seeds.,Nagtanom sinda ning mga banhi.,Nagtinaman sila ning mga pananom.,train,113
+116,He watered the plants.,Binari niya ang mga tanom. ),Nagbaribhi siya ning mga tinaman.,test,114
+117,The plants grew after several weeks.,Nagtubo ang mga tanom pagkatapos ning pirang semana.,Nagtarubo yung mga tinaman pagkatapos ning pilang semana.,train,115
+118,The family harvested rice.,Nag-ani ning paroy ang pamilya.,Nag-ani yung pamilya ning paray.,train,116
+119,They placed the rice in a sack.,Binutang ninda ang paroy sa sako.,Igbutang nila ang paray sa sako.,train,117
+120,The children helped with the harvest.,Nagtabang ang mga aki sa pag-ani.,Nagtabang ang mga bata sa pag-ani.,test,118
+121,The fisherman went to the shore.,Nagduman sa baybayon ang parasira.,Nagpunta ang parpangisda sa baybay.,train,119
+122,He prepared the fishing net.,Nag-andam siya ning hikot.,ighanda niya yung lambat.,test,120
+123,The boat sailed before sunrise.,Naglayag ang baroto bago magsirang ang saldang.,Naghari yung bangka bago mag-aga.,train,121
+124,They caught a big fish.,Nakadakop sinda ning dakulang sira.,Nakadakop sila ning dakurong isda..,val,122
+125,They sold the fish at the market,Pinabakal ninda ang sira sa saod.,Tig pabakar nila yung isda sa saod,train,123
+126,The fisherman cleaned his boat.,Nilinig ning parasira ang saiyang baroto.,Naglimpya ang parpangisda ning kiyang bangka.,val,124
+127,He repaired the damaged net.,Hinirahay niya ang naraut na hikot.,Nag-ayos siya ning uyag na lambat.,train,125
+128,His friend helped with the repair.,Nagtabang ang saiyang amigo sa paghirahay.,Nagtabang yung kiyang barkada sa pag-ayos.,train,126
+129,They rested at the shore.,Nagpahingalo sinda sa baybayon.,Nagpahingaro sila sa baybay.,train,127
+130,They returned home in the afternoon.,Nag-uli sinda sa harong ning hapon.,Nagbarik sila sa baray pagka hapon.,train,128
+131,We went to church in the morning.,Nagsimba kami ning aga.,Nagpunta kami sa simbahan ning aga.,train,129
+132,The family prays every Sunday.,Nagpapangadyi ang pamilya kada Domingo.,Gadasar yung pamilya kada simba.,test,130
+133,The people gathered for Mass.,Nagtipon ang mga tawo para sa Misa.,Gatipon yung mga taho para sa misa,test,131
+134,The choir sang in the church.,Nagkanta ang koro sa simbahan.,Nagkanta yung choir sa simbahan.,train,132
+135,We listened to the homily.,Nagdangog kami sa sermon.,Nagdungog kami ning sermon.,train,133
+136,The volunteers helped the community.,Nagtabang ang mga boluntaryo sa komunidad.,Nagtabang yung mga boluntaryo sa komunidad.,val,134
+137,"Hold on, I forgot something upstairs.","Halat muna, may nalingawan ako sa itaas.","Hurat lang, may nalimutan ako sa taas.",test,135
+138,"Keep it down over there, the youngest is still sleeping.","Hinaan nindo diyan, nagtuturog pa ang ngohod.","Mai ka mag libok jan, gakaturog pa yung bunso.",train,136
+139,"It's just right, not too hot.","Tamang-tama lang, bako masyadong mainit.","Sakto lang, buko man sobrang init.",val,137
+140,Did they text what time they're arriving?,Nag-text na daw sinda kung anong oras sinda maabot?,Nag text naba siya kung anong oras maabot?,test,138
+141,"Just pass through here, It's faster.","Digdi na lang kamo mag-agi, mas madali.","Uya kana sana mag agi, mas madari.",train,139
+142,"I don't want that right now, it seems too sweet..","Habo ko muna kaiyan ngunyan, garo masyadong mahamis.","Dili ko muna ninyan, baging matamis.",train,140
+143,Where could my slippers be?,Hain na daw ang sakong tsinelas?,Ahin na daw yung tsinelas ko?,test,141
+144,"Let's fix that later, I'm still tired.","Atiyan na lang naton yan ayuson, pagal pa ako.","Aban-aban na sana nato ayuson yan, pagar pa ako.",test,142
+145,"Wait, that's not how I remember it.","Halat, bako man arog kaiyan ang pagkagiromdom ko.","Hurat, buko man kunyan pagkaka gilumdom ko.",train,143
+146,"They're taking so long, we've been waiting for a while now.","Ang haloy ninda, kanina pa kita naghahalat.","Kahinuray man nila, kabago pa kita ga hurat.",train,144
+147,"Go ahead, you go ahead of them.","Sige na, mag-enot ka na sa sainda.","Sige na, mainot kana sakila.",test,145
+148,We might run out if we take too long.,Basi maubusan kita kung maghaloy pa kita.,Baad mahumanan kita pag nahuray pa.,test,146
+149,"I don't have any small change left, it's all bills.","Wara na akong sinsilyo, puro na ini papel.",Mai akong barya. Buo gabos.,train,147
+150,"The water is so cold, it wakes you up.","Grabe kalipot ning tubig, makapagmata.","Ang lipot ning tubig, nakagimata.",train,148
+151,"Please open the window, it feels a bit stuffy.","Pakibukasan tabi ning bintana, medyo mainit-init.","Paki-abrihan yung bintana, medjo kulob",train,149
+152,haven't tried that yet.,Dai ko pa yan naprobaran.,Mai ko pa natitestingan yan.,train,150
+153,It felt like it drizzled earlier while I was on the road.,Garo nag-ambon kanina mantang nasa tinampo ako.,Baging ga tagisti kabago habang asa daran ako.,train,151
+154,Just call when you're getting close.,Mag-apod ka na lang kung harani ka na.,Buraan mo na sana ako pag harani na.,train,152
+155,"What a waste, that was just cooked.","Sayang man, kaluluto pa lang kaiyan.","Sayang man, kakaluto pa sana nyan.",train,153
+156,"That's enough, stop.","Tama na yan, pundo na.","Sobra na yan, tama na.",val,154
+157,Why do you guys seems so quiet today?,Nata garo ang silensyo nindo ngunyan?,Tayun ta baging tahimik kamo ninto?,train,155
+158,"Maybe next time, I still have somewhere to go.","Sa sunod na lang siguro, may dudumanan pa ako.","Sa utro na sana, ikan pa ako pupuntahan.",train,156
+159,"That's okay, it's not that bad.","Okay lang yan, bako man masyadong maraot.","Ayos sana yan, buko man sobrang lala.",train,157
+160,Did you see my umbrella yesterday?,Nahiling mo ang payong ko kasuhapon?,Natanaw mo ba yung payong ko kahapon?,train,158
+161,That can be tough when you're alone.,Masakit talaga yan kung solo ka lang.,Ang sakit paran ninyan pag ga solo ka,val,159
+162,"Take it easy, it's slippery there.","Luway-luway lang, mahalnas diyan.","Luway-luway sana, mahanlas jan.",train,160
+163,How are they doing over there anyway?,Kumusta na daw sinda duman?,Kamusta na paran sila jan?,test,161
+164,I didn't mean to do that.,Dai ko man tuyo na gibuhon ito.,Mai ko man iga sadya yan.,train,162
+165,Are we close yet? My body's getting sore.,Harani na daw kita? Nananakit na ang hawak ko.,Harani naba kita? Nangalay na ako.,test,163
+166,Just take whatever is left in the fridge.,Kuaon mo na lang kung ano ang natada sa repridyireytor.,Kuwaon mo na sana yung buhin sa ref.,train,164
+167,"Time flies so fast, it's afternoon already.","Ang rikas ning oras, hapon na tulos.","Kadinari ning ardaw, hapon na dagos.",train,165
+168,Can I borrow that for a bit?,Pwedeng makisubli muna kaiyan?,Pwede ma subri muna yan madari lang?,train,166
+169,"I'm not in the mood today, I'll leave it to you.","Wara ako sa kondisyon ngunyan, ikaw na muna ang bahala.","Mai ako gana ninto, ikaw na bahala.",train,167
+170,Where did you put the key?,Hain mo binutang ang yabi?,Siin mo binutang yung susi?,train,168
+171,It really is a bit cloudy today.,Medyo madampog talaga ngunyan.,Medjo ma agdom ninto.,train,169
+172,"Just ignore it, that's just how it is.","Pabayai na lang yan, arog talaga kaiyan.","Mai muna pansinon, kunyan talaga yan.",train,170
+173,Think it over first before you decide.,Isip-isipon mo muna bago ka magdesisyon.,Pag-isipan mo muna bago ka mag desisyon.,train,171
+174,Your things are a mess again.,Nagkakawarak na naman ang mga gamit mo.,Magulo nanaman yang gamit mo.,train,172
+175,"Alright, take care on the trip.","Sige, mag-ingat ka sa biyahe.","Sige, ingat sa byahe.",train,173
+176,Do you have a cloth or rag with you?,Igwa ka diyan ning trapo o basahan?,Ikan kabang darang pamunas?,train,174
+177,I don't know either why it turned out like that.,Dai ko man aram kung nata nagin arog kaiyan.,Mai ko man aram kung tayun naging kunyan.,test,175
+178,Let's go now before it gets dark on us.,Maghali na kita ngunyan bago pa kita abutan ning diklom.,"Mara na, baad abutan kita ning durom.",train,176
+179,The other one looks better than that.,Mas magayon hilingon ang saro kaysa kaiyan.,Mas magayun yung sado kesa jan.,train,177
+180,"I just woke up too, still sleepy.","Kamamata ko pa lang man, nagtuturog-turog pa.","Kakamata ko pa sana, pero nalado pa ako.",test,178
+181,"Don't worry anymore, that'll work out too.","Dai ka na maghadit, maaayos man yan.","Mai kana magamo, maayos man yan.",train,179
+182,There's so much work to do again.,Kadakul na naman ning trabahuhon.,Kakinadakor nanaman ning gibuon.,train,180
+183,"Just leave it there, I'll put it away.","Iwalat mo na lang diyan, ako na ang masaray.","Ihubon mo na sana yan jan, ako na ma saray.",train,181
+184,The taste feels a little off today.,Medyo iba ang namit ngunyan.,Baging iba yung timpla ninto.,train,182
+185,Rest for a bit first.,Magpahingalo ka muna.,Mag pahingaro ka muna saglit.,train,183
+186,Don't forget that later.,Dai mo yan paglingawan atiyan.,Mai muna yan limutan aban-aban.,train,184
+187,It's so hot inside here.,Grabe kainit digdi sa laog.,Kaininit man uya sa loog.,train,185
+188,I just got home from outside too.,Kaabot-abot ko pa lang man hali sa luwas.,Kakaparibod ko palang din harian sa luwas.,test,186
+189,Who opened this?,Siisay ang nagbukas kaini?,Sino nag abri ninto?,train,187
+190,"I don't want that kind, pick something else.","Habo ko ning arog kaiyan na klase, iba na lang ang pilion mo.","Dili ko ning kunyan, iba na sana.",train,188
+191,You're really good at that.,Maray ka talaga kaiyan.,Kainurag mo man jan.,test,189
+192,They're still not here up to now.,Wara pa man giraray sinda hasta ngunyan.,Hanggang ninto wara paman syempre siya.,val,190
+193,We might be late if wew take any longer.,Basi mahuri kita kung maghaloy pa kita.,Baad ma-late kita pag nag huray pa yan.,test,191
+194,Please pass the glass over there.,Pakiabot tabi ning baso diyan.,Paki-abot daw yung baso dito.,train,192
+195,"I couldn't finish that, I'm already full.","Dai ko na naubos ito, basog na ako.","Mai ko mahuhuman yan, busog na ako.",val,193
+196,It's noisy outside again.,Maribok na naman sa luwas.,Kanilibok nanaman sa luwas.,val,194
+197,Where are we going after?,Hain kita maduman pagkatapos?,Siin kita mapunta pagkatapos?,train,195
+198,It looks like it's going to rain later.,Garo mauran atiyan.,Baging mauran aban-aban.,train,196
+199,Don't rush over there.,Dai ka maghidali diyan.,Mai ka mag madari jan.,train,197
+200,Did you already buy what's needed?,Binakal mo na ang mga kaipuhan?,Nabakar mo naba yung mga kaipuhan?,test,198
+201,The breeze feels so nice right now.,Ang presko ning duros ngunyan.,Ang siram ning simoy ning hangin ninto.,train,199
+202,I don't have the energy to walk anymore.,Wara na akong kusog maglakaw.,Mai na ako kusog mag panaw.,val,200
+203,Let's do something else instead.,Iba na lang ang gibuhon naton.,Iba na sana gibuon ta.,val,201
+204,I don't know it that will fit you.,Dai ko aram kung maigo yan saimo.,Mai ko aram kung kasya saimo yan.,train,202
+205,"Change your clothes now, we're leaving.","Magribay ka na ning bado, mahali na kita.","Mag sanli kana, mahari na kita.",train,203
+206,My head still hurts a bit.,Medyo makulog pa ang payo ko.,Medjo mahapdos pa yung uro ko.,train,204
+207,Someone might see us here.,Basi may makahiling saton digdi.,Baad may makakita sa ato dituyan.,train,205
+208,That ran out so fast.,Ang rikas naubos kaito.,Ang dari man mahuman ninyan.,test,206
+209,Just pass through the back.,Sa likod na lang kamo mag-agi.,Sa tinahan kana sana mag agi.,train,207
+210,Don't force it they don't want to.,Dai mo piriton kung habo ninda.,Mai muna piliton kung dili.,val,208
+211,There are so many ants here again.,Kadakul na naman ning tanga digdi.,Kakinadakor nanaman ning habon dituyan.,test,209
+212,Just wait by the corner.,Maghalat ka na lang sa kanto.,Mag-abang kana sana sa kanto.,train,210
+213,I didn't understand what they said.,Dai ko nasabutan ang sinabi ninda.,Mai ko nasasabutan mga iga taram niya.,train,211
+214,That seems soft already.,Garo lumoy na yan.,Baga kaniyuta naman ninyan.,train,212
+215,"Put that down now, it's heavy.","Ibaba mo na yan, magabat yan.","Ibaba muna yan, magubat.",train,213
+216,You're awake already.,Nagmata ka na palan.,Nagmata kana paran.,train,214
+217,"Nothing is left, not even one.","Wara nang natada, maski saro.",Mai ng nabuhin maski sado.,val,215
+218,It's already dark on the way home.,Madiklom na pag-uli sa harong.,Kadinurom na sa daran paparibod.,train,216
+219,That can just be tomorrow.,Sa aga na lang yan.,Pwede man na sa aga na sana yan.,test,217
+220,The soup is too salty.,Masyadong maasin ang sabaw.,Kainasgad man ning sabaw na yan.,val,218
+221,I think someone knocked on the door.,Garo may nagtuktok sa pinto.,Ikan ata nag katok sa purtahan.,train,219
+222,Don't leave that open.,Dai mo yan pagbayaan na nakabukas.,Mai mo bayaan na naka abri.,train,220
+223,That looks kinda small.,Garo medyo sadit yan.,Baging kadigi man yan.,train,221
+224,"Alright, go inside ahead.","Sige, maglaog ka na muna.","Sige, mainot kana sa loog.",val,222
+225,That's hard to find nowadays.,Masakit na yan hanapon ngunyan.,Masakit hanapon nyan ninto.,val,223
+226,They fell asleep on the chair.,Nakaturug sinda sa tukawan.,Nakakaturog na paran siya sa untadan.,test,224
+227,They might get mad if they find out.,Basi maanggot sinda pag naaraman ninda.,Baad maunga pa sila pag naaraman.,train,225
+228,Add just a little more.,Dagdagan mo pa ning diit lang.,Butangan mo pa ning kadigi.,train,226
+229,I can't remember where anymore.,Dai ko na matandaan kung hain.,Mai kona magilumduman kung siin.,train,227
+230,"It's all good, nothing broke.","Okay lang, wara man nabari.","Ayos lang, mai man nauyag.",test,228
+231,I'll wash my hands first.,Maghugas muna ako ning kamot.,Mahugas muna ako ning kamot.,test,229
+232,"Your bag is so heavy, what inside this?","Ang gabat ning bag mo, ano ang laog kaini?","Kaginubat man ng bag mo, ano bang laman ninto?",train,230
+233,"Don't wait for them anymore, they might not come.","Dai mo na sinda paghalaton, basi dai na sinda mag-abot.","Mai muna huraton, baad mai na yun mag abot.",train,231
+234,What you cooked seems to need a bit more salt.,Ang niluto mo garo kaipuhan pa ning diit na asin.,Baga kurang pa asin yung niluto mo.,train,232
+235,"Sit here, there's still have an empty spot.","Tukaw ka digdi, igwa pang bakante.","Dito kana mag untad, ikan pa bakante.",train,233
+236,I saw them earlier near the store.,Nahiling ko sinda kanina harani sa tindahan.,Natanaw ko siya kabago sa tindahan.,test,234
+237,The light bulb burns out so fast.,Ang rikas mapundi ning bombilya.,Kadinari man mapundi ning ilaw.,train,235
+238,Can you come with me outside for a bit.,Pwedeng ibanan mo muna ako sa luwas?,Ibahan mo ako sa luwas madari sana,train,236
+239,There's no more water left in the jug.,Wara nang natadang tubig sa pitsel. (or galon for water jug),Mai na paran tubig sa galon,train,237
+240,"Don't worry, I won't tell anyone.","Dai ka maghadit, dai ko sasabihon maski kiisay.","Mae ka magamo, mae ko man ipanaram sa iba.",train,238
+241,My back hurts from carrying things earlier.,Makulog ang likod ko sa pagdara ning mga gamit kanina.,Mahapdos tagudtod ko sa mga igkarga ko kabago.,train,239
+242,Why did you only get here now.,Nata ngunyan ka lang nag-abot?,Tayon tad ninto ka pa sana.,val,240
+243,"Bring extra clothes, you might get wet.","Magdara ka ning sobrang bado, basi mabasa ka.","Magdara ka ning pasigurong bado,mahan malabo ka.",train,241
+244,It feels great to sleep when it's cold like this.,Ang sarap magturog pag malipot na arog kaini.,Magayon magkaturog kapag kuntong malipot.,train,242
+245,I don't know where I set my phone down.,Dai ko aram kung hain ko nabutang ang selpon ko.,Mae ko aram kung asiin ko igbutang yung cellphone ko.,train,243
+246,Are you done there? Let's go together.,Tapos ka na diyan? Sabay na kita.,Tapos kana diyan? Sabay na kita magpunta doon.,val,244
+247,Their house is actually close to here.,Harani man lang palan digdi ang harong ninda.,Yung baray nila madari lang dito.,train,245
+248,Don't touch that anymore if it's working fine.,Dai mo na yan pagkapotan kung maray man ang andar.,"Mae mo na yan pagkuptanan, ayos na yan.",train,246
+249,The signal is kinda weak inside here.,Medyo maluya ang signal digdi sa laog.,Maluya yung signal sa loog.,test,247
+250,Just give them a little so they won't feel left out.,Tawan mo na lang sinda ning diit para dai sinda magmati na napapabayaan.,Tawan mo man sila maski duwagi nganing mae nila mamati na buko silang kadabon.,train,248
+251,"The sun is so bright, its blinding.","Grabe kaliwanag ning saldang, makasula.","Kaniliwanag ning ardaw, nakabulag.",train,249
+252,Where's my change from earlier?,Hain na ang uli ko kanina?,Ahin sukli ko kabago?,val,250
+253,I think I smell something burning in the kitchen.,Garo may naaamoy akong nasusulo sa kusina.,Baga nakahangop ako ning nasunog sa kusina.,train,251
+254,"Go ahead, you used the bathroom first.","Sige na, ikaw na muna ang maggamit ning banyo.","Sige na, ikaw muna mag gamit ning banyo.",val,252
+255,These hung clothes is taking to long to dry.,Ang haloy mamara kaining mga nakasampay na bado.,Yung mga badong nakasabray mahuray madugang.,train,253
+256,I'm not sure if they 're still open right now.,Dai ako sigurado kung bukas pa sinda ngunyan.,Mae ako sigurado kung abrido na sila ninto.,train,254
+257,Please check if the stove is turn off already.,Pakihiling tabi kung nakasara na ang kalan.,Siguraduhon mo daw kung sarado na talaga yung stove.,test,255
+258,"You bought so much, are we having a visitors?","Kadakul ning binakal mo, igwa kitang bisita?","Dakor pinamakar mo, ikan kitang bisitang maabot?",train,256
+259,I'm feeling a bit lazy to cook tonight.,Medyo hugak ako magluto ngunyan na banggi.,Naburadan ako magluto ninto.,test,257
+260,Where did you buy what you were wearing?,Hain mo binakal yang sulot mo?,Siin mo man yan binakar na surot mo?,train,258
+261,"Don't walk to there, the floor is wet.","Dai ka maglakaw diyan, basa ang salog.","Mae ka dyan magpanaw, labo pa yung simento dyan.",train,259
+262,They were snoring so loud last night.,Grabe kakusog ning hagok ninda kasubanggi.,Gahuragok sila ning makusog kagabi.,train,260
+263,Just give it when you see each other tomorrow.,Itao mo na lang pag naghilingan kamo sa aga.,Itao mo nalang sa aga kapag nakita mo sila.,train,261
+264,Kids seems to grow up so fast nowadays.,Ang rikas magdaragko ning mga aki ngunyan.,Madari magtarubo ang mga bata ninto.,test,262
+265,I won't have no one with me at home later.,Wara akong kaibanan sa harong atiyan.,Mai akong kaibahan sa baray sa aban aban.,train,263
+266,This lid is hard to open its way to tight.,"Masakit buksan ining takop, masyadong higot.",Yung hantong lukdo masakit abrihan.,train,264
+267,You might forget to lock the gate again.,Basi malingawan mo na naman i-lock ang trangkahan. (or gate),Mahan malimutan mo na naman isara yung gate aban aban.,train,265
+268,Coffee tastes great when it's freshly made.,Masiram ang kape pag bagong timpla.,Masiram yung kape kapag bagong timpla.,train,266
+269,"I can't eat anymore, I'm way too full.","Dai na ako makakaon, basog-basog na ako.","Mae ko na kaya magkaon,kabinusog ko na.",val,267
+270,Please move the chair over a little bit.,Pakiisog tabi ning tukawan ning diit.,Iharayo mo ning duwagi yung untadan.,train,268
+271,There are so many mosquito when once its start's getting dark.,Kadakul ning namok pag nagpopoon nang magdiklom.,Gakadakor ang lamok kapag padurom na.,train,269
+272,Let me know once you get home.,Sabihan mo ako pag nakauli ka na sa harong.,Ipaisi mo ako kapag asa baray kana.,test,270
+273,The engines sound a bit different today.,Medyo iba ang tanog ning makina ngunyan.,Yung makina iba yung tunog ninto.,val,271
+274,"Don't buy that anymore, there still plenty at home.","Dai ka na magbakal kaiyan, kadakul pa sa harong.","Mai ka na ninyan magbakar, kadakor pa ninyan sa baray.",train,272
+275,"Your hands are cold, are you feeling chilly.","Malipot ang kamot mo, giniginaw ka?","Malipot mga kamot mo, iga karipot ka ba?",train,273
+276,"Just wait there, I'll be right back.","Maghalat ka lang diyan, mabalik tulos ako.","Huraton mo ako dito, mabarik lang ako.",train,274
+277,I haven't read their message yet.,Dai ko pa nababasa ang mensahe ninda.,Mai ko pa nabasa yung mensahe niya.,train,275
+278,"The weather is nice today, no rain.","Maray ang panahon ngunyan, warang uran.",Maayos yung panahon ninto.,train,276
+279,Please thrown this in the trash can outside,Pakiapon tabi ini sa basurahan sa luwas.,Isabod mo daw to sa basurahan sa luwas.,train,277
+280,"Let's continue this tomorrow, it's late already.","Ipadagos na lang naton ini sa aga, banggi na.","Sa aga ta na to ipadagos, sobrang gabi na.",val,278
+281,I'm still looking for my slippers.,Hinahanap ko pa ang tsinelas ko.,Igahanap ko pa yung tsinelas ko,train,279
+282,"The cement is so hot, it burns the feet.","Grabe kainit ning semento, makapaso sa bitis.","Kaininit ning simento, manunog ning siki.",train,280
+283,Did you see which way older brother went.,Nahiling mo kung sain nagduman si manoy?,Nakita mo kung siin na daran nag agi si kuya?,train,281
+284,Don't come along anymore if you are sleepy.,Dai ka na mag-iba kung nagtuturog-turog ka na.,Mai kana mag iba kung nalado kana.,train,282
+285,The dipping sauce seems to need a bit more seasoning.,Ang sawsawan garo kaipuhan pa ning diit na timpla.,Yung hantong sawsawan baga kaipuhan dagdagan ning asin.,test,283
+286,"Rinse off here, the water pressure is strong.","Digdi ka na magbanlaw, makusog ang tubig.","Uya muna barnawan, makusog yung tubig dyan.",train,284
+287,They've been waiting in the shade for a while now.,Kanina pa sinda naghahalat sa lindong.,Mahuray na silang hurat sa malimpoy.,test,285
+288,The phone drains its battery so fast.,Ang rikas malobat kaining selpon.,Madaring malowbat yung selpon.,train,286
+289,Can you hand the child a handkerchief?,Pakiabot tabi ning panyo sa aki.,Pwedeng itao mo yung panyo sa bata?,val,287
+290,I don't have any coins left in my pocket.,Wara na akong barya sa bulsa.,Mai na akong nabuhin na barya sa bulsa ko.,val,288
+291,Don't forget to turn off the faucet.,Dai mo paglingawan isara ang gripo.,Mai ko limutan isara yung gripo.,train,289
+292,It's so quiet here this noon.,Ang silensyo digdi ngunyan na udto.,Tuninong nintong udto.,train,290
+293,We might run out of fare going home.,Basi kulangon kita ning pamasahe pauli.,Baga mai makaabot yung atong pamasahe paparibod.,val,291
+294,Where are we going to put the vegetables.,Hain naton ibubutang ang mga gulay?,Siin namo to ibutang na mga utanon?,test,292
+295,"The vinegar is a bit sour/off already, use something else instead.","Medyo maalsom/pan-os na ang suka, iba na lang ang gamiton mo.","Yung suka medyo malain na ung pagka arsom,magamit na sna kita ning iba.",train,293
+296,"Go ahead, start eating ahead.","Sige na, mag-enot ka nang magkaon.","Sige na, mag inot kan magkaon.",train,294
+297,Their hand writing is hard to read.,Masakit basahon ang surat-kamot ninda.,Masakit basahon yung surat nila.,train,295
+298,They already left earlier this morning.,Naghali na sinda kanina pang aga.,Maagap sila naghari kabagong aga.,train,296
+299,"Don't bring too much home, it might just spoil.","Dai ka magdara ning masyadong dakul pauli, basi mapan-os lang.","Mai kamo magdara ning kadakor na pagkaon sa baray, mahan mapanus man sana.",train,297
+300,I didn't even notice it's already dark.,Dai ko man lang namalayan na madiklom na palan.,Mai ko lamang napansin na padurom na.,train,298
+301,Please call them from inside.,Pakiapod tabi sinda hali sa laog.,Buraan mo sila sa loog.,train,299
+302,This photo looks kinda blurry.,Garo medyo malabo ining litrato.,Malabo man tong litrato.,train,300
+303,"Take it slow going down, the stairs have a broken part.","Luway-luway lang sa pagbaba, may raot na parte ang hagyanan.","Magluway ka pag agi dyan, ikan ning uyag na parte dyan.",train,301
+304,I don't have time to fix up today.,Wara akong oras mag-ayos ngunyan.,Mai akong oras para ayuson yan.,train,302
+305,There so much mess on the floor again.,Kadakul na naman ning warak sa salog.,Malamog na naman utro sa sarog.,val,303
+306,Just wait by the tree.,Maghalat ka na lang harani sa kahoy.,Mahurat nalang ako dito sa ikan puno.,train,304
+307,I didn't hear what you said clearly.,Dai ko nadangog ning malinaw ang sinabi mo.,Mai ko nadungog ning maayos yung tinaram mo.,train,305
+308,This meat still seems kinda tough.,Garo medyo matagas pa ining karne.,Baga matugas pa tong karne.,val,306
+309,"Put the sack down now, just leave it there.","Ibaba mo na ang sako, iwalat mo na lang diyan.",Ibaba mo na jan yung sako. Pabayaan mo na yan jan.,val,307
+310,There's no viand left in the pan anymore.,Wara nang natadang panira sa kawali.,Mai na ning nabuhin na pagkaon sa kawari.,train,308
+311,"The clouds are dark, its look like a storm is coming.","Madiklom ang mga dampog, garo may maabot na bagyo.","Madurom yung panganod, baga ikan maabot na bagyo.",val,309
+312,That can be on the next day.,Pwede na yan sa sunod na aldaw.,Pwede man yan sa utro ardaw.,train,310
+313,"This coffee is so sweet, too much sugar.","Grabe kahamis kaining kape, masyadong dakul ang asukar.","Matamis tong kape, sobra sa asukar.",train,311
+314,I think someone is calling from outside.,Garo may nag-aapod sa luwas.,Baga ikan gabura sa luwas.,train,312
+315,"Don't leave that in the sun, it might melt.","Dai mo yan pagbayaan sa saldang, basi matunaw.","Mai mo yan ihubon sa ikan ardaw, mahan madugang.",test,313
+316,This looks kinda loose on you.,Garo medyo haluga ini saimo.,Baga mawaag kitaon yan saimo.,train,314
+317,"Alright, come on inside.","Sige, maglaog ka na.","Sige,marna sa loog.",train,315
+318,It's hard to find a ride at this hour.,Masakit maghanap ning sasakyan ning arog kaining oras.,Masakit makahanap ning sakayan sa kunintong oras.,train,316
+319,They might feel bad if you don't pay attention to them.,Basi magraot ang buot ninda kung dai mo sinda intindihon.,Mahan malain man sila kapag mae mo sila ig pansin.,val,317
+320,Add just a little more water.,Dagdagan mo pa ning diit na tubig.,Dagdagan mo ning duwaging tubig.,test,318
+321,I can't remember who gave it anymore.,Dai ko na matandaan kung siisay ang nagtao kaini.,Mae ko na magulumduman kung sino nag tao ninyan.,train,319
+322,"That's okay, it's easy to replace.","Okay lang yan, madali man yan ribayan.","Ayos lang yan, madari man yan palitan.",train,320
+323,"Rest for a bit first, you've been walking for a while.","Magpahingalo ka muna ning diit, kanina ka pa naglalakaw.","Pahingaro muna ning duwaging oras, kabago kapa ning panaw.",val,321
+324,This task finished so fast.,Ang rikas natapos kaining trabaho.,Madari natapos yung hantong ginuon.,train,322
+325,"Don't worry anymore, they're coming soon too.","Dai ka na maghadit, maabot na man sinda atiyan.","Mai ka magamo, madari na sila mag abot.",test,323
+326,Let's fix the rest tomorrow.,Ayuson na lang naton ang natada sa aga.,Ayuson ta na sana yan sa aga.,train,324
+327,the breeze feels so nice after the rain.,Ang presko ning duros pagkatapos ning uran.,Yung hangin magayon sa pagmati pagkatapos mag uran.,train,325
+328,Have you seen the new plants along the side yet?,Nahiling mo na ang mga bagong tanom sa gilid?,Nakita muna yung bagonng tinaman sa gilid?,test,326
+329,"Don't taste that yet, you'll burn your tongue.","Dai mo muna yan pagnami-namitan, mapapaso ang dila mo.","Mai mo muna namitan yan, mapapaso dila mo.",test,327
+330,I have nothing left to say about how fussy they are.,Wara na akong masabi sa ka-artehan ninda.,Mai nako mataram sa kaartihan niya.,train,328
+331,Don't forget to tie or clip your hair back before sleeping.,Dai mo paglingawan itali o ipiton ang buhok mo bago magturog.,Mai mo limutan mag ipit ning buhok bago mag katurog.,train,329
+332,We might get lost if there are no landmarks.,Basi mawara kita kung warang palatandaan.,Baad malaob kita pag maing palatandaan.,test,330
+333,There are so many ripe fruits that fell again.,Kadakul na naman ning nahulog na hinog na prutas.,Kakinadakor nanaman natatang bunga.,train,331
+334,We just replaced the battery of that yesterday.,Kariribay pa lang naton ning baterya kaiyan kasuhapon.,Kakapalit pa sana namo nyan ning battery kahapon.,train,332
+335,Why do you seem like you're in a rush to leave.,Nata garo naghihidali ka nang maghali?,Tayun ta ga madari ka mag hari?,test,333
+336,It's embarrassing if we ask for more.,Nakakasupog kung maghagad pa kita ning dagdag.,Kasusupog man kung mahagad pa kita.,test,334
+337,Where is that smoke smell coming from?,Hain hali yang amoy ning aso?,Siin hari yung amoy usok na yan?,train,335
+338,"Step aside for a moment, the tricycle is passing.","Mag-isog ka muna sa gilid, maagi ang traysikel.","Mag usog ka muna, maagi yu tricycle.",train,336
+339,It took so long for their wound to heal.,Ang haloy naomay ning lugad ninda.,Kahinuray bago mapila yung nina.,val,337
+340,Try tasting it before you say something like that.,Probaran mo muna namitan bago ka magtaram ning arog kaiyan.,Testingan mo muna namitan yan bago ka mag taram ninyan.,test,338
+341,It would be nice if they were with us.,Maray kutana kung kaibanan naton sinda.,Magayun kutana kung kaibahan ta sila.,train,339
+342,I lent the ball to the youngest for now.,Pinasubli ko muna sa ngohod ang bola.,Pinasubri ko muna yung bola ki bunso.,val,340
+343,Since when did you learn how to cook that?,Kasuarin ka pa nakanood magluto kaiyan?,Sano kapa nakasusod mag luto ninyan?,train,341
+344,Just leave the key at the guardhouse.,Iwalat mo na lang ang yabi sa guardhouse.,Ihubon mo na sana yung susi sa guardhouse.,train,342
+345,The speaker won't work when it's on Bluetooth.,Dai naandar ang ispiker pag naka-Bluetooth.,Dili mag gana ning speacker pag naka bluetooth.,train,343
+346,It's cheaper here than in the neighboring town.,Mas barato digdi kaysa sa kataraid na banwaan.,Mas barato paran uya kesa sa ibong na baryo.,train,344
+347,Who told you that they're closed already?,Siisay ang nagsabi saimo na sarado na sinda?,Sino nag taram saimo na sarado na sila?,train,345
+348,I'm still saving up for a new phone.,Nagtitipon pa ako para sa bagong selpon.,Ga ipon pa ako para sa bagong selpon.,train,346
+349,"That rope might snap, you're pulling it way too hard.","Basi maputol yang lubid, masyadong makusog ang pagbutong mo.","Baad mapugto yung gakod, iga hila mo ning kusog.",train,347
+350,Go get your own plate.,Magkua ka ning sadiri mong plato.,Mag kuha ka ning sadili mong plato.,train,348
+351,It feels great to sip soup when you're feeling cold.,Ang sarap maghigop ning sabaw pag giniginaw ka.,Kasiniram mag higop ning sabaw pag iga hagnaw.,train,349
+352,Do you still have class or work later this afternoon.,Igwa ka pang klase o trabaho atiyan na hapon?,Ikan ka loog aban aban na hapon?,test,350
+353,"Keep that away from the dog, it might bite.","Irayo mo yan sa ayam, basi magkagat.","Ikarayo mo sa ayam, baad kagaton.",val,351
+354,"That's annoying, we ran out of load too.","Nakakauyam man, naubusan pa kita ning load.","Kauuyam man, nahumanan pa ning load.",train,352
+355,The fresh paint looks so clean.,Ang linig hilingon ning bagong pintura.,Kanilinig tanawon yu bagong pintura.,train,353
+356,"Don't laugh at them, they're still learning.","Dai mo sinda pagngisihan, nag-aadal pa man lang sinda.","Mai mo pag guruan, gaadar pa sana yan.",train,354
+357,Do you have ID with you going in?,Igwa kang darang ID palaog?,Dara mo ba yung ID mo pag loog?,train,355
+358,My shoulder is starting to hurt a bit from the bag.,Nagpopoon nang magkulog ning diit ang abaga ko sa bag.,Ga hapdos na yung abaga ko dahil sa bag.,train,356
+359,Buy some ice too while you're outside.,Magbakal ka man ning yelo mantang nasa luwas ka.,Mag bakar kana din ning yelo urawang asa luwas ka.,val,357
+360,I didn't expect that they would come today.,Dai ko inasahan na maabot sinda ngunyan.,Mai ko iga asahan na mapunta ka ninto.,train,358
+361,There's already a huge line of people since earlier.,Halaba na ang pila ning mga tawo kanina pa.,Kadakor na ning taho sa pila kabago pa.,train,359
+362,Please tell older sister to call me when she gets home.,Pakisabi tabi ki manay na mag-apod sako pag nakauli na siya.,Paki-taram ki ate na tawagan ako pag paribod.,train,360
+363,There's no power on the other street anymore.,Wara nang kuryente sa ibong na tinampo.,Mai ng kuryente sa kaibong na baryo.,train,361
+364,"Wear the jacket, it's cold on the trip.","Isulot mo ang dyaket, malipot sa biyahe.","Mag surot ka ning jacket, malipot sa byahe.",train,362
+365,How did you know I was here?,Paano mo naaraman na uya ako digdi?,Pano mo naaraman na uya ako?,train,363
+366,"Don't set that down there, it's dirty.","Dai mo yan pag-ibaba diyan, maati yan.","Mai mo ilapag jan, magima yan.",train,364
+367,Bring in the laundry before it drizzles.,Hakuton mo na ang mga sinampay bago mag-ambon.,Kunon mo yu sinabray bago pa mag hinik-hinik.,test,365
+368,"You woke up early today, do you have somewhere to go?","Aga ka nagmata ngunyan, igwa kang dudumanan?","Kainagap mo mag mata ninto, ikan ka pupuntahan?",train,366
+369,I didn't make it to the jeep earlier.,Dai ako nakaabot sa dyip kanina.,Mai ko na nahamas yung jeep kabago.,train,367
+370,Please tell older brother to come downstairs here.,Pakisabi tabi ki manoy na magbaba digdi.,Paki taram daw ki kuya na mag baba na uya.,train,368
+371,"The pillow is soft, it makes you sleepy even more.","Malumoy ang ulunan, lalo kang tuturog-turogon.","Kaniyuta ning urunan, naka lado lalo.",train,369
+372,"Turn slowly, you might get dizzy.","Luway-luway lang sa pagbirik, basi malula ka","Huway-huway sa pag ikot, baad mataribong ka.",train,370
+373,I really prepared that for you.,Inandam ko talaga yan para saimo.,Tig handaan ko talaga yan para saimo.,train,371
+374,"The faucet is loose, it's still dripping.","Haluga ang gripo, nagtuturo pa.","Kaniluwag ning gripo, ga tugno pa nansid.",train,372
+375,The package will supposedly arrive next week still.,Sa sunod na semana pa daw maabot ang padara.,Sa utro simba pa daa maabot yung padara.,train,373
+376,Are you going home alone later?,Solo ka lang mauli atiyan?,Solo kalang ba pag paribod aban-aban?,train,374
+377,White shoes get dirty so fast.,Ang rikas maatian ning puting sapatos.,Kadinari man magimaan ning puting sapatos,val,375
+378,"The pot handle is hot, use a rag.","Mainit ang kapotan ning kaldero, maggamit ka ning trapo.","Mainit yung kuputan ning kaldero, mag gamit ka ning trapo.",train,376
+379,Mom might get mad if she sees it like that.,Basi maanggot si Nanay pag nahiling niya yan na arog kaiyan.,Baad maunga si mama pag nakita niyang kuninyan.,train,377
+380,There are so many files landing over there.,Kadakul na naman ning langaw na nagtutugdon duman,Kadakor na langaw yung ga dapo jan.,val,378
+381,Can you be the one to hand this to them?,Pwede ikaw na ang mag-abot kaini sa sainda?,Pwedeng ikaw na sana mag abot ninto sakiya?,train,379
+382,Return that right away after you use it.,Iuli mo tulos yan pagkatapos mong gamiton.,Ibarik mo dagos yan pagkatapos mong gamiton.,train,380
+383,Check if there's still water in the drum.,Hilinga kung igwa pang tubig sa dram.,Paki tanaw daw kung ikan pa tubig sa drum.,train,381
+384,Just wait by the barangay hall.,Maghalat ka na lang harani sa barangay hall.,Mag abang kana sana sa barangay hall,train,382
+385,He received the document before going home,Nakuha niya an dokumento bago mag-uli,Nakuha nya ang dokomento bago magparibod,train,383
+386,He waited until his name was called.,Naghulat siya sagkod na matawag an saiyang pangaran,Naghurat sya hanggang sa maburaan yung kiyang pangaran.,train,384
+387,The girl paid the required tuition fee.,Nagbayad si yung babaye kan kinahanglan na bayad.,Nagbayad yung babaye ning importanteng bayadan,train,385
+388,He submitted the form to the employee.,Ipinasa niya an porma sa empleyado.,Igpasa nya yung porma sa employee.,train,386
+389,They brought drinks and foods.,Nagdala sila ning inumon asin pagkaon.,Nagdara sila ning inumon buda ning pagkaon.,train,387
+390,He borrowed a wrench to tighten the pipe.,Nagsubli siya ning liyabe nganing mahugutan ang saindang tubo.,Nag subri sya ning liyabe nganing mahugutan ang tubo.,train,388
+391,The rooster crowed loudly at dawn.,Nagturaok nin makusugon su manok kasubagong aga.,Nag turaok yung manok ning makusog kabagong maaga.,val,389
+392,She passed the entrance exam easily.,Naipasar niya su entrance ning madarion sana.,Napasar niya ang entrance exam ning madarian sana,train,390
+393,Our barangay captain called an emergency meeting.,Su among kapitan nag anunsyo ning biglaang miting.,Nag pabura yung among kapitan ning biglaang miting.,train,391
+394,Fresh coconut sell fast near the pier.,Madari mabakar ang tipong harani sa pantalan.,Madari nabakar ang butong karani sa pantilan.,val,392
+395,My younger sister won a first place in singing.,Huli guminana yung sakuyang tugang ning inot sa pagkanta.,Nang gana yung pugto ko ning purmiro sa pagkanta,test,393
+396,Rice seedlings grow quickly after steady rain.,Madalion mag talubo ang punla ning palay huli ang sunod sunod na pag uran.,Madari magtarubo ang punla ning paray kapag surunodan ang uran.,train,394
+397,He sprained his ankle during basketball practice.,Natapilok siya habang gakawat nin basketball.,Nasirapid siya habang gabasketball.,train,395
+398,The pharmacy closes early on Sunday.,,Agap gasirado ang botika kapag domingo.,train,396
+403,The mechanic replace the worn out brake pads.,Igtukalan nin mekaniko ang girisi ng brake pads.,Igbanlihan ning mekaniko ang girisi ng brake pads.,train,397
+406,Stray puppies slept under the wooden bench,So mga ido gakaturog sa ilalom ning kahoy na tukawan.,Yung mga ido gakaturog sa ilarom ning untadan.,train,398
+407,The teacher praised his neat handwriting,Ig puri ning maestar ang sainyang malinigon na surat.,Inagpuri ning maestro yung kiyang malinig na surat.,train,399
+409,Our neighbor installed solar lights by the gate.,So samuyang kanatad nagpatakud nin solar lights sa saindang gate.,Yung among kapitbahay nagpatakud ning solar light sa kilang gate.,train,400
+410,Sour tamarind soup warms the stomach nicely.,Nakapainit ning tulak ang maarsomon na sinigang.,Nakapainit ning bituka ang maarsom na sinigang.,train,401
+411,I borrowed guitar from my neighbor.,Nagsubli ako kan gitara sa sakuyang kanatad.,Nag subri ako ning gitara sa akong kataning.,train,402
+412,I cooked soup for breakfast.,Nagruto ako nin sopas pamahawan.,Nagluto ako ning sopas pang pamahawan.,train,403
+413,"Come on, let's have coffee at the nearby coffee shop before we start.","Dali, magkape kita muna sa haraning kapihan bago kita magpoon.","Mayna, makape muna kita sa karaning kapehan bago kita magpuno.",train,404
+414,Would you like to join us for an afternoon stroll after class?,Matapok ka sa sakong pag-uli hapon pagkatapos ning klase?,Maiba ka sa pag pasyar namo aban aban pagkatapos ning klase.,val,405
+415,"The festival in San Andres is approaching, so everyone is busy preparing.","Nagrarani na ang piyesta sa San Andres, kaya busy an gabos sa pag-andam.",Madari na yu pista sa San Andres kaya abara na gabos sa paghanda.,train,406
+416,Where will you ride a jeepney or van going back to Virac later?,hain ka masakay ning dyip o ban pauli sa Virac atiyan?,Siin ka masakay ning dyip o van pabarik ning virac aban aban.,test,407
+417,Will you attend the session on Sunday morning for our group?,Maatender ka sa sesyon sa aga nin Domingo para sa samong grupo?,Mapunta ka sa session sa simba ning aga para sa atong grupo.,train,408
+418,Have you cooked the rice so we will have something to eat for lunch later?,Nagsaing ka na para igwa kitang kakaunon sa odto?,Nagtugon ka na ning bagas para ikan kita pagkaon aban aban na udto.,train,409
+419,"Grandma is already sleeping in her room, so please don't make any noise.","Nakaturog na si Lola sa saiyang kuarto, kaya pakiusap dai magpararibok.",Gakaturog na si lola sa kiyang kwarto kaya mii na kamo mag para libok.,train,410
+420,My sibling has not come home since this morning.,Wara pa sa harong si manoy hali pa kanina pang aga.,Mii pa gaparibod ang pugto ko puno kabagong aga.,test,411
+421,"You are speaking very harshly, especially in front of other people.","Mabaskog ka magtaram, lalo na sa atubangan ning ibang tawo.",Kahinapdos mo man magtaram lalo na sa atubangan ning ibang tawo.,train,412
+422,"May I have a piece of paper, please?",Pwede makagkot ning papel tabi?,Mahagad akong sadong pidasong papel.,val,413
+423,How much money do you have left there?,Pira na lang ang kwarta mo diyan?,Pila pa yu buhin mong imo jan.,train,414
+424,"My COE is missing, and we still need to submit it early tomorrow.","Nawawara ang COE ko, tapos kaipuhan pa namang ipasa sa aga sa aga.",Nawawara coe ko na kaipohan namo ipasa sa agang aga.,train,415
+425,Can we use this picture for our project?,Pwede naton gamiton ining litrato para sa proyekto naton?,Pwede na tong picture na hanto yu ibutang nato sa atong project.,train,416
+426,What color did you choose for the new uniform?,Anong kulay ang pinili mo para sa bagong uniporme?,Ano kulay na pili mo para sa bagong uniform.,train,417
+427,I chose blue because it is my favorite color.,Nagpili ako ning asul ta iyan ang paborito kong kulay.,Blue yu na pili ko ta paborito kong kulay.,train,418
+428,Let's go to church later to give thanks for the blessings we have received.,Magduman kita sa simbahan atiyan para magpasalamat sa mga simbag na inako naton.,Masimba kita aban aban sa simbahan para magpamabalos sa mga grasya naako nato.,train,419
+429,My whole body hurts because I am tired from working all day.,Makulog ang sakong bilog na hawak ta pagal ako sa pagtrabaho bilog na aldaw.,Mahapdos yu gabos na ginhawa ko ta pagar ako mag hapon na trabaho.,train,420
+430,Where exactly is your house located from here along the main road?,Hain man talaga ang harong nindo digdi hali sa tinampo?,Siin dapit nakatindog baray ninyo puno dito sa tinampo.,train,421
+431,"Take a bath now because you are already sweating, and we are about to leave.","Magigos ka na ta pawis na pawis ka na, mahali na kita.",Magkarigos ka na ta puro paning-ot ka na ta mahari na kita.,train,422
+432,You should wash your dirty clothes now.,Maglaba ka na ning mga ati mong bado.,Maglaba ka na ning mga magigima mo bado.,train,423
+433,There are no classes at school and no work at the office.,Wara kaming klase sa eskwelahan buda wara man ring trabaho sa opisina.,Mii loog sa eskwelahan at opisina.,train,424
+434,A kind person is always willing to help others.,Ang maboot na tawo palaging may boot magtabang sa iba.,Yu maboot na taho perming handan tumabang sa kapwa taho.,train,425
+435,Mom cleans the entire house every morning.,Nililinisan ni Nanay ang bilog na harong kada aga.,Galimpya ning bilog na baray si mama uro aga.,train,426
+436,Father's favorite chicken escaped from its cage.,Nakapalagi ang paboritong manok ni Tatay sa hawla kaini.,Nakabuhi yu paboritong manok ni tatay hari sa kulungan.,train,427
+437,The children are playing beside the road.,Nagkakawat ang mga aki sa gilid ning tinampo.,Gapaninyaw yu mga bata sa gilid ning tinampo.,train,428
+438,Many stars are twinkling in the sky tonight.,Kadakul ning nagkikiskis na bitoon sa langit ngunyan na banggi.,Grabi ga ilaw na bituon sa langit nintong gab-I.,test,429
+439,"Good morning, everyone.",Maray na aga sa saindong gabos.,Dios madyag na aga saindo gabos.,train,430
+440,Good evening! How was your day?,Maray na banggi! Kumusta ang aldaw mo?,"Dios madyag na gabi saimo,kamusta buong ardaw mo.",train,431
+441,"Goodbye, everyone, and take care on your way home.","Paalam sa saindong gabos, buda mag-ingat sa pag-uli.",Paaram na sainyo gabos buda mag ingat kamo sa pagparibod.,test,432
+442,I don't feel like going outside today because the weather is hot.,Habo kong maghali sa luwas ngunyan ta mainit ang panahon.,Naharang ako magluwas ning baray ninto ta mainit yu panahon.,test,433
+443,Why did you touch that without asking the owner for permission first?,Nata ta pinulot mo yan na wara man lang permiso sa may sadiri?,Tayun hiniwas mo yan na mii ka gapaaram sa kad sadili.,train,434
+444,We go to school early.,Nag-eskwela kami nin aga.,Agap kami ga loog sa eskwelahan.,test,435
+445,Our teacher is kind and hardworking.,Maray buda madugang ang samong maestra.,Maboot buda mahigos among maestra/maestro.,train,436
+446,I am reading a book in the library.,Nagbabasa ako ning libro sa libreriya.,Gabasa ako ning libro sa library.,val,437
+447,We have a mathematics exam today.,Igwa kaming eksam sa matematika ngunyan.,Ikan kami simbagan sa math ninto.,test,438
+448,We are happy when it is already recess time.,Maugma kami pag oras na ning reses.,Maugma kami pag recess na.,train,439
+449,We follow the classroom rules.,Sinusunod namon ang mga surundon sa klasrum.,Gasunod kami sa mga patakaran ning klase.,test,440
+450,The ripe jackfruit we picked from the yard is sweet and fragrant.,Matamis buda mabango ang hinog na nangka na pinulot namon sa natad.,Matamis buda mahamot yu hinog na dumagta na tigkuha sa tinahan.,train,441
+451,Parents always support and guide their children as they grow up.,Palaging suportado buda giya kan mga magurang ang saindang mga aki mantang nagdadakula.,Permi naka alalay buda gagabay yu mga magurang sa pag sarig ning kilang mga bata.,train,442
+452,The man ran quickly when heavy rain suddenly poured down.,Buminalhas paglakad ang lalaki pagbubo ning kusog na uran.,Mabilis nag daragan yu laraki yu bigla nag buhos ning makusog na uran.,train,443
+453,The woman respectfully greeted her grandparents by taking their hands to her forehead when she arrived home.,Respetosong buminaba si Inday para magmamano sa saiyang mga apo pag-abot sa harong.,Magalang na nagbisa yu babaye sa kiyang lolo buda lola sa pag abot sa baray.,train,444
+454,Her husband works hard for the future of their family.,Nagkuri sa pagtrabaho ang saiyang agom para sa puturo ning pamilya.,Mahigos na gatrabaho yu ubon niya para sa kinabukasan ning kilang pamilya.,train,445
+455,I immediately took the prescribed medicine after eating so that I could get better.,Tulos kong ininom ang bulong pagkatapos kumakan para maumay ako.,Ig-inom ko diritso yu resitang burong pagkatapos magkaon para madiyag ako.,train,446
+456,My friend did not attend school today because he or she was sick.,Dai nagduman sa eskwelahan ang sakong amigo/amiga ngunyan ta may helang.,Mii nagloog sa eskwelahan yu barkada ko ta ikan sakit ninto.,test,447
+457,Mother bought two kilos of rice at the market for our dinner.,Nagbakal si Nanay ning duwang kilong bagas sa saod para sa samong panihapon.,Nagbakar si nanay ning duwang kilong bagas sa palengke para sa atong panghapunan.,val,448
+458,I got a thick blanket because the wind was cold.,Nagkua ako ning makapal na habol ta malipot ang duros.,Nagkuha ako ning mahib-og na tamong ta malipot yu hangin.,test,449
+459,The cat is sleeping on top of the soft chair.,Nakaturog ang pusa sa ibabaw ning malumoy na tukawan.,Gakaturog yu kuting sa ibabaw ning mayuta na untadan.,train,450
+460,We saw a snake near the back of the house.,Nahiling mi ang halas harani sa likod ning harong.,Nakakita kami ning haras karani sa tinahan ning baray.,test,451
+461,The bird happily sings on the tree branch every morning.,Maugmang nagkakanta ang gamgam sa poon ning kahoy kada aga.,Maugma gakanta yu iwata sa sanga ning puno kada ardaw.,train,452
+462,"There is only one piece of bread left on the table, so let's just give it to him or her.","Saro na lang ang tinapay sa lamesa, iwalat na lang ta iwinot ta sa saiya.",Sado na sana nang tinapay sa lamesa kaya itao na sana natao sakiya.,train,453
+463,A person who always puts others down just to get ahead has a bad attitude.,Ang tawong parating nagpapababa sa iba para lang umangat igwang maraot na ugali.,Malain yu ugali ning tawo na permi nang uuyag ning iba para mag angat siya.,train,454
+464,"That child is very naughty, but he or she is easy to make laugh and talk to.","Makarawat an aki na iyan, pero madali man mapangirit buda mainusipon.",Pagkakinulit ning batang yan pero madari man siyang paguruon buda kahurunon.,train,455
+465,"They broke up a long time ago, but they still treat each other well.","Nagiriway sinda kaidto pa, pero maray pa man giraray an relasyon ninda sa lambang saro.",Huray na burag yu dawha pero turtor pa man pakikitungon nila kada sado.,train,456
+466,Don't buy alcohol if there is no occasion.,Dai ka magbakal ning alak kung wara man lang okasyon.,Mii na magbakar ning arak kung miman okasyon.,test,457
+467,Let's climb the tree to get fresh coconuts that we can drink.,Mag saka kita sa kahoy para magkua ning sariwang lubi na pwedeng inumon.,Masakat kita sa puno para magkuha ning sariwang butong maiinom nato.,train,458
+468,I injured my finger earlier while cutting ingredients in the kitchen.,Nalugadan ang tudlo ko kanina mantang naggigiris sa kusina.,Naninahan ako sa turdo kabago habang gahiwa ning rikados sa kusina.,train,459
+469,"Swearing is bad, especially when there are children listening nearby.","Bawal magmura, lalo na kung may mga aking nagdangog harani.",Maraot mag muda lalo na kung ikan mga batang naka dungog sa gilid.,test,460
+470,"Swimming in the sea is very enjoyable, especially when the water is clear and the breeze is fresh.","Masiram maglangoy sa dagat, lalo na kung mallinaw ang tubig buda presko ang duros.",Pagkasiniram magkarigos sa dagat lalo na pag malinaw yu tubig buda presko yu hangin.,train,478
+471,It looks like heavy rain is coming because the sky is already cloudy and dark.,Garo mauran ta madiklom buda madampog ang langit.,Baga mauran ning makusog ta malumrom buda madurom na yu langit.,train,479
+472,The bag I am carrying is very heavy because it is full of books.,Magabat ang darang bag ko ta pano ning mga libro.,Kaginubat ning dara kong bag na buta ning mga libro.,train,480
+473,"The wind outside is very strong, so we closed the windows.","Makusog ang duros sa luwas, kaya sinara namon ang mga bintana.",Kakinusog ning hangin sa luwas kaya nagsarado kami ning mga bintana.,train,464
+474,"The waves in the sea are strong today, so small boats are temporarily prohibited from sailing.","Makusog ang mga alon sa dagat ngunyan, kaya bawal maglayag ang mga saradong baroto.",Makusog yu suoy sa dagat ninto kaya igbawalan muna yu kagdagi na bangka.,train,465
+475,We should not judge others by their appearance because it does not define their character.,Dai ta dapat husgaran ang iba base sa hitsura ta bako iyan ang nagpapahiling kung sisay sinda.,Mii kita manghusga sa hawong ning iba ta buko yon sukatan ning pagkatawo.,test,466
+476,"The food that was cooked is extremely spicy, so I need a lot of water.","Masyadong maanghang ang niluto, kaya kaipuhan ko ning dakulang tubig.",Sobrang harat yu nilutong isida kaya kaipohan ko ning dakol na tubig.,train,467
+477,I planted different kinds of vegetables in our yard so that we would have something to harvest.,Nagtanom ako ning manlain-lain na gulay sa natad para igwa kaming maani.,Nagtinaman ako ning iba ibang utan sa tinahan namo para ikan kami maani.,test,468
+478,The young people are happily dancing on the stage while the band is playing.,Maugmang nagsasayaw ang mga kabataan sa entablado mantang nagtutugtog ang banda.,Maugmang gasayaw yu mga bata sa entablado habang tumutugtog yu banda.,test,469
+479,They are singing together in front of the house while enjoying themselves.,Nag-iristoryahan sinda sa atubangan ning harong mantang maugma.,Gakaranta sila ning sabay sabay sa atubangan ning baray habang gaurugmahan.,train,470
+480,"What is your name, and where are you from?","Anong ngaran mo, buda taga sain ka?",Ano yu pangaran mo buda siin ka lugar hari?,test,471
+481,"Where do you live now, and how long have you been living there?","Hain ka nakaistar ngunyan, buda nuarin ka pa nag-istar duman?",Siin ka nakaistar ninto buda inano kana kahuray jan.,train,472
+482,How old are you now that you have finished your studies?,Pira na ang edad mo pagkatapos mong mag-adal?,Pilang taon kana nintong nagtapos ka sa pag adar.,train,473
+483,"Our pet pig is a little short, but it gains weight quickly.","Medyo pandak ang samong alagang orig, pero madasig magtaba.",Medyu bansot yu alagang orig pero mabalis man tong magtaba.,train,474
+484,Eat plenty of food so that you will have enough energy throughout the day.,Kumakan ka ning marhay para may kusog ka bilog na aldaw.,Magkaon ka ning grabi para mag ka ikan ka sapat na kusog buong ardaw.,train,475
+485,"Don't skip meals, especially when you are busy studying.","Dai mo paglaktawan ang pagkakan, lalo na kung busy ka sa pag-aadal.",Mii ka magparpagutom lalo na kung abara ka sa pag adar.,test,476
+486,"I have learned from the things that happened in the past, so I am more careful now.","Nakanood ako sa mga nangyari sa nakalihis, kaya mas nag-iingat na ako ngunyan.",Nakasusod na ako sa mga naka agi kaya mas maingat na ako ninto.,train,477
+487,The road going to the farm is very muddy because of the heavy rain last night.,Maati ang tinampo pauli sa uma ta sa kusog ning uran kagabi.,Kanilupak sa agihan papunta sa bukid dahil sa makusog na uran kagab-I.,train,478
+488,"Her hair is long and shiny, and she often ties it neatly.","Halaba buda masinlo ang buhok niya, parating nakagapos ning maray.",Karangkaw buda gakintab yu buhok niya na permi niya ya bugkos ning turtor.,train,479
+489,You look smaller in person compared to how you look in your pictures.,Mas sadit ka sa personal kaysa sa mga litrato mo.,Kakinadagi mo paran sa personal kumpara sa nakita ko sa picture mo.,train,480
+490,I bought nutritious food at the market for our family's dinner.,Nagbakal ako ning masustansyang pagkakan sa saod para sa panihapon ning pamilya.,Nagbakal ako ning masustansyang pagkaon sa palengke para sa panghapunan ning pamilya.,train,481
+491,"The scenery by the beach is very beautiful, especially when the sun is setting.","Magayon ang palibot sa baybayon, lalo na pag sirang ning saldang.",Kaginayon ning tanawon sa gilid ning dagat lalo na palubog na yu ardaw.,train,482
+492,The bright full moon illuminates the surroundings at night.,Nagpapadalagan ning liwanag ang maliwanag na bulan sa banggi.,Maliwanag yu bilog na buran na gatao ning liwanag sa palibot sa gab-I.,train,483
+493,How have you been? It has been quite a while since we last talked in person.,Kumusta ka na? Haloy na kadto kang huring nagtaram kita sa personal.,"Kamusta ka na, huray n kitang mii gahuron huron ning personal.",train,484
+494,"Swimming in the sea is very enjoyable, especially when the water is clear and the breeze is fresh.","Masiram maglangoy sa dagat, lalo na kung malinaw ang tubig buda presko ang duros.",Kanilupak sa agihan papunta sa bukid dahil sa makusog na uran kagab-I.,train,478
+495,It looks like heavy rain is coming because the sky is already cloudy and dark.,Garo mauran ta madiklom buda madampog ang langit.,Karangkaw buda gakintab yu buhok niya na permi niya ya bugkos ning turtor.,train,479
+496,The bag I am carrying is very heavy because it is full of books.,Magabat ang darang bag ko ta pano ning mga libro.,Kakinadagi mo paran sa personal kumpara sa nakita ko sa picture mo.,train,480
+497,I bought delicious foods in the market for the family dinner.,Nagbakal ako ning masiram na pagkakan sa saod para sa pamilya.,Nagbakal ako ning masustansyang pagkaon sa palengke para sa panghapunan ning pamilya.,train,481
+498,The scenery in the seashore is beautiful when its sunset is going down.,Magayon ang baybayon pag nagbibiyo na ang saldang.,Kaginayon ning tanawon sa gilid ning dagat lalo na palubog na yu ardaw.,train,482
+499,The moon gives light during at night.,Nagatao ning liwanag ang bulan sa banggi.,Maliwanag yu bilog na buran na gatao ning liwanag sa palibot sa gabi.,train,490
+500,How are you? It's been a long time since we talked personally.,Kumusta ka? Haloy na kaming wara nagkakaistorya sa personal.,"Kamusta ka na, huray n kitang mii gahuron huron ning personal.",train,484
+501,Have you eaten already?,Kumakan ka na?,nagkaon kana?,train,492
+502,Not yet,Dai pa,mai pa,val,493
+503,We're going out,Maduman kami sa luwas,mahari kami,train,494
+504,You are beautiful,Magayon ka,kaginayon mo,train,495
+505,The food tastes bad,Maraot ang namit ning pagkakan,malain yu lasa ning pagkaon,test,496
+506,My foot hurts,Makulog ang bitis ko,gahapdos yu siki ko,val,497
+507,I am sweeping the house,Nagsisighid ako sa harong,galinig ako sa baray,train,498
+508,I don't know what you're saying,Dai ko aram ang sinasabi mo,mai ko aram yu igataram mo,test,499
+509,My tooth hurts,Makulog ang ngipon ko,gahapdos tingo ko,train,500
+510,Playing Basketball,Nagkakawat Basketbol,gapaninyaw ning basketball,train,501
+511,When will you arive here?,San ka maabot digdi?,sano ka maabot dito?,test,502
+512,I'm going to school,Maduman ako sa eskwelahan,mapunta ko ning eskwelahan,train,503
+513,The plaza is big,Dakula ang plasa,masarig yu plaza,train,504
+514,I am drinking water,Nag-iinom ako ning tubig,gainom akong tubig,train,505
+515,I'm outside already,uya na ako sa luwas,uya na ako sa luwas,val,506
+516,I took a bath,Naligo na ako,nagkarigos ako,train,507
+517,You're so slow,Masyado kang mahihinay,kahinuray mo,train,508
+518,I'll cook rice first,Magsasaing muna ako,matugon muna ko,val,509
+519,Your clothes look clean,Malinig hilingon ang bado mo,malinig kitaon yu bado mo,test,510
+520,What mom is cooking smells good,Mabangong magluto si Nanay,mahamot yu igaluto ni mama,train,511
+521,The place we passed by smelled bad,Mabaho ang lugar na pig-agian namon,maharo yu na agihan namo,train,512
+522,I am resting,Nagpapahingalo ako,gapahingaro ako,train,513
+523,I feel lazy,Hugak ako,naburad ako,test,514
+524,I have a wound,Igwa akong lugad,ikan ako nina,train,515
+525,Where are you?,Hain ka na?,Ahiin ka?,test,516
+526,I'm going home now,Mauli na ako,Maparibod na ako,train,517
+527,I'm going to the river,Maduman ako sa salog,Mapunta ko ning sarog,val,518
+528,It's always like this,Parating arog kaini,Pirme na sanang kunto,train,519
+529,It's not noisy here,Bako man maribok digdi,Bukong malibok dito,val,520
+530,Come outside now,Magluwas ka na digdi,Lumuwas kana,train,521
+531,I'll wash the dishes first,Maghuhugas muna ako ning plato,Mahugas muna kong plato,train,522
+532,Which way is it from here?,Tainong tinampo ini hali digdi?,Sain u agi dito?,test,523
+533,We'll pass by the bridge,Magiagi kita sa tulay,Maagi kita sa tulay,train,524
+534,We're coming from there,Hali kami duman,Hari na kami jan,train,525
+535,You weren't there when we went,Wara ka duman kan nagduman kami,Mai man kamo pagpunta namo,val,526
+536,We bought pork,Nagbakal kami ning karneng orig,Nagbakar kami ning karneng orig,val,527
+537,Pick me up at the corner,Sundoa ako sa kanto,Sundoon mo ako sa kanto,train,528
+538,Where will you get ride?,Hain ka masasakay?,Sain ka nakasakay?,val,529
+539,Do you have a motorcycle with you?,Igwa kang darang motorsiklo?,ikan ka darang motor?,train,530
+540,I don't feel well,Dai ako maray ang pamati,Lain yang pagmati ko,train,531
+541,I feel like I have a fever,Garo hihilngonon ako,baga ko kakarudogon,train,532
+542,"Yes, I'm from Pandan","Oo, taga-Pandan ako","Uho, Pandananon ako",train,533
+543,I'm happy to have met you,Maugma akong nakabisto saimo,Maugma akong namidbid taka,train,534
+544,Always take care,Palaging mag-ingat,Mag-ingat ka pirme,train,535
+545,Come here,Madigdi ka,Magpunta ka dito,train,536
+546,I am studying in college,Nag-aadal ako sa kolehiyo,Ga adar ako sa kolehiyo,train,537
+547,I am a teacher,Maestro/Maestra ako,Ako ay maestro,train,538
+548,Where do you work?,Hain ka nagtatrabaho?,Ahin ka ga trabaho?,train,539
+549,How old are you?,Pira na ang edad mo?,Pilang taon kana?,train,540
+550,He is older than me,Mas matanda siya sako,Mas gurang siya saako,train,541
+551,She is my sibling,Siyang sakong tugang,Siya yu pugto ko,train,542
+552,This is my mother,Siya ang sakong nanay,Hanto ang akong Ina,train,543
+553,There are two of us siblings,Duwa kami na magtugang,Dawha kaming magpugto,val,544
+554,He is a kind a person,Maboot siyang tawo,Maboot siyang taho,train,545
+555,I don't know him,Dai ko siya bisto,Mai ko siya midbid,train,546
+556,Everyone is happy today,Maugma ang gabos ngunyan,Gabos ninto maugma,test,547
+557,There are many people at the market,Kadakul ning tawo sa saod,Kadakor taho sa palengke,test,548
+558,My sibling is playing,Nagkakawat ang sakong tugang,Gapaninyaw yu pugto ko,train,549
+559,I am at home,Uya ako sa harong,Asa baray ako,test,1045
+560,The table standa in middle,Nakaistar sa tahaw ang lamesa,Nakatindog yu lamesa sa gitna,test,551
+561,I am washing my hands,Naghuhugas ako ning kamot,Gahugas akong kamot,val,552
+562,I am fixing my bed,Pig-aayos ko ang higdaan ko,Igaayos ko u higdaan ko,train,553
+563,I am buying at the store,Nagbabaligya ako sa tindahan,Gabakar ako sa tindahan,train,554
+564,I am turning off the light,Pindoton ko ang ilawan,Pigaparong ko yu ilaw,test,555
+565,Mom is cooking,Nagluluto si Nanay,Galuto si mama,train,556
+566,We have dog at home,Igwa kaming ayam sa harong,May ayam kami sa baray,test,557
+567,The cat is sleeping,Nakaturog ang pusa,Gakaturog yu kuting,train,558
+568,The pillow is soft,Malumoy ang ulunan,Mayuta yu uronan,val,559
+569,The pillow is hard,Matagas ang ulunan,Matugas yu uronan,train,560
+570,Its hot inside the house,Mainit sa laog ning harong,Mainit sa loog ning baray,test,561
+571,It's cold outside,Malipot sa luwas,Malipot sa luwas,train,562
+572,I am waiting outside,Naghahalat ako sa luwas,Gahurat ako sa luwas,train,563
+573,Mom is cooking adobo,Adobo ang niluluto ni Nanay,Galuto si mama ning adobo,val,564
+574,Let's eat,Magkaon na kita,Makaon kita,val,565
+575,The sinigang is delicious,Masiram ang sinigang,Masiram yu sinigang,train,566
+576,Are you eating already?,Kumakan ka na?,Gakaon kana ba?,train,492
+577,"Not yet, I'm still waiting","Dai pa, naghahalat pa ako","Mai pa, gahurat pa ako",train,568
+578,May I please have some water?,Pwede makagkua ning tubig?,Pwede tabing makihagad ning tubig?,train,569
+579,Thank you for the food,Salamat sa pagkakan,Mabalos sa pagkaon,train,570
+580,The mango is ripe,Hinog ang mangga,Hinog na yu mangga,train,571
+581,The banana is sweet,Matamis ang batag,Matamis yu saging,train,572
+582,The food there is expensive,Mahal ang pagkakan duman,Mahar yu pagkaon doon,test,573
+583,I will cook dinner,Magluluto ako ning panihapon,Maluto ko ning panghaponan,train,574
+584,Is there any snack?,Igwang pamahaw/siram?,Ikan merendalan?,train,575
+585,My snack is just bread and coffee,Tinapay buda kape lang ang meryenda ko,tinapay buda kape man sana u merendalan ko,val,576
+586,The food is all gone,Naubos ang pagkakan,Human na yu pagkaon,val,577
+587,Ny mom cooks delicious food,Masiram magluto si Nanay,Masiram magluto ang ina ko,train,578
+588,Let's eat outside,Magkaon kita sa luwas,Sa luwas kita makaon,test,579
+589,I don't eat meat,Dai ako kumakan ning karne,Mai ako gakaon ning karne,test,580
+590,I like eating fish,Gustong-gusto kong kumakan ning sira,Mahilig akong kumaon ning isda,train,581
+591,Let's enjoy the food,Mapaugma nindong kanon ang pagkakan,Mag-enjoy kita sa pagkaon,train,582
+592,It's already noon,Udto na,Udto na,train,583
+593,Its two o'clock in the afternoon,Alas dos na sa hapon,Alas dos na ning hapon,train,584
+594,This Monday,Ining Lunes,Nintong Lunes,train,585
+595,How many days left?,Pira na ang natadang aldaw?,Pilang ardaw pa?,val,586
+596,Just one more week,Saro na lang na semana,Sadong semana na sana,train,587
+597,The baby is sleeping,Nakaturog ang omboy,Gakaturog yu bata.,val,588
+598,I woke up early because I had many things to do.,Nagmata ako nin aga ta kadakul akong ginibo.,Nag agap ako magmata ta grabi akong gigibohon.,train,589
+599,My mother asked me to help her prepare breakfast.,Pinag-abang ako ni Nanay na magtabang sa pag-andam ning pamahaw.,Pigsugo ako ni nanay na tabangan siya maghanda ning pamahawan.,train,590
+600,My father went outside to check the weather.,Nagluwas si Tatay para hilingon ang panahon.,Nagluwas si tatay para kitaon yu panahon.,train,591
+601,My younger brother is still sleeping in his room.,Nakaturog pa ang ngohod kong tugang sa kuarto niya.,Gakaturog pa yu pinakabata kong pugto sa sakiyang kwarto.,train,592
+602,I washed my face before eating my breakfast.,Nag-hilamos ako bago kumakan ning pamahaw.,Naglabar mona ako bag-o magkaon ning pamahawan.,val,593
+603,We cleaned the yard before our visitors arrived.,Nilinisan namon ang natad bago nag-abot ang mga bisita.,Piglimpyahan namo yu tinahan bag-o mag abot yu among bisita.,val,594
+604,My sister prepared her school things last night.,Nag-andam si manay ning mga gamit niya sa eskwelahan kagabi.,Naghanda si ate ning sakiyang gamit kaso bangge.,train,595
+605,I forgot to bring my notebook to school today.,Nalingawan kong magdara ning notbuk sa eskwelahan ngunyan.,Nakalimutan ko darhon yu akong notebook sa eskwelahan ninto.,train,596
+606,Our teacher gave us an activity to finish at home.,Tinawan kami ning aktibidad kan maestro na tapuson sa harong.,Tinawan kami kan maestro ning aktibidad na tapuson sa baray.,train,597
+607,I listened carefully while the teacher explained the lesson.,Nagdangog akong maray mantang nagpapaliwanag ang maestra.,Gadungog ako madyag habang yapaliwanag ning maestro yu leksyon.,train,598
+608,My classmates helped me understand the difficult question.,Tinabangan ako kan mga kaklase ko sa masakit na hapot.,Tinabangan ako ning sakuyang kaklase ko masabutan so masakit na hapot.,train,599
+609,We worked together to finish our group project.,Nagtarabangan kami para tapuson ang proyekto sa grupo.,Nagtabang kami para matapos yu among proyekto mi grupo.,train,600
+610,The rice is delicious.,Masiram ang bagas.,Masiram yu humay.,train,601
+611,Please give me water.,Pakiabot tabi ning tubig.,Mahagad ako tubig,test,602
+612,I need a spoon.,Kaipuhan ko ning kutsara.,Kaipohan ko kutsara.,val,603
+613,The soup is hot.,Mainit ang sabaw.,Mainit yu sabaw.,train,604
+614,I am eating breakfast.,Kumakan ako ning pamahaw.,Gakaon ako pamahawan.,train,605
+615,We are eating lunch.,Kumakan kami ning odto.,Gakaon kami ning pangudtohan.,train,606
+616,They are eating dinner.,Kumakan sinda ning banggi.,Gakaon sinda ning panghapunan.,val,607
+617,I want some fruit.,Gusto ko ning prutas.,Gusto ko ning prutas.,val,608
+618,The mango is sweet.,Matamis ang mangga.,Matamis yu mangga.,train,609
+619,I am going outside.,Magluwas ako.,Maluwas ako.,test,610
+620,Come here.,Magdigdi ka.,Mayna dito.,train,536
+621,Please sit down.,Pakitukaw.,Mag untad ka mona.,test,612
+622,Stand near me.,Magrani ka sako.,Magtindog ka sa kataning ko.,train,613
+623,Wait for me.,Halata ako.,Hurat mo ako.,train,614
+624,I will return later.,Mabalik ako atiyan.,Mabarik ako aban aban.,train,615
+625,Where are you going?,Hain ka maduman?,Siin ka mapunta?,train,616
+626,Let us walk together.,Mag-ibahan kita sa paglakaw.,Mapanaw kita ning magkaiba.,train,617
+627,The road is long.,Halaba ang tinampo.,Karangkaw yu pila sa tindahan.,train,618
+628,My feet are tired.,Pagal ang sakong bitis.,Pagar na yu siki ko.,val,619
+629,I need to rest.,Kaipuhan kong magpahingalo.,Kaipohan ko magpahingaro.,val,620
+630,The door is open.,Nakabukas ang pinto.,Bukas yu pinto.,train,621
+631,The window is closed.,Nakasara ang bintana.,Sarado yu bintana.,test,622
+632,Turn on the light.,Pindota ang ilawan.,Buksan yu ilaw.,train,623
+633,Turn off the television.,I-off ang telebisyon.,Parungon yu tv.,train,624
+634,The floor is dirty.,Maati ang salog.,Magima yu sarog.,train,625
+635,The room is clean.,Malinig ang kuarto.,Malinig yu kwarto.,train,626
+636,I am cleaning the house.,Naglilinis ako ning harong.,Galimpya ako ning baray.,train,627
+637,We are fixing the roof.,Nag-aayos kami ning atop.,Gaayos kami ning atop.,train,628
+638,My father is working.,Nagtatrabaho si Tatay.,Gatrabaho yu tatay ko.,train,629
+639,My mother is resting.,Nagpapahingalo si Nanay.,Gapahingaro si nanay.,val,630
+640,My brother is studying.,Nag-aadal si manoy.,Gaadar yu kuya ko.,train,631
+641,My sister is singing.,Nagsusurat si manay.,Gakanta si ate.,train,632
+642,My grandmother is smiling.,Nagmangno si Lola.,Gaguro si lola.,train,633
+643,My grandfather is reading.,Nagbabasa si Lolo.,Gabasa si lolo.,train,634
+644,We love our family.,Namumutan namon ang pamilya namon.,Mahar namo yu pamilya namo.,train,635
+645,My friend is kind.,Maboot ang amigo ko.,Maboot yu barkada ko.,train,636
+646,I miss my friends.,Namimidbid ko ang mga amigo ko.,Namimiss ko yu mga barkada ko.,val,637
+647,We are happy today.,Maugma kami ngunyan.,Maugma kami ninto.,train,638
+648,I am going to school.,Maduman ako sa eskwelahan.,Maloog ako sa eskwelahan.,train,503
+649,The teacher is speaking.,Nagtutukdo ang maestra.,Gataram yu maestro/maestra.,train,640
+650,The students are listening.,Nagdadangog ang mga estudyante.,Gadungog yu mga estudyante.,test,641
+651,Please lend me a pen.,Pakiabot tabi ning bolpen.,Masubri ako bolpen.,train,642
+652,I finished my homework.,Natapos ko ang takdang-aralin ko.,Natapos kona yu takdang-aralin.,train,643
+653,The lesson is easy.,Madali ang leksyon.,Madari yu klase.,train,644
+654,The question is difficult.,Masakit ang hapot.,Masakit yu hingunay.,train,645
+655,I know the answer.,Aram ko ang simbag.,Aram ko yu simbag.,val,646
+656,Please read this.,Pakibasa ini.,Paki basa to.,train,647
+657,Write your name.,Isurat ang ngaran mo.,Isurat mo ngaran mo.,val,648
+658,Open your notebook.,Bukusa ang notbuk mo.,Buksan mo yu notebook mo.,train,649
+659,Listen carefully.,Magdangog kang maray.,Magdungog ning maayos.,test,650
+660,I am learning English.,Nag-aadal ako ning Ingles.,Gaadar ako ning ingles.,train,651
+661,We have a class today.,Igwa kaming klase ngunyan.,Ikan kami klase ninto.,train,652
+662,The bell is ringing.,Nagtuktok ang batingting.,Gatanog na yu bagtingan.,train,653
+663,I arrived early.,Nakaabot ako nin aga.,Agap ako nag abot.,train,654
+664,He arrived late.,Nahuri siya sa pag-abot.,Murhi na siya nag abot.,train,655
+665,What day is it?,Ngunyan an na aldaw,Ninto yan na ardaw?,test,656
+666,I don't understand.,Dae ko nasabutan,Mi ko nasabutan.,train,657
+667,I'm tired,Pagal ako,Pagar ako.,test,658
+668,I have a severe headache.,Makulugon an payo ko,Mahapdoson ang uro ko.,train,659
+669,I'm lost.,Nawala ako,Nalaob ako.,train,660
+670,I haven't been able to sleep continuously.,Dae ako nangatulog nin ayos,Mae ako nakakaturog ning turtor.,val,661
+671,It's nothing.,Dae an,Mae yan.,train,662
+672,You look stupid.,Bagi ka man kasta,Garo man uni kasta.,train,663
+673,I didn't say anything like that.,Dae akong tinalam na alog nyan,Mae akong tinaram na arog ninyan.,train,664
+674,My bag got lost.,Nawala so bag ko,Nawara yo bag ko.,train,665
+675,It really got lost.,Nawala ngani,Nawara ngani.,train,666
+676,I really don't know.,Dae ko nga alam,Mi ko ani aram.,train,667
+677,Who said that?,Sisay nagtalam kaan,Sisay nagtaram kaan.,train,668
+678,I need help.,Kaipo kong tuwang,Kaipohan kong tabang.,train,669
+679,My wallet got lost.,Nawala so wallet ko,Nawaro yo wallet ko.,train,670
+680,Its emergency.,Emejernsi yan,Emerjinsi toyan.,train,671
+681,Just leave me alone.,Bayae sana ako,Pabayae daw ako.,val,672
+682,I will call a police,Maapod akong pulis,Mabura akong pulis.,train,673
+683,I'm sick.,Pigakalintura ako,Pigakarudog ako.,train,674
+684,You were at the market for a long time.,Awat kana duman sa saod,Huray ka doon sa saod?,test,675
+685,I don't know what you're talking about.,Dae ko daw alam pigapalatalam mo,Mi ko daw isi piga para taram mo.,test,676
+686,"It was cooked well, right?",Masilamon baga pakaluto,Masiramon baga ang pakaruto.,train,677
+687,"Since back then, right?",Kaidto pa baga,Ninto pa baga.,train,678
+688,Good day..,Marhay na aldaw,Madyag na ardaw.,train,679
+689,Good morning.,Marhay na aga,Madyag na aga.,train,0
+690,Good noon / Good midday.,Marhay na udto,Madyag na odto.,train,681
+691,Good afternoon.,Marhay na hapon,Madyag na hapon.,val,682
+692,Good evening.,Marhay na banggi,Madyag na gabi.,train,683
+693,How are you?,Ano kana,Anoha na?,test,1
+694,You're welcome.,Daeng anuman,Mi man nin anoman.,train,685
+695,My name is James.,Ngalan ko James,Yan ngaran ko ay James.,train,686
+696,Where do you live?,Sain ka gailok,Si-in ka gaestar?,val,687
+697,How old are you?,Pila na edad mo,Pila na yan edad mo?,train,540
+698,Do you already have a spouse?,May agomkana,Mi agom ka na?,train,689
+699,When wre you born?,Sain ka inaki,Sano ka namundag?,train,690
+700,I'm still studying.,Ga adal pako,Ga iskwela pa ako.,test,691
+701,I don't want to go home anymore because the rain outside is too heavy,Habo ko na magparibod ta makusog ng grabi dunok sa luwas,Habo ko nang mag-uli ta makusog na marhay yan oran sa luwas.,train,692
+702,I don't know when he/she will arrive.,Dae ko alam saarin siya maparibod,Mii ko aram kung sano siya maabot,train,693
+703,When I get home,Pag abot ko ng halong,Pag-abot ko sa balay,val,694
+704,We haven't seen each other for a long time..,Awat na kaming dai gahilingan,Haloy na kaming mi nagkakahilingan.,train,695
+705,Don't waste your time.,Dae mo pagsayangon oras mop,Mi mo pag-sayangon yan oras mo.,train,696
+706,Don't force it if he/she really doesn't want to,Dae mo pagpalapiliton no habo,Mi mo pag-piriton kung habo na talaga.,train,697
+707,That has no filling / contents inside.,Dae man laog,Mi an laog.,val,698
+708,How much is that fish?,Gulano ang sila na an,Gurano ang sira na an.,train,699
+709,I've been waiting for so long.,Awat ko ng halat,Haloy ko ng harat.,val,700
+710,Is that delicious?,Masilam man an,Masiram man an?,train,701
+711,What's your viand / dish?,Anong isisila niyo,Anong isisira nindo,val,702
+712,Come home already,Magparibod kana uya sa balay,Mag uri kana digdi sa baray,train,703
+713,Come home because it's already night,Magparibod kana ta banggi na,Mag uri kana ta gabi na,test,704
+714,Since when was that?,Kang dati pa an,Kaidto pa an.,train,705
+715,I don't even understand,Dae ko ani nasasabutan,Mi ko ani nasasabutan,val,706
+716,I don't have a child,Dae akong aki,Mae akong aki,test,707
+717,This doesn't even have any filling inside,Dae mn an laog,Mae man uning laog,train,708
+718,Stop touching it over and over,Dae mopay hiwason,Mi mo pagpar hiwason,val,709
+719,Don't touch it,Dae mo hiroon,Mii mo paghiwason,train,710
+720,Go buy a dish / viand already,Magbakal ka ng ulamon,Magbakar ka ng isisira,test,711
+721,The other day,Nakaaging aldaw,Nakaaging ardaw,train,712
+722,I'll just wait here,Mahalat na ako uya,Maharat na ako digdi,train,713
+723,I'll wait here for you,Mahalat na ako uya saimo,Maharat na ako digdi saimo,train,714
+724,Just wait there,Maghalat kana sana dyan,Magharat kana sana jaon,train,715
+725,It's already dancing,Gasayaw na baga,Gasarayaw na,train,716
+726,I don't know anymore,Dae kona na alam,Mii kona aram,train,717
+727,I can't remember,Dae ko naalala,Mae ko magirumduman,val,718
+728,You're leaving again,Mahali ka na naman,Mahale ka na naman,test,719
+729,Don't be noisy / Be quiet,Dae ka maglibok,Mae ka mag libok,train,720
+730,Where was that again?,Sain na ani ito,Siin na ani yoon,train,721
+731,Don't crush that,Dae mo an pagduldugon,Mae mo an pag durdugon,train,722
+732,I didn't even see it,Dae ko man nahiling,Mii ko man nakita,train,723
+733,I didn't see it,Dae ko nahiling,Mii ko nakita,train,724
+734,Don't touch it,Dae mo hiwason,Mae mo hiwason,train,710
+735,That's nothing / That's not it,Dae man an,Mae an,train,726
+736,That takes so long,Kainawat man kaan,Huray man kaan,train,727
+737,I'm already feeling lazy / I don't feel like it anymore,Nangalas na lamang ako,Naharang na ako,train,728
+738,How much was it again?,Gulano utro,Gurano ani,train,729
+739,How much was that before?,Gulano an kang dati,Gurano an kaidto,train,730
+740,That's itchy / That will make you itchy,Magatol an,Magator an,train,731
+741,It's not even delicious,Bako man masilam,Buko man masiram,train,732
+742,That's not it,Bako an,Buko yan,train,733
+743,It's not like that,Bako man alog nyan,Buko man arog ninyan,train,734
+744,Like this,Alog kaini,Arog ninto,train,735
+745,Since before / A long time ago,Kang dati pa an,Kaidto pa,train,705
+746,How many pieces?,Pirang pidaso,Pidang pidaso,val,737
+747,He/she doesn't know anything,Dae an pagkaisi,Mae an pagkaaram,train,738
+748,I don't even know that,Dae ko ngani an isi,Mii ko ani aram yan,train,739
+749,Come here already because I'm already tired of standing,Magpunta kana uya ta nangalo nakong tindog,Mag uya kana ta ngaro nakong tindog,train,740
+750,You know what he/she is saying,Alam mo ito so yasabi niya,Aram mo yo yasabi ninya,train,741
+751,I know that,Alam ko ito,Aram ko ito,val,742
+752,Do you know what's inside that?,Alam mo so laog kaito,Aram mo yo laog kito,train,743
+753,Come here already / You all come here now,Magpunta na kamo uya,Mag uya na kamo,test,744
+754,Does that have anything inside? / Does that have filling?,Igwa ba an laog,Ikan ba an laog,train,745
+755,Mine is green,Green so sako,Green yu ako,train,746
+756,Where exactly is that? / Which part is that?,Sain dapit ito,Siin dapit ito,train,747
+757,Where are you now?,Sain kana,Siin ka na,train,748
+758,Your dog escaped / got loose,Nakalaya so ayam,Nakabuhi yo ayam nindo,train,749
+759,I won't go in / I won't go to work / school,Dae ako malaog,Mae ako maraog,val,750
+760,Your feet are so big,Baholkang bitis mo,Kadakola siki mo,val,751
+761,You look like a dog,Bagi kang ayam,Garo ayam ka,test,752
+762,One night,Salong banggi,Sarong gabi,train,753
+763,My head hurts,Makulogon ang payo ko,Mahapdos uro ko,train,754
+764,I can't see James anymore / I haven't seen James anymore,Dae kona nahihiling si james,Mii kona nakikita si James,train,755
+765,I really don't know what happened here,Dae ko talaga alam ngata alog kaito nangyare,Mae ko talaga aram ngata alog ninto nangyare,train,756
+766,I really don't know what really happened to them.,Dae ta man baga isi no ano talaga nagyare sainda,Mae taman baga aram kung ano talaga nangyari sainda,test,757
+767,"Don't keep scolding him/her over and over, because he/she doesn't even know anything anyway",Dae mo an pagpangisgan ta diman an isi,Mae mo an pagpahisugan ta mii man an pagkaaram,test,758
+768,They don't have classes / work today because it just keeps raining,Dae sindang laog ngunyan ta pay ulan baga,Mae man sindang raog ngunyan ta pay dunok baga,train,759
+769,He/She really won't go in / won't go to school because he/she doesn't have any money with him/her.,Dae talaga an malaog ta dae bagang imo na dala,mae talaga ang maraog ta mii bagang imo na dara,test,760
+770,He/She doesn't know anything because he/she wasn't even there,Dae an pagkaisi ta diman sya duman,Mae an pagkaaram ta wara man sya duman,train,761
+771,You really don't know because you don't even want to know.,Dae ka talagang pagkaisi ta dae mo man gusto pati maisihan,Mae ka talagang pagkaisi ta mii mo man gusto maisihan,train,762
+772,"Don't bring that inside, because that's only for outside.",Dae mo an paglaogon uya ta pang luwas sana an,Mii mo an paglaogon dyan ta pang luwas sana an,train,763
+773,Is there really class or not? Because Ate Vea keeps teasing / joking with me.,Igwa ba talaga laog o dai ta yapay sugotan man sana huba ako ni ate Vea,Ikan ba talaga raog o mai ta par sugotan huba ako ni te Vea,test,764
+774,"That's Vea's dog, why aren't they feeding it?",Ayam baga ito ni Vea ta dae ninda pigapakaon,Ayam baga ito ninda Vea mai ninda tigpapakaon,train,765
+775,"Come here already, because the event is about to end",Papuntahon mo na sinda uya ta matapos na ang event,Mag uya na kamo sinda ta matapos na ang event,train,766
+776,Where were you guys here last time / the other day?,Sain kamo uyakang nakaagi,Siin kamo nag uya kang nakaagi,train,767
+777,Don't cover it.,Dae mo an pagtampungan,Mae mo pagtampungan,train,768
+778,Don't laugh at him/her.,Dae mo pay gulan,Mii mo pag guran,train,769
+779,Why are you laughing at him/her / making fun of him/her,Ta pay guloan mo man,Ta yaparguroan mo man,val,770
+780,"Don't force him/her, because he/she will get angry.",Dae mo an pay piliton ta mauyam an saimo,Mii mo pag par piliton ta maurat an saimo,train,771
+781,"Don't keep doing that to him/her, because he/she will get angry at you.",Dae mo an pay kastahan ta mauyam an saimo,Mae mo an pagparkastahan ta maunga an saimo,train,772
+782,Don't pour it an alcohol because it's banned on us,Dae mo an laagan ning alak ta bawal an samuya,Mii mo an kanghan ning arak ta bawal an samo,train,773
+783,"You're the eldest / older one, right, compared to him/her",Ika baga ang mas gurang sainya,Nguhod ka ba sainya,train,774
+784,"You're older than him/her, right? So why is he/she treating you like that?",Mas gurang ka baga sainya tangata gipay alog nya ika kaan,Nguhod ka baga ngata ta yaarog ka kaan ninya kaan,test,775
+785,Where did they eat?,Sain daw ito nagkalaon,Siin daw ito nagkaraon,train,776
+786,Where did they go? They're not here yet,Sain daw sinda nagpulunta ta wala pa sinda uya,Siin sinda nagpurunta ta wara man sinda uya,val,777
+787,It's such a hassle to wait for them.,Kangangalas man magpay halat sainda,Kahaharang man magpay hurat sainda,train,778
+788,It's really so lazy just lying down over and over.,Kangangalas man magpay higda,Kahaharang talaga magpay higda,train,779
+789,They're are not there.,Wala man baga sinda uya,Mii sinda duman,train,780
+790,I feel like taking a dump,Naduduhay na ako,Nauudo na ako,test,781
+791,They won't be able to get,Dae an sinda makakua,Mae yan sinda makakua,test,782
+792,They really didn't get to eat,Dae talaga sinda nakakaon,Mae talaga sinda nakakaon,train,783
+793,"It's because you kept doing that to him/her, that's why he/she went home.","Pay kastahan mo kaya, nagparibod ugod","Par kastahan mo man kaya, nag uli ugod",train,784
+794,It's not yours,Bako mo man kaya an,Buko mo man baga pano yan,train,785
+795,It's not our house,Bako man nime an na harong,Buko mi man an na baray,val,786
+796,It's not our trash,Bako man nime an na ati,Buko mi an ati,train,787
+797,It's not right,Bako an tama,Buko yan na tama,train,788
+798,You put the wrong one / You placed it wrong,Sala baga kinahang mo,Sara baga nilaag mo,train,789
+799,You only put one there.,Salo man sana baga kinahang mo duman,Saro man sana nilaag mo duman,train,790
+800,That's one gallon.,Salong galon an,Sarong galon an,train,791
+801,Where was he/she born?,Sain sya inaki,Siin sya namundag,test,792
+802,He/She is not from here.,Bako an taga uya,Buko man an taga uya,val,793
+803,He/She doesn't live here.,Bako man an uya gailok,Buko man an uya gaestar,test,794
+804,That's my friend's child.,"Bako ko an aki, aki an ni madi",Buko ko yan na aki aki an ni madi,test,795
+805,That's not our dog.,Bako man nime an ayam,Buko mi an ayam,train,796
+806,We didn't plant that.,Bako man nime an tinanom,Buko mi an tinanam,train,797
+807,That's not even a container.,Bako man nime an kahangan,Buko mi an kahangan,test,798
+808,Why though?,Bakit man?,Ta yon?,train,799
+809,You don't have viand yet?,Dae pa kamong ulamon?,Mae pa kamong isisira,train,800
+810,You didn't catch anything?,Dae kamong nahuli,Mae kamong nahuri,train,801
+811,I didn't see anyone there.,Dae akong nakitang tawo dyan,Mae akong nakitang taho dyan,train,802
+812,There's no one here.,Daeng tawo uya,Mii taho uya,train,803
+813,What's his/her gender?,Anong tawo an,Anong taho yan,train,804
+814,We can't really say he/she touched it since we didn't see it.,Dae ta man baga matatalam na hiniwas nya ta dai man nita nahiling,Mae ta man mataram na hiniro nya ta mii man ta nakita,test,805
+815,Are you really not able to come in / go to work?,Dae ka talaga makalaog sa aga?,Mae ka talaga makaraog sa aga?,train,806
+816,That's not my fault because you did that.,Bako ko man an kasalan ta ika nag gibo kaan,Buko ka man an kasaran ta ika nagibo kaan,train,807
+817,That's really not our fault because we weren't here earlier.,Bako mi baya an kasalan ta wala man kami uya kasubago,Buko mi baya an kasaran ta wara man kami uya subago,train,808
+818,Don't put that there because it might spill.,Bako mo ngani an dyan ikahang ta maula an dyan,Buko mo man dyan ilaag ta maura an,train,809
+819,Let's just not go because we don't have anything to bring,Dae na sana kita magduman ta diman kitang dalahon,Mii na sana kita magpurunta ta mii man kitang darahon,train,810
+820,Just ignore him/her because he's/she's going crazy.,Dae mo na sana pay intindihon ta nakapay na an,Mii mo na lang pag par pansinon ta nakagit na an,train,811
+821,"Stop it, he/she doesn't want to anyway.",Dae na baya ta habo niya na ngani,Mii na baya ta dili nya naman,train,812
+822,Just don't remove it because it might break.,Dae na sana pagharion ta baad mauyag sana,Mii na sana pagtanggaron ta baad mauyag pa,train,813
+823,He/She has lived here for a long time.,Kaidto pa an dyan gailok,Ninto pa an dyan ga estar,train,814
+825,I do not know.,Dae ko aram.,Mae ko aram,train,815
+826,I know.,Aram ko.,Aram ko,val,816
+827,I am happy to meet you.,Maogma akong makilala ka.,Maogma ako na mabisto ka,train,817
+828,Always take care.,Ingat ka pirmi.,Mag ingat permi,train,535
+829,Let us meet tomorrow.,Bwas na kita magkita.,Magkitaan kita sa aga,train,819
+830,Mother is at home.,Si nanay yaon sa harong.,Asa baray si mama,train,820
+831,Father is at work.,Si tatay yaon sa trabaho.,Si papa asa trabaho,train,821
+832,The child is studying at school.,An aki nag-aaral sa eskwelahan.,Yung mga bata gaadar sa eskwelahan.,val,8
+833,Our family is big.,Dakula an pamilya mi.,Masarig yung among pamilya.,train,823
+834,I have two siblings.,Duwa an tugang ko.,Ikan akong dawhang pugto.,train,824
+835,Grandmother is in the kitchen.,Nasa kusina si lola.,Si lola asa kusina galuto.,train,825
+836,Grandfather is cooking.,Nagluluto si lolo.,Si lolo galuto.,train,826
+837,I love my family.,Namomotan ko an sakuyang pamilya.,Mahar ko yung pamilya ko.,train,827
+838,Our house is clean.,Limpyo an harong mi.,Malinig ko yung baray namo.,train,828
+839,There is water in the faucet.,May tubig sa gripo.,Ikan tubig yung faucet.,test,829
+840,The door is closed.,Sarado an pwertahan.,Sarado yung pweratahn.,train,830
+841,The window is open.,Abri an bintana.,Abrido yung bintana.,train,831
+842,The book is on the table.,Nasa lamesa an libro.,Yung libro asa lamesa,train,832
+843,I am sweeping the floor.,Nagwawalis ako sa salog.,Gasamhod ako ning sahig.,train,833
+844,He/She is washing the dishes.,Naghuhugas siya nin plato.,Gahugas sya ning plato.,train,834
+845,There is no electricity today.,Mayo nin kuryente ngunyan.,Maeng kuryente ninto.,train,835
+846,I am hungry.,Gutom na ako.,Nagutom ako,test,836
+847,I am thirsty.,Uhaw na ako.,Nauhaw ako,train,837
+848,The food is delicious.,Masiram an pagkaon.,Masiram yung pagkaon,train,838
+849,The soup is still hot.,Mainit pa an sabaw.,Mainit pa yung sopas,train,839
+850,The water is cold.,Malamig an tubig.,Malipot yung tubig.,test,840
+851,We are eating fish.,Nagkakan kami nin isda.,Gakaon kaming isda,train,841
+852,I like vegetables.,Mahilig ako sa gulay.,Gusto ko ning mga utan.,train,842
+853,I am full.,Busog na ako.,Busog pa ako,val,843
+854,I arrived at school early.,Maaga ako nag-abot sa eskwelahan.,Nag abot ako sa eskwelahan ning agap.,train,844
+855,I brought a book.,Nagdara ako nin libro.,Nag dara ako libro.,val,845
+856,The student is writing.,Nagsusurat an estudyante.,Gasurat yung studyante,train,846
+857,He/She is reading the lesson.,Nagbabasa siya nin aralin.,Gabasa sya ning lesson,train,847
+858,The examination is difficult.,Mahirap an pagsusulit.,Masakit yung exam,train,848
+859,This lesson is easy.,Madali an aralin na ini.,Madali yung exam.,train,849
+860,The teacher is in the classroom.,Nasa silid-aralan an maestro.,Yung maestro asa classroom.,train,850
+861,We are studying English.,Nag-aaral kami nin Ingles.,Gaadar kaming English.,val,851
+862,We have a project today.,May proyekto kami ngunyan.,Ikan kaming proyeto ninto.,val,852
+863,I have finished the homework.,Natapos ko na an takdang aralin.,Natapos ko na yung asigantura ko,train,853
+864,The people in our barangay are kind.,Matao an mga tawo sa barangay mi.,Maboboot yung mga taho sa barangay namo.,train,854
+865,There is a meeting at the barangay hall.,May miting sa barangay hall.,Ikan ning miting sa barangay hall.,val,855
+866,The neighbors help one another.,Nagtitinarabangan an mga kapitbahay.,Gatabangan ang mga magkakapitbahay.,train,856
+867,The surroundings are clean.,Limpyo an palibot.,Maligning yung palibot.,train,857
+868,There are many people at the market.,Dakul an tawo sa merkado.,Dakor taho sa saod.,test,548
+869,There is a fiesta in the village.,May pista sa baryo.,Ikan fiestahan sa villigae.,train,859
+870,It is raining in our area.,Nag-uuran sa amon lugar.,Gauran sa among lugar.,train,860
+871,The road is rough.,Makulog an dalan.,Masakit yung daran.,val,861
+872,Cooperation is important.,Mahalaga an pagtinabangay.,Kooperasyon ay importante.,train,862
+873,Let us take care of our community.,Atamanon ta an satong komunidad.,Alagaan ta yung atong komunidad.,train,863
+874,Where is the market?,Hain an merkado?,Ahin yung saod.,train,864
+875,Where is the hospital?,Hain an ospital?,Ahin yung hospital,train,865
+876,Where is the vehicle terminal?,Hain an sakayan?,Ahin yung terminal ning mga sakyan.,train,866
+877,Where is your house?,Hain an harong mo?,Ahin baray mo?,train,3
+878,Is the place still far?,Harayo pa ba an lugar?,Harayo yung lugar?,train,868
+879,Just keep walking straight.,Diretso sana an paglakaw mo.,Magpanaw ka lang ning deretso.,train,869
+880,Turn left.,Lumiko ka sa wala.,Liko ka sa wala.,train,870
+881,Turn right.,Lumiko ka sa tuo.,Liko sa tuo.,train,871
+882,It is near the church.,Dapit sana sa simbahan.,Harani yung simbahan,train,872
+883,It is across the street.,Nasa tabok kan kalsada.,Sa ibong kalsad alang.,train,873
+884,Let us go to the town center.,Duman kita sa sentro.,Mapunta kita sa sentro,val,874
+885,Just wait here.,Digdia ka sana maghulat.,Maghura ka ditto,train,875
+886,Where shall we meet?,Hain kita magkita?,Sano kita makitaan?,train,876
+887,What time is it?,Anong oras na?,Anong oras na yan?,train,877
+888,I got lost in this place.,Naligaw ako sa lugar na ini.,Nalaog ako sa lugar na to.,train,878
+889,It is still early.,Maaga pa sana.,Maaga pa man.,train,879
+890,I am late.,Huri na ako.,Murhi na ako.,test,880
+891,Wait for a while.,Maghulat ka nin sadit.,Hurat muna ning duwagi,train,881
+892,Maybe tomorrow.,Bwas na lang.,Siguro sa aga.,train,882
+893,Let us start now.,Ngunyan na kita magpoon.,Masugna na kita.,train,883
+894,The weather is hot today.,Mainit an panahon ngunyan.,Mainit yung panahon ninto.,train,884
+895,The rain is heavy.,Makulog an uran.,Makusog yung uran.,test,885
+896,It is windy at the beach.,Mahangin sa baybayon.,Mahangin sa beach.,test,886
+897,The wind is strong.,Makusog an hangin.,Makusog yung hangin.,test,887
+898,I have work tomorrow.,May trabaho ako bwas.,Ikan akong trabaho sa aga.,val,888
+899,I am tired from work.,Pagod ako sa trabaho.,Pagar ako sa trabaho.,train,889
+900,Our work is finished.,Natapos na an trabaho mi.,Tapos na yung among trabaho.,train,890
+901,I am looking for a job.,Naghahanap ako nin trabaho.,Gahanap akong trabaho.,train,891
+902,My head hurts.,Masakit an sakuyang payo.,Mahapdos uro ko.,train,754
+903,I do not feel well.,Dai ako marhay an pakiramdam.,Bukong maayos yung pagmati ko.,val,893
+904,I need medicine.,Kailangan ko nin bulong.,Kaipuhan ko nin burong.,train,894
+905,Rest first.,Magpahuway ka muna.,Pahingaro muna.,val,895
+906,We are waiting for a ride.,Naghulat kami nin sakayan.,Gahurat kami ning sakayan.,train,896
+907,There is a boat at the port.,May bangka sa pantalan.,Ikan ning Bangka sa daungan.,train,897
+908,Let us take care of the trees.,Atamanon ta an mga kahoy.,Ingatan ta yung mga puno.,train,898
+909,Do not throw trash on the ground.,Dai maghaboy nin basura sa salog.,Mae kamo magsabod ning basura.,test,899
+910,Let us clean the beach.,Limpyohan ta an baybayon.,Linigan ta yung beach.,train,900
+911,Clean water is important.,Importante an malinig na tubig.,Malinig na tubig importante.,train,901
+912,Let us protect the animals.,Protektaran ta an mga hayop.,Alagaan ta yung mga hayop.,train,902
+913,Mangroves are very important.,Dakula an kahalagahan kan bakawan.,Importante yung mga bakawan.,train,903
+914,I am happy today.,Masaya ako ngunyan.,Sobrang ogma ko ninto.,val,904
+915,He/She is sad.,Nalulungkot siya.,Malungkot siya.,train,905
+916,I am worried about you.,Nahadit ako saimo.,Gaalala ako saimo.,train,906
+917,I am shy.,Nahihiya ako.,Nasupog ako.,train,907
+918,The child is afraid.,Natatakot an aki.,Natakot yung bata.,train,908
+919,I miss you all.,Namimiss ko kamo.,Namiss ko kamo gabos.,train,909
+920,What is your name?,Ano an ngaran mo?,Ano yung pangaran mo?,val,4
+921,My name is Ana.,An sakuyang ngaran si Ana.,Pangaran ko ay ana.,train,911
+922,Where are you from?,Taga sain ka?,Tagasiin ka?,train,912
+923,I am from Virac.,Taga-Virac ako.,Taga virac ako.,test,913
+924,How old are you?,Pira na an edad mo?,Pilang taon kana?,train,540
+925,What did you do yesterday?,Ano an ginibo mo kahapon?,Ano iggibo kahapon?,train,915
+926,I worked yesterday.,Nagtrabaho ako kahapon.,Nagtrabaho ako kahapon.,train,916
+927,What will you do tomorrow?,Ano an gigibohon mo bwas?,Ano gigibuon mo sa aga?,train,917
+928,May I talk with you?,Pwede ba akong maki-istorya?,Pwede taka kahurunon?,train,918
+929,Do you have time?,May oras ka ba?,Ikan kang oras?,train,919
+930,Can you help me?,Pwede mo ba akong tabangan?,Pwede mo ako tabangan?,test,23
+931,What happened?,Ano an nangyari?,Anong nangyari?,train,921
+932,There is no problem.,Wara nin problema.,Mae man ning problema,test,922
+933,I do not understand.,Dai ko maintindihan.,Mae ko naiintindihan.,train,923
+934,Please repeat that.,Paki-ulit tabi.,Utrohon mo daw,val,924
+935,Please speak slowly.,Dahan-dahan sana an pagsabi mo.,Pwede mag taram ka ning luway.,val,925
+936,Please pass the glass.,Paki-abot tabi an baso.,Paki abot yung baso.,train,926
+937,Please close the door.,Paki-sara tabi an pwertahan.,Pakisara yung purtahan.,val,927
+938,Please open the window.,Paki-abri tabi an bintana.,Paki abrihan yung bintahan.,val,928
+939,Please wait for me.,Paki-hulat tabi sa ako.,Huraton mo ako.,train,929
+940,Please call Mother.,Paki-tawag tabi si nanay.,Tawagan mo si mama.,train,930
+941,Please do not make noise.,Dai tabi mag-ingay.,Mae ka maglibok.,train,931
+942,Please be careful when crossing.,Mag-ingat tabi sa pagtabok.,Mag ingat ka pag tawid.,val,932
+943,I will go to the market.,Maadto ako sa merkado.,Mapunta ako sa saod.,train,933
+944,I is at the market.,Yaon ako sa merkado.,Asa palengke ako,train,934
+945,I came from the market.,Hale ako sa merkado.,Harian ako sa saod.,train,935
+946,You will go to the market.,Maadto ikaw sa merkado.,Mapunta ka sa saod.,val,936
+947,You is at the market.,Yaon ikaw sa merkado.,Asa market ka?,train,937
+948,You came from the market.,Hale ikaw sa merkado.,Harian ka sa saod?,train,938
+949,He/She will go to the market.,Maadto siya sa merkado.,Mapunta pa sana sya sa saod.,train,939
+950,He/She is at the market.,Yaon siya sa merkado.,Asa saod na siya.,train,940
+951,He/She came from the market.,Hale siya sa merkado.,Harian pa sana sya sa saod.,train,941
+952,We will go to the market.,Maadto kami sa merkado.,Mapunta kami sa saod.,train,942
+953,We is at the market.,Yaon kami sa merkado.,Asa market kami.,val,943
+954,We came from the market.,Hale kami sa merkado.,Harian kami sa saod.,test,944
+955,We will go to the market.,Maadto kita sa merkado.,Mapunta kami sa saod.,train,942
+956,We is at the market.,Yaon kita sa merkado.,Asa saod kami.,val,943
+957,We came from the market.,Hale kita sa merkado.,Harian kami sa saod.,test,944
+958,The children will go to the market.,Maadto an mga aki sa merkado.,Yung mga bata mapunta sa saod.,train,948
+959,The children is at the market.,Yaon an mga aki sa merkado.,Yung mga bat asa saod na.,train,949
+960,The children came from the market.,Hale an mga aki sa merkado.,Yung mga bata harian sa saod.,train,950
+961,I will go to the school.,Maadto ako sa eskwelahan.,Mapunta ako sa eskwelahan.,train,951
+962,I is at the school.,Yaon ako sa eskwelahan.,Asa eskwelahana ko.,test,952
+963,I came from the school.,Hale ako sa eskwelahan.,Harian ako sa eskwelahan ako.,train,953
+964,You will go to the school.,Maadto ikaw sa eskwelahan.,Mapunta ka sa eskwelahan?,train,954
+965,You is at the school.,Yaon ikaw sa eskwelahan.,Asa eskwelahan ka?,train,955
+966,You came from the school.,Hale ikaw sa eskwelahan.,Nagpunta ka sa eskwelahan?,test,956
+967,He/She will go to the school.,Maadto siya sa eskwelahan.,Mapunta pa sana siya sa eskwelahan,test,957
+968,He/She is at the school.,Yaon siya sa eskwelahan.,Asa eskwelahan sya.,train,958
+969,He/She came from the school.,Hale siya sa eskwelahan.,Nagpunta sya eskwelahan.,val,959
+970,We will go to the school.,Maadto kami sa eskwelahan.,Mapunta kita sa eskwelahan.,train,951
+971,We is at the school.,Yaon kami sa eskwelahan.,Asa eskwelahan kami.,test,952
+972,We came from the school.,Hale kami sa eskwelahan.,Harian kami sa eskwelahan.,train,953
+973,We will go to the school.,Maadto kita sa eskwelahan.,Mapunta ako sa eskwelahan.,train,951
+974,We is at the school.,Yaon kita sa eskwelahan.,Asa eskwelahana ko.,test,952
+975,We came from the school.,Hale kita sa eskwelahan.,Harian ako sa eskwelahan ako.,train,953
+976,The children will go to the school.,Maadto an mga aki sa eskwelahan.,Mapunta ka sa eskwelahan?,train,954
+977,The children is at the school.,Yaon an mga aki sa eskwelahan.,Asa eskwelahan ka?,train,955
+978,The children came from the school.,Hale an mga aki sa eskwelahan.,Nagpunta ka sa eskwelahan?,test,956
+979,I will go to the church.,Maadto ako sa simbahan.,Mapunta ako sa simabahan.,train,969
+980,I is at the church.,Yaon ako sa simbahan.,Asa simbahan ako.,train,970
+981,I came from the church.,Hale ako sa simbahan.,Harian ako sa simbahan.,train,971
+982,You will go to the church.,Maadto ikaw sa simbahan.,Mapunta ka sa simbahan.,train,969
+983,You is at the church.,Yaon ikaw sa simbahan.,Asa simbahan kana,train,970
+984,You came from the church.,Hale ikaw sa simbahan.,Harian ka sa simbahan.,train,971
+985,He/She will go to the church.,Maadto siya sa simbahan.,Mapunta ako sa simabahan.,train,969
+986,He/She is at the church.,Yaon siya sa simbahan.,Asa simbahan ako.,train,970
+987,He/She came from the church.,Hale siya sa simbahan.,Harian ako sa simbahan.,train,971
+988,We will go to the church.,Maadto kami sa simbahan.,Mapunta ka sa simbahan.,train,969
+989,We is at the church.,Yaon kami sa simbahan.,Asa simbahan kana,train,970
+990,We came from the church.,Hale kami sa simbahan.,Harian ka sa simbahan.,train,971
+991,We will go to the church.,Maadto kita sa simbahan.,Mapunta ako sa simabahan.,train,969
+992,We is at the church.,Yaon kita sa simbahan.,Asa simbahan ako.,train,970
+993,We came from the church.,Hale kita sa simbahan.,Harian ako sa simbahan.,train,971
+994,The children will go to the church.,Maadto an mga aki sa simbahan.,Mapunta ka sa simbahan.,train,969
+995,The children is at the church.,Yaon an mga aki sa simbahan.,Asa simbahan kana,train,970
+996,The children came from the church.,Hale an mga aki sa simbahan.,Harian ka sa simbahan.,train,971
+997,I will go to the hospital.,Maadto ako sa ospital.,Mapunta ako sa hospital.,train,987
+998,I is at the hospital.,Yaon ako sa ospital.,Asa hospital ako.,train,991
+999,I came from the hospital.,Hale ako sa ospital.,Harian ako sa hospital.,train,992
+1000,You will go to the hospital.,Maadto ikaw sa ospital.,Mapunta ka sa hospital.,train,993
+1001,You is at the hospital.,Yaon ikaw sa ospital.,Asa hospital ka,train,991
+1002,You came from the hospital.,Hale ikaw sa ospital.,Nag abot sa hospital,train,992
+1003,He/She will go to the hospital.,Maadto siya sa ospital.,Mpunta sya sa hospital.,train,993
+1004,He/She is at the hospital.,Yaon siya sa ospital.,Asa hospital siya.,test,994
+1005,He/She came from the hospital.,Hale siya sa ospital.,Mapunta ako sa hospital.,train,987
+1006,We will go to the hospital.,Maadto kami sa ospital.,Asa hospital ako.,train,991
+1007,We is at the hospital.,Yaon kami sa ospital.,Harian ako sa hospital.,train,992
+1008,We came from the hospital.,Hale kami sa ospital.,Mapunta ka sa hospital.,train,993
+1009,We will go to the hospital.,Maadto kita sa ospital.,Asa hospital ka,train,991
+1010,We is at the hospital.,Yaon kita sa ospital.,Nag abot sa hospital,train,992
+1011,We came from the hospital.,Hale kita sa ospital.,Mpunta sya sa hospital.,train,993
+1012,The children will go to the hospital.,Maadto an mga aki sa ospital.,Yung mga bata mapunt asa hospital.,test,1002
+1013,The children is at the hospital.,Yaon an mga aki sa ospital.,Yung mga bata asa hospital.,val,1003
+1014,The children came from the hospital.,Hale an mga aki sa ospital.,Yung mga bata harian sa hospital,train,1004
+1015,I will go to the port.,Maadto ako sa pantalan.,Mapunta ako sa duongan,train,1005
+1016,I is at the port.,Yaon ako sa pantalan.,Asa duongan ako,train,1006
+1017,I came from the port.,Hale ako sa pantalan.,Harian ako sa duongan.,train,1007
+1018,You will go to the port.,Maadto ikaw sa pantalan.,Mapunta siya sa duongan.,test,1008
+1019,You is at the port.,Yaon ikaw sa pantalan.,Mapunta ako sa duongan,train,1005
+1020,You came from the port.,Hale ikaw sa pantalan.,Asa duongan ako,train,1006
+1021,He/She will go to the port.,Maadto siya sa pantalan.,Harian ako sa duongan.,train,1007
+1022,He/She is at the port.,Yaon siya sa pantalan.,Mapunta siya sa duongan.,test,1008
+1023,He/She came from the port.,Hale siya sa pantalan.,Mapunta ako sa duongan,train,1005
+1024,We will go to the port.,Maadto kami sa pantalan.,Asa duongan ako,train,1006
+1025,We is at the port.,Yaon kami sa pantalan.,Asa duongan kami.,val,1015
+1026,We came from the port.,Hale kami sa pantalan.,Harian kami sa duongan.,train,1016
+1027,We will go to the port.,Maadto kita sa pantalan.,Mapunta kami sa duongan.,train,1006
+1028,We is at the port.,Yaon kita sa pantalan.,Asa duongan kami.,val,1015
+1029,We came from the port.,Hale kita sa pantalan.,Harian kami sa duongan kami.,train,1016
+1030,The children will go to the port.,Maadto an mga aki sa pantalan.,Mapunta kami sa duongan.,train,1006
+1031,The children is at the port.,Yaon an mga aki sa pantalan.,Asa duongan kami.,val,1015
+1032,The children came from the port.,Hale an mga aki sa pantalan.,Harian kami sa duongan kami.,train,1016
+1033,I will go to the barangay hall.,Maadto ako sa barangay hall.,Mapunta ako sa barangay hall.,train,1023
+1034,I is at the barangay hall.,Yaon ako sa barangay hall.,Asa barangay ako.,train,1024
+1035,I came from the barangay hall.,Hale ako sa barangay hall.,Harian ako sa barangay.,val,1025
+1036,You will go to the barangay hall.,Maadto ikaw sa barangay hall.,Mapunta ka sa barangay hall.,train,1026
+1037,You is at the barangay hall.,Yaon ikaw sa barangay hall.,Asa baranagay hall ka.,val,1025
+1038,You came from the barangay hall.,Hale ikaw sa barangay hall.,Harian ka sa barangay hall.,train,1026
+1039,He/She will go to the barangay hall.,Maadto siya sa barangay hall.,Mapunta siya sa barangay hall.,val,1025
+1040,He/She is at the barangay hall.,Yaon siya sa barangay hall.,Harian ako sa barangay.,val,1025
+1041,He/She came from the barangay hall.,Hale siya sa barangay hall.,Mapunta ka sa barangay hall.,train,1026
+1042,We will go to the barangay hall.,Maadto kami sa barangay hall.,Asa baranagay hall ka.,val,1025
+1043,We is at the barangay hall.,Yaon kami sa barangay hall.,Harian ka sa barangay hall.,train,1026
+1044,We came from the barangay hall.,Hale kami sa barangay hall.,Mapunta siya sa barangay hall.,val,1025
+1045,We will go to the barangay hall.,Maadto kita sa barangay hall.,Harian ako sa barangay.,val,1025
+1046,We is at the barangay hall.,Yaon kita sa barangay hall.,Mapunta ka sa barangay hall.,train,1026
+1047,We came from the barangay hall.,Hale kita sa barangay hall.,Asa baranagay hall ka.,val,1025
+1048,The children will go to the barangay hall.,Maadto an mga aki sa barangay hall.,Harian ka sa barangay hall.,train,1026
+1049,The children is at the barangay hall.,Yaon an mga aki sa barangay hall.,Mapunta siya sa barangay hall.,val,1025
+1050,The children came from the barangay hall.,Hale an mga aki sa barangay hall.,Harian ako sa barangay.,val,1025
+1051,I will go to the house.,Maadto ako sa harong.,Mapunta ako sa baray,train,1041
+1052,I is at the house.,Yaon ako sa harong.,Asa baray ako.,test,1045
+1053,I came from the house.,Hale ako sa harong.,Harian ako sa baray,train,1046
+1054,You will go to the house.,Maadto ikaw sa harong.,Mapunta ka sa baray?,train,1047
+1055,You is at the house.,Yaon ikaw sa harong.,Asa baray ka,test,1045
+1056,You came from the house.,Hale ikaw sa harong.,Harian ka sa baray.,train,1046
+1057,He/She will go to the house.,Maadto siya sa harong.,Mapunta siya sa baray.,train,1047
+1058,He/She is at the house.,Yaon siya sa harong.,Asa baray sya,val,1048
+1059,He/She came from the house.,Hale siya sa harong.,Haria siya sa baray,val,1049
+1060,We will go to the house.,Maadto kami sa harong.,Asa baray ako.,test,1045
+1061,We is at the house.,Yaon kami sa harong.,Harian ako sa baray,train,1046
+1062,We came from the house.,Hale kami sa harong.,Mapunta ka sa baray?,train,1047
+1063,We will go to the house.,Maadto kita sa harong.,Asa baray ka,test,1045
+1064,We is at the house.,Yaon kita sa harong.,Harian ka sa baray.,train,1046
+1065,We came from the house.,Hale kita sa harong.,Mapunta siya sa baray.,train,1047
+1066,The children will go to the house.,Maadto an mga aki sa harong.,Asa baray sya,val,1048
+1067,The children is at the house.,Yaon an mga aki sa harong.,Asa baray ako.,test,1045
+1068,The children came from the house.,Hale an mga aki sa harong.,Harian ako sa baray,train,1046
+1069,I will go to the farm.,Maadto ako sa uma.,Mapunta kami sa burod.,test,1059
+1070,I is at the farm.,Yaon ako sa uma.,Asa burod ako.,train,1060
+1071,I came from the farm.,Hale ako sa uma.,Harian ako sa burod.,train,1061
+1072,You will go to the farm.,Maadto ikaw sa uma.,Mapunta ka sa burod.,train,1062
+1073,You is at the farm.,Yaon ikaw sa uma.,Asa burod ka.,train,1062
+1074,You came from the farm.,Hale ikaw sa uma.,Harian ka sa burod.,train,1062
+1075,He/She will go to the farm.,Maadto siya sa uma.,Mapunta siya s aburod.,train,1062
+1076,He/She is at the farm.,Yaon siya sa uma.,Asa burod siya.,train,1066
+1077,He/She came from the farm.,Hale siya sa uma.,Mapunta ka sa burod.,train,1062
+1078,We will go to the farm.,Maadto kami sa uma.,Asa burod ka.,train,1062
+1079,We is at the farm.,Yaon kami sa uma.,Harian ka sa burod.,train,1062
+1080,We came from the farm.,Hale kami sa uma.,Mapunta siya s aburod.,train,1062
+1081,We will go to the farm.,Maadto kita sa uma.,Mapunta ka sa burod.,train,1062
+1082,We is at the farm.,Yaon kita sa uma.,Asa burod ka.,train,1062
+1083,We came from the farm.,Hale kita sa uma.,Harian ka sa burod.,train,1062
+1084,The children will go to the farm.,Maadto an mga aki sa uma.,Mapunta siya s aburod.,train,1062
+1085,The children is at the farm.,Yaon an mga aki sa uma.,Asa burod siya.,train,1066
+1086,The children came from the farm.,Hale an mga aki sa uma.,Mapunta ka sa burod.,train,1062
+1087,I will go to the beach.,Maadto ako sa baybayon.,Mapunta ako sa dagat,train,1077
+1088,I is at the beach.,Yaon ako sa baybayon.,Asa dagat ako,val,1078
+1089,I came from the beach.,Hale ako sa baybayon.,Harian ako sa dagat,train,1079
+1090,You will go to the beach.,Maadto ikaw sa baybayon.,Mapunta ka sa dagat,val,1080
+1091,You is at the beach.,Yaon ikaw sa baybayon.,Asa dagat ka,train,1081
+1092,You came from the beach.,Hale ikaw sa baybayon.,Harian ka sa dagat,val,1085
+1093,He/She will go to the beach.,Maadto siya sa baybayon.,Mapunt aka sa dagat,val,1085
+1094,He/She is at the beach.,Yaon siya sa baybayon.,Asa dagat sya,train,1084
+1095,He/She came from the beach.,Hale siya sa baybayon.,Harian siya sa dagat,val,1085
+1096,We will go to the beach.,Maadto kami sa baybayon.,Harian ka sa dagat,val,1085
+1097,We is at the beach.,Yaon kami sa baybayon.,Mapunt aka sa dagat,val,1085
+1098,We came from the beach.,Hale kami sa baybayon.,Asa dagat sya,train,1084
+1099,We will go to the beach.,Maadto kita sa baybayon.,Harian siya sa dagat,val,1085
+1100,We is at the beach.,Yaon kita sa baybayon.,Harian ka sa dagat,val,1085
+1101,We came from the beach.,Hale kita sa baybayon.,Harian kami sa dagat,train,1084
+1102,The children will go to the beach.,Maadto an mga aki sa baybayon.,Yung mga bata nagpadagat,train,1092
+1103,The children is at the beach.,Yaon an mga aki sa baybayon.,Yung mga bata asa beach,train,1093
+1104,The children came from the beach.,Hale an mga aki sa baybayon.,Yung mga bata harian sa dagat.,train,1094
+1105,I will go to the town center.,Maadto ako sa sentro.,Mapunta ako sa sentro,test,1095
+1106,I is at the town center.,Yaon ako sa sentro.,Asa sentro ako,val,1096
+1107,I came from the town center.,Hale ako sa sentro.,Nagpa sentro ako,train,1097
+1108,You will go to the town center.,Maadto ikaw sa sentro.,Mapunta ka sa sentro,train,1098
+1109,You is at the town center.,Yaon ikaw sa sentro.,Mapunta ako sa sentro,test,1095
+1110,You came from the town center.,Hale ikaw sa sentro.,Asa sentro ako,val,1096
+1111,He/She will go to the town center.,Maadto siya sa sentro.,Nagpa sentro ako,train,1097
+1112,He/She is at the town center.,Yaon siya sa sentro.,Mapunta ka sa sentro,train,1098
+1113,He/She came from the town center.,Hale siya sa sentro.,Harian sya sa sentro,train,1103
+1114,We will go to the town center.,Maadto kami sa sentro.,Mapunta kami sa sentro,train,1104
+1115,We is at the town center.,Yaon kami sa sentro.,Asa sentro kami.,train,1105
+1116,We came from the town center.,Hale kami sa sentro.,Harian kami sa sentro,train,1106
+1117,We will go to the town center.,Maadto kita sa sentro.,Mapunta kami sa sentro,train,1104
+1118,We is at the town center.,Yaon kita sa sentro.,Asa sentro kami,train,1105
+1119,We came from the town center.,Hale kita sa sentro.,Harian kami sa sentro,train,1106
+1120,The children will go to the town center.,Maadto an mga aki sa sentro.,Yung mga bat asa sentro,train,1110
+1121,The children is at the town center.,Yaon an mga aki sa sentro.,Yung mga bata asa sentro,train,1111
+1122,The children came from the town center.,Hale an mga aki sa sentro.,Yung mga bata harian sa sentro.,val,1112
+1123,I will go to the terminal.,Maadto ako sa terminal.,Mapunta ako sa terminal.,train,1113
+1124,I is at the terminal.,Yaon ako sa terminal.,Asa terminal ako,val,1114
+1125,I came from the terminal.,Hale ako sa terminal.,Harian ako sa terminal,train,1115
+1126,You will go to the terminal.,Maadto ikaw sa terminal.,Mapunta kasa terminal,val,1117
+1127,You is at the terminal.,Yaon ikaw sa terminal.,Asa terminal ka,val,1117
+1128,You came from the terminal.,Hale ikaw sa terminal.,Nagpunta ka sa terminal,val,1117
+1129,He/She will go to the terminal.,Maadto siya sa terminal.,Mapunta sya sa terminal,val,1117
+1130,He/She is at the terminal.,Yaon siya sa terminal.,Mapunta kasa terminal,val,1117
+1131,He/She came from the terminal.,Hale siya sa terminal.,Asa terminal ka,val,1117
+1132,We will go to the terminal.,Maadto kami sa terminal.,Nagpunta ka sa terminal,val,1117
+1133,We is at the terminal.,Yaon kami sa terminal.,Mapunta sya sa terminal,val,1117
+1134,We came from the terminal.,Hale kami sa terminal.,Mapunta kasa terminal,val,1117
+1135,We will go to the terminal.,Maadto kita sa terminal.,Asa terminal ka,val,1117
+1136,We is at the terminal.,Yaon kita sa terminal.,Nagpunta ka sa terminal,val,1117
+1137,We came from the terminal.,Hale kita sa terminal.,Mapunta sya sa terminal,val,1117
+1138,The children will go to the terminal.,Maadto an mga aki sa terminal.,Mapunta kasa terminal,val,1117
+1139,The children is at the terminal.,Yaon an mga aki sa terminal.,Asa terminal ka,val,1117
+1140,The children came from the terminal.,Hale an mga aki sa terminal.,Nagpunta ka sa terminal,val,1117
+1141,I will go to the park.,Maadto ako sa parke.,Mapunta ako sa parke,train,1131
+1142,I is at the park.,Yaon ako sa parke.,Asa parke ako,train,1132
+1143,I came from the park.,Hale ako sa parke.,Harian ako sa parke,train,1133
+1144,You will go to the park.,Maadto ikaw sa parke.,Mapunta ka sa parke,val,1134
+1145,You is at the park.,Yaon ikaw sa parke.,Asa parke ako,train,1132
+1146,You came from the park.,Hale ikaw sa parke.,Harian ako sa parke,train,1133
+1147,He/She will go to the park.,Maadto siya sa parke.,Mapunta sa parke,train,1137
+1148,He/She is at the park.,Yaon siya sa parke.,Asa parke siya,train,1138
+1149,He/She came from the park.,Hale siya sa parke.,Asa parke siya,train,1138
+1150,We will go to the park.,Maadto kami sa parke.,Mapunta kami sa parke,test,1140
+1151,We is at the park.,Yaon kami sa parke.,Asa parke kami,test,1141
+1152,We came from the park.,Hale kami sa parke.,Harian kami sa parke,val,1142
+1153,We will go to the park.,Maadto kita sa parke.,Mapunta kami sa parke,test,1140
+1154,We is at the park.,Yaon kita sa parke.,Asa parke na kami,test,1141
+1155,We came from the park.,Hale kita sa parke.,Hari kami sa parke,val,1142
+1156,The children will go to the park.,Maadto an mga aki sa parke.,Yung mga bata sa parke,train,1146
+1157,The children is at the park.,Yaon an mga aki sa parke.,Yung mga bata sa parke,train,1146
+1158,The children came from the park.,Hale an mga aki sa parke.,Yun mga bat aharian sa parke,train,1148
+1159,I will go to the kitchen.,Maadto ako sa kusina.,Mapunta ako sa kusina,train,1149
+1160,I is at the kitchen.,Yaon ako sa kusina.,Asa kusina ako,test,1150
+1161,I came from the kitchen.,Hale ako sa kusina.,Harian ako sa kusina,train,1151
+1162,You will go to the kitchen.,Maadto ikaw sa kusina.,Mapunta ka sa kusina,train,1155
+1163,You is at the kitchen.,Yaon ikaw sa kusina.,Asa kusina ka,val,1156
+1164,You came from the kitchen.,Hale ikaw sa kusina.,Harian ka sa kusina,train,1151
+1165,He/She will go to the kitchen.,Maadto siya sa kusina.,Mapunta siya sa kusina,train,1155
+1166,He/She is at the kitchen.,Yaon siya sa kusina.,Asa kusina siya,val,1156
+1167,He/She came from the kitchen.,Hale siya sa kusina.,Harian ako sa kusina,train,1151
+1168,We will go to the kitchen.,Maadto kami sa kusina.,Mapunta ka sa kusina,train,1155
+1169,We is at the kitchen.,Yaon kami sa kusina.,Asa kusina ka,val,1156
+1170,We came from the kitchen.,Hale kami sa kusina.,Harian ka sa kusina,train,1151
+1171,We will go to the kitchen.,Maadto kita sa kusina.,Mapunta siya sa kusina,train,1155
+1172,We is at the kitchen.,Yaon kita sa kusina.,Asa kusina siya,val,1156
+1173,We came from the kitchen.,Hale kita sa kusina.,Harian ako sa kusina,train,1151
+1174,The children will go to the kitchen.,Maadto an mga aki sa kusina.,Mapunta ka sa kusina,train,1155
+1175,The children is at the kitchen.,Yaon an mga aki sa kusina.,Harian ako sa kusina,train,1151
+1176,The children came from the kitchen.,Hale an mga aki sa kusina.,Mapunta ka sa kusina,train,1155
+1177,I will go to the bedroom.,Maadto ako sa kwarto.,Asa kusina ka,val,1156
+1178,Yaon ako sa kwarto.,I is at the bedroom.,Asa kwarto ako,train,1168
+1179,Hale ako sa kwarto.,I came from the bedroom.,Harian ako sa kwarto,val,1169
+1180,Maadto ikaw sa kwarto.,You will go to the bedroom.,Mapunta ka sa kwarto,train,1173
+1181,Yaon ikaw sa kwarto.,You is at the bedroom.,Asa kwarto ka?,train,1174
+1182,Hale ikaw sa kwarto.,You came from the bedroom.,Harian ka sa kwarto,train,1172
+1183,Maadto siya sa kwarto.,He/She will go to the bedroom.,Nagluwas ka sa kwarto,train,1173
+1184,Yaon siya sa kwarto.,He/She is at the bedroom.,Asa kwarto siya,train,1174
+1185,Hale siya sa kwarto.,He/She came from the bedroom.,Harian sya sa kwarto,train,1175
+1186,Maadto kami sa kwarto.,We will go to the bedroom.,Mapunta kami sa kwarto,train,1172
+1187,Yaon kami sa kwarto.,We is at the bedroom.,Mapunta ka sa kwarto,train,1173
+1188,Hale kami sa kwarto.,We came from the bedroom.,Asa kwarto ka?,train,1174
+1189,Maadto kita sa kwarto.,We will go to the bedroom.,Harian ka sa kwarto,train,1172
+1190,Yaon kita sa kwarto.,We is at the bedroom.,Nagluwas ka sa kwarto,train,1173
+1191,Hale kita sa kwarto.,We came from the bedroom.,Asa kwarto siya,train,1174
+1192,Maadto an mga aki sa kwarto.,The children will go to the bedroom.,Harian sya sa kwarto,train,1175
+1193,Yaon an mga aki sa kwarto.,The children is at the bedroom.,Mapunta kami sa kwarto,train,1172
+1194,The children came from the bedroom.,Hale an mga aki sa kwarto.,Yung mga bata nagluwas harian sa kwarto,test,1184
+1195,I will go to the office.,Maadto ako sa opisina.,Mapunta ako sa opisina,val,1185
+1196,I is at the office.,Yaon ako sa opisina.,Asa opisina ako,val,1186
+1197,I came from the office.,Hale ako sa opisina.,Harian ako sa opisina,train,1187
+1198,You will go to the office.,Maadto ikaw sa opisina.,Mapunta ka sa kusina,train,1155
+1199,You is at the office.,Yaon ikaw sa opisina.,Asa opisina ka,train,1189
+1200,You came from the office.,Hale ikaw sa opisina.,Harian ka sa opisina,train,1190
+1201,He/She will go to the office.,Maadto siya sa opisina.,Mapunta siya sa opisina,train,1191
+1202,He/She is at the office.,Yaon siya sa opisina.,Asa opisina siya,train,1192
+1203,He/She came from the office.,Hale siya sa opisina.,Harian siya sa opisina,train,1193
+1204,We will go to the office.,Maadto kami sa opisina.,Mapunta kami sa opisina,train,1194
+1205,We is at the office.,Yaon kami sa opisina.,Asa opisina kami,train,1195
+1206,We came from the office.,Hale kami sa opisina.,Harian kami sa opisina,train,1196
+1207,We will go to the office.,Maadto kita sa opisina.,Mapunta kami sa opisina,train,1194
+1208,We is at the office.,Yaon kita sa opisina.,Asa opisina kami,train,1195
+1209,We came from the office.,Hale kita sa opisina.,Hari kami sa opisina,train,1196
+1210,The children will go to the office.,Maadto an mga aki sa opisina.,Mapunta siya sa opisna,test,1200
+1211,The children is at the office.,Yaon an mga aki sa opisina.,Yung mga bata sa opisina,train,1201
+1212,The children came from the office.,Hale an mga aki sa opisina.,Yung mga bata hari sa opisina,val,1202
+1213,I will go to the mountain.,Maadto ako sa bukid.,Mapunta ako sa bukid,test,1203
+1214,I is at the mountain.,Yaon ako sa bukid.,Asa bukid ako,train,1204
+1215,I came from the mountain.,Hale ako sa bukid.,Hari ako sa bukid,train,1205
+1216,You will go to the mountain.,Maadto ikaw sa bukid.,Mapunta ako sa bukid,test,1203
+1217,You is at the mountain.,Yaon ikaw sa bukid.,Asa bukiad ako,val,1207
+1218,You came from the mountain.,Hale ikaw sa bukid.,Harian ka sa bukid,train,1208
+1219,He/She will go to the mountain.,Maadto siya sa bukid.,Asa bukid siya,train,1209
+1220,He/She is at the mountain.,Yaon siya sa bukid.,Nagpanukid siya,train,1210
+1221,He/She came from the mountain.,Hale siya sa bukid.,Harian siya sa bukid,train,1211
+1222,We will go to the mountain.,Maadto kami sa bukid.,Mapunta kami sa bukid,train,1212
+1223,We is at the mountain.,Yaon kami sa bukid.,Asa bukid kami,test,1213
+1224,We came from the mountain.,Hale kami sa bukid.,Hari kami sa bukid,train,1214
+1225,We will go to the mountain.,Maadto kita sa bukid.,Mapunta kami sa bukid,train,1212
+1226,We is at the mountain.,Yaon kita sa bukid.,Asa bukid kami,test,1213
+1227,We came from the mountain.,Hale kita sa bukid.,Harian kami sa bukid,train,1214
+1228,The children will go to the mountain.,Maadto an mga aki sa bukid.,Yung mga bata mapunta sa bukid,train,1218
+1229,The children is at the mountain.,Yaon an mga aki sa bukid.,Yung mga bata asa bukid,train,1219
+1230,The children came from the mountain.,Hale an mga aki sa bukid.,Yung mga bata nag abot harian sa bukid,train,1220
+1231,I will go to the creek.,Maadto ako sa sapa.,Mapunta ako sa sapa,test,1221
+1232,I is at the creek.,Yaon ako sa sapa.,Asa sapa ako,train,1222
+1233,I came from the creek,Hale ako sa sapa.,Harian ako sa sapa,train,1226
+1234,You will go to the creek.,Maadto ikaw sa sapa.,Mapunta ka sa sapa,train,1227
+1235,You is at the creek.,Yaon ikaw sa sapa.,Asa sapa ka,test,1225
+1236,You came from the creek.,Hale ikaw sa sapa.,Harian ka s sapa,train,1226
+1237,He/She will go to the creek.,Maadto siya sa sapa.,Mapunta siya sa sapa,train,1227
+1238,He/She is at the creek.,Yaon siya sa sapa.,Mapunta ako sa sapa,test,1221
+1239,He/She came from the creek.,Hale siya sa sapa.,Asa sapa ako,train,1222
+1240,We will go to the creek.,Maadto kami sa sapa.,Harian ako sa sapa,train,1226
+1241,We is at the creek.,Yaon kami sa sapa.,Mapunta ka sa sapa,train,1227
+1242,We came from the creek.,Hale kami sa sapa.,Asa sapa ka,test,1225
+1243,We will go to the creek.,Maadto kita sa sapa.,Harian ka s sapa,train,1226
+1244,We is at the creek.,Yaon kita sa sapa.,Mapunta siya sa sapa,train,1227
+1245,We came from the creek.,Hale kita sa sapa.,Hari kami sa sapa,test,1225
+1246,The children will go to the creek.,Maadto an mga aki sa sapa.,Yung mga bata asa sapa,train,1236
+1247,The children is at the creek.,Yaon an mga aki sa sapa.,Yung mga bata harian sa sapa,train,1237
+1248,The children came from the creek.,Hale an mga aki sa sapa.,Yung mag bata hari sa sapa,train,1238
+1249,I will go to the store.,Maadto ako sa tindahan.,Mapunta ako sa tindahan,train,1239
+1250,I is at the store.,Yaon ako sa tindahan.,Asa tindahan ako,train,1240
+1251,I came from the store.,Hale ako sa tindahan.,Harian ako sa tindahan,train,1241
+1252,You will go to the store.,Maadto ikaw sa tindahan.,Mapunta ka sa tindahan,train,1242
+1253,You is at the store.,Yaon ikaw sa tindahan.,Mapunta ako sa tindahan,train,1239
+1254,You came from the store.,Hale ikaw sa tindahan.,Asa tindahan ako,train,1240
+1255,He/She will go to the store.,Maadto siya sa tindahan.,Harian ako sa tindahan,train,1241
+1256,He/She is at the store.,Yaon siya sa tindahan.,Mapunta ka sa tindahan,train,1242
+1257,He/She came from the store.,Hale siya sa tindahan.,Hari siya sa tindhan,train,1247
+1258,We will go to the store.,Maadto kami sa tindahan.,Mapunta kami sa tindahan,test,1248
+1259,We is at the store.,Yaon kami sa tindahan.,hari kami sa tindahan.,test,1248
+1260,We came from the store.,Hale kami sa tindahan.,Hari kami sa tindahan.,test,1248
+1261,We will go to the store.,Maadto kita sa tindahan.,Mapunta kita sa tindahan.,test,1248
+1262,We is at the store.,Yaon kita sa tindahan.,Mapunta kita sa tindahan.,test,1248
+1263,We came from the store.,Hale kita sa tindahan.,Hari kami sa tindahan.,test,1248
+1264,The children will go to the store.,Maadto an mga aki sa tindahan.,Mapunta yung mga bata sa tindahan.,val,1254
+1265,The children is at the store.,Yaon an mga aki sa tindahan.,Harian yung mga bata sa tindahan.,train,1255
+1266,The children came from the store.,Hale an mga aki sa tindahan.,Harian yung mga bata sa tindahan.,train,1255
+1267,I will go to the playground.,Maadto ako sa palaran.,Mapunta ako sa palaran.,train,1257
+1268,I is at the playground.,Yaon ako sa palaran.,Harian ako sa palaran.,train,1258
+1269,I came from the playground.,Hale ako sa palaran.,Hari ako sa palaran.,train,1262
+1270,You will go to the playground.,Maadto ikaw sa palaran.,Mapunta ka sa palaran.,train,1263
+1271,You is at the playground.,Yaon ikaw sa palaran.,Harian ka sa palaran.,train,1257
+1272,You came from the playground.,Hale ikaw sa palaran.,Hari ka sa palaran.,train,1262
+1273,He/She will go to the playground.,Maadto siya sa palaran.,Mapunata siya sa palaran.,train,1263
+1274,He/She is at the playground.,Yaon siya sa palaran.,Mapunta ako sa palaran.,train,1257
+1275,He/She came from the playground.,Hale siya sa palaran.,Harian ako sa palaran.,train,1258
+1276,We will go to the playground.,Maadto kami sa palaran.,Hari ako sa palaran.,train,1262
+1277,We is at the playground.,Yaon kami sa palaran.,Mapunta ka sa palaran.,train,1263
+1278,We came from the playground.,Hale kami sa palaran.,Harian ka sa palaran.,train,1257
+1279,We will go to the playground.,Maadto kita sa palaran.,Hari ka sa palaran.,train,1262
+1280,We is at the playground.,Yaon kita sa palaran.,Mapunata siya sa palaran.,train,1263
+1281,We came from the playground.,Hale kita sa palaran.,Mapunta ako sa palaran.,train,1257
+1282,The children will go to the playground.,Maadto an mga aki sa palaran.,Harian ako sa palaran.,train,1258
+1283,The children is at the playground.,Yaon an mga aki sa palaran.,Hari ako sa palaran.,train,1262
+1284,The children came from the playground.,Hale an mga aki sa palaran.,Mapunta ka sa palaran.,train,1263
+1285,I will go to the library.,Maadto ako sa librarya.,Mapunta ako sa librarya.,test,1275
+1286,I is at the library.,Yaon ako sa librarya.,Hari ako sa librarya.,train,1276
+1287,I came from the library.,Hale ako sa librarya.,Hari ako sa librarya.,train,1276
+1288,You will go to the library.,Maadto ikaw sa librarya.,Mapunta ka sa librarya.,train,1278
+1289,You is at the library.,Yaon ikaw sa librarya.,Asa librarya ka,train,1279
+1290,You came from the library.,Hale ikaw sa librarya.,Hari ikaw sa librarya.,train,1280
+1291,He/She will go to the library.,Maadto siya sa librarya.,Mapunta siya sa librarya.,train,1281
+1292,He/She is at the library.,Yaon siya sa librarya.,Hari siya sa librarya.,train,1282
+1293,He/She came from the library.,Hale siya sa librarya.,Hale siya sa librarya.,train,1283
+1294,We will go to the library.,Maadto kami sa librarya.,Maadto kami sa librarya.,val,1284
+1295,We is at the library.,Yaon kami sa librarya.,Yaon kami sa librarya.,train,1285
+1296,We came from the library.,Hale kami sa librarya.,Hale kami sa librarya.,train,1286
+1297,We will go to the library.,Maadto kita sa librarya.,Maadto kita sa librarya.,val,1284
+1298,We is at the library.,Yaon kita sa librarya.,Yaon kita sa librarya.,train,1285
+1299,We came from the library.,Hale kita sa librarya.,Hale kita sa librarya.,train,1286
+1300,The children will go to the library.,Maadto an mga aki sa librarya.,Maadto an mga aki sa librarya.,val,1290
+1301,The children is at the library.,Yaon an mga aki sa librarya.,Asa librarya yung mga bata,train,1291
+1302,The children came from the library.,Hale an mga aki sa librarya.,Hari ang mga bata sa librarya.,train,1292
+1303,How much is the rice?,Gurano an presyo kan bugas?,Apila ang presyo ning bagas?,train,1293
+1304,I will buy rice.,Magbakal ako nin bugas.,Magbakar ako nin bagas,val,1294
+1305,There is plenty of rice in the store.,Dakul an bugas sa tindahan.,Dakor ang bagas sa tindahan.,val,1295
+1306,Do you still have rice?,May bugas pa ba kamo?,May bagas pa ba kamo?,train,1296
+1307,We have rice at home.,May bugas kami sa harong.,May bagas kami sa baray,val,1297
+1308,Rice is needed every day.,Kinahanglan an bugas sa adlaw-adlaw.,Kaipuhan ang bagas sa ur ardaw.,val,1298
+1309,How much is the fish?,Gurano an presyo kan isda?,Apila an presyo nin isda?,train,1299
+1310,I will buy fish.,Magbakal ako nin isda.,Nagbakar ako nin isda.,test,1300
+1311,There is plenty of fish in the store.,Dakul an isda sa tindahan.,Dakor an isda sa tindahan.,train,1301
+1312,Do you still have fish?,May isda pa ba kamo?,May isda pa ba kamo?,train,1302
+1313,We have fish at home.,May isda kami sa harong.,May isda kami sa baray.,test,1303
+1314,Fish is needed every day.,Kinahanglan an isda sa adlaw-adlaw.,Kaipo ang isda ur ardaw,train,1304
+1315,How much is the vegetables?,Gurano an presyo kan utan?,Apila yung utam,val,1305
+1316,I will buy vegetables.,Magbakal ako nin utan.,Mabakr ako ning utan,test,1306
+1317,There is plenty of vegetables in the store.,Dakul an utan sa tindahan.,Dakor utan sa tindahan,test,1307
+1318,Do you still have vegetables?,May utan pa ba kamo?,Ikan pa kamo ning utan,train,1308
+1319,We have vegetables at home.,May utan kami sa harong.,Ikan kami utan,train,1309
+1320,Vegetables is needed every day.,Kinahanglan an utan sa adlaw-adlaw.,Kaipo yung utan ur ardaw,test,1310
+1321,How much is the meat?,Gurano an presyo kan karne?,Apila yung karne,train,1311
+1322,I will buy meat.,Magbakal ako nin karne.,Mabakar ako nin karne,train,1312
+1323,There is plenty of meat in the store.,Dakul an karne sa tindahan.,Dakor karne sa tindahan,test,1313
+1324,Do you still have meat?,May karne pa ba kamo?,Ikan pa kamo ning karne,train,1314
+1325,We have meat at home.,May karne kami sa harong.,Ikan kami ning karne sa baray,train,1315
+1326,Meat is needed every day.,Kinahanglan an karne sa adlaw-adlaw.,Kaipo yungkarne ur aradw,train,1316
+1327,How much is the water?,Gurano an presyo kan tubig?,Apila yung tubig,train,1317
+1328,I will buy water.,Magbakal ako nin tubig.,Mabkar ako tubig,test,1318
+1329,There is plenty of water in the store.,Dakul an tubig sa tindahan.,Dakor uya ning tubig,test,1319
+1330,Do you still have water?,May tubig pa ba kamo?,Iakn pa kamo tubig,train,1320
+1331,We have water at home.,May tubig kami sa harong.,Ikan kaming tubig sa baray,train,1321
+1332,Water is needed every day.,Kinahanglan an tubig sa adlaw-adlaw.,Kaipo yung tubig ur ardaw,train,1322
+1333,How much is the coffee?,Gurano an presyo kan kape?,Apila yung kape,test,1323
+1334,I will buy coffee.,Magbakal ako nin kape.,Mabakr ako ning kape,test,1324
+1335,There is plenty of coffee in the store.,Dakul an kape sa tindahan.,Dakor kapi sa tindahan,val,1325
+1336,Do you still have coffee?,May kape pa ba kamo?,Ikan ka pa kape,train,1326
+1337,We have coffee at home.,May kape kami sa harong.,Ikan kaming kape sa baray,train,1327
+1338,Coffee is needed every day.,Kinahanglan an kape sa adlaw-adlaw.,Kaipo yung kape ur ardaw,train,1328
+1339,How much is the bread?,Gurano an presyo kan tinapay?,Apila yung tinapay,train,1329
+1340,I will buy bread.,Magbakal ako nin tinapay.,Mabakar ako ning tinapay,train,1330
+1341,There is plenty of bread in the store.,Dakul an tinapay sa tindahan.,Dakor tinapay sa tindahan,val,1331
+1342,Do you still have bread?,May tinapay pa ba kamo?,Ikan pa kamo ning tinapay,train,1332
+1343,We have bread at home.,May tinapay kami sa harong.,Ikan kaming tinapay sa baray,train,1333
+1344,Bread is needed every day.,Kinahanglan an tinapay sa adlaw-adlaw.,Kaipo yung tinapay ur ardaw,train,1334
+1345,How much is the fruit?,Gurano an presyo kan prutas?,Apila yung prutas,train,1335
+1346,I will buy fruit.,Magbakal ako nin prutas.,Mabakar ako prutas,test,1336
+1347,There is plenty of fruit in the store.,Dakul an prutas sa tindahan.,Dakor ning prutas sa tindahan,train,1337
+1348,Do you still have fruit?,May prutas pa ba kamo?,Ikan ka pang prutas,val,1338
+1349,We have fruit at home.,May prutas kami sa harong.,Ikan kaming prutas sa baray,train,1339
+1350,Fruit is needed every day.,Kinahanglan an prutas sa adlaw-adlaw.,Yung prutas kaipo ur ardaw,train,1340
+1351,How much is the medicine?,Gurano an presyo kan gamot?,Apila yung burong,train,1341
+1352,I will buy medicine.,Magbakal ako nin gamot.,Mabakr ako burong,train,1342
+1353,There is plenty of medicine in the store.,Dakul an gamot sa tindahan.,Dakor ning burong sa tindahan,train,1343
+1354,Do you still have medicine?,May gamot pa ba kamo?,Ikan pa kamo ning burong,train,1344
+1355,We have medicine at home.,May gamot kami sa harong.,Ikan pa kaming burong sa baray,train,1345
+1356,Medicine is needed every day.,Kinahanglan an gamot sa adlaw-adlaw.,Kaipo yung burong ur ardaw,train,1346
+1357,How much is the book?,Gurano an presyo kan libro?,Apila yung libro,val,1347
+1358,I will buy book.,Magbakal ako nin libro.,Mabakr ako libro,val,1348
+1359,There is plenty of book in the store.,Dakul an libro sa tindahan.,Dakor libro sa tindahan,train,1349
+1360,Do you still have book?,May libro pa ba kamo?,Ikan ka pa libro,test,1350
+1361,We have book at home.,May libro kami sa harong.,Ikan kaming libro sa baray,train,1351
+1362,Book is needed every day.,Kinahanglan an libro sa adlaw-adlaw.,Kaipo yung libro ur ardaw,train,1352
+1363,How much is the pencil?,Gurano an presyo kan lapis?,Apila yung lapis,test,1353
+1364,I will buy pencil.,Magbakal ako nin lapis.,Mabakar ako lapis,train,1354
+1365,There is plenty of pencil in the store.,Dakul an lapis sa tindahan.,Dakor lapis sa tindahan,train,1355
+1366,Do you still have pencil?,May lapis pa ba kamo?,Ikan ka pa lapis,test,1356
+1367,We have pencil at home.,May lapis kami sa harong.,Ikan kaming lapis sa baray,train,1357
+1368,Pencil is needed every day.,Kinahanglan an lapis sa adlaw-adlaw.,Kaipo yung lapis ur ardaw,val,1358
+1369,How much is the paper?,Gurano an presyo kan papel?,Apila yung papel,train,1359
+1370,I will buy paper.,Magbakal ako nin papel.,Mabakar ako ning papel,test,1360
+1371,There is plenty of paper in the store.,Dakul an papel sa tindahan.,Dakor papel sa tindahan,train,1361
+1372,Do you still have paper?,May papel pa ba kamo?,Ikan pa kamo ning papel,val,1362
+1373,We have paper at home.,May papel kami sa harong.,Ikan kaming papel sa baray,train,1363
+1374,Paper is needed every day.,Kinahanglan an papel sa adlaw-adlaw.,Kaipo yung papel ur ardaw,train,1364
+1375,How much is the clothes?,Gurano an presyo kan damit?,Apila yung bado,train,1365
+1376,I will buy clothes.,Magbakal ako nin damit.,Mabakar ako ning bado,train,1366
+1377,There is plenty of clothes in the store.,Dakul an damit sa tindahan.,Dakor bado sa tindahan,train,1367
+1378,Do you still have clothes?,May damit pa ba kamo?,Ikan pa kamong bado,train,1368
+1379,We have clothes at home.,May damit kami sa harong.,Ikan kaming bado sa baray,test,1369
+1380,Clothes is needed every day.,Kinahanglan an damit sa adlaw-adlaw.,Kaipo yung bado ur ardaw,train,1370
+1381,How much is the shoes?,Gurano an presyo kan sapatos?,Apila yung sapatos,train,1371
+1382,I will buy shoes.,Magbakal ako nin sapatos.,Mabakar ako sapatos,val,1372
+1383,There is plenty of shoes in the store.,Dakul an sapatos sa tindahan.,Dakor sapatos sa tindahan,train,1373
+1384,Do you still have shoes?,May sapatos pa ba kamo?,Ikan ka pang sapatos,train,1374
+1385,We have shoes at home.,May sapatos kami sa harong.,Ikan kami sapatos sa baray,train,1375
+1386,Shoes is needed every day.,Kinahanglan an sapatos sa adlaw-adlaw.,Kaipo ang sapatos ur ardaw,train,1376
+1387,How much is the umbrella?,Gurano an presyo kan payong?,Apila yung payong,train,1377
+1388,I will buy umbrella.,Magbakal ako nin payong.,Mabakar ako ning payong,val,1378
+1389,There is plenty of umbrella in the store.,Dakul an payong sa tindahan.,Dakor payong sa tindahan,train,1379
+1390,Do you still have umbrella?,May payong pa ba kamo?,Ikan ka pang payong,test,1380
+1391,We have umbrella at home.,May payong kami sa harong.,Ikan kaming payog sa baray,test,1381
+1392,Umbrella is needed every day.,Kinahanglan an payong sa adlaw-adlaw.,Ung payong kaipuhan ur ardaw,train,1382
+1393,How much is the soap?,Gurano an presyo kan sabon?,Apila yung sabon,train,1383
+1394,I will buy soap.,Magbakal ako nin sabon.,Mabakar akong sabon,train,1384
+1395,There is plenty of soap in the store.,Dakul an sabon sa tindahan.,Dakor ning sabon sa tindahan,train,1385
+1396,Do you still have soap?,May sabon pa ba kamo?,Ikan pa kamong sabon,train,1386
+1397,We have soap at home.,May sabon kami sa harong.,Ikan kaming sabon sa baray,train,1387
+1398,Soap is needed every day.,Kinahanglan an sabon sa adlaw-adlaw.,Yung sabon kaipuhan ur ardaw,train,1388
+1399,How much is the oil?,Gurano an presyo kan langis?,Apila yung lana,test,1389
+1400,I will buy oil.,Magbakal ako nin langis.,Mabakar ako ning lana,train,1390
+1401,There is plenty of oil in the store.,Dakul an langis sa tindahan.,Dakor lana sa baray,train,1391
+1402,Do you still have oil?,May langis pa ba kamo?,Iakn pa kamong lana,train,1392
+1403,We have oil at home.,May langis kami sa harong.,Ikan kaming lana sa baray,train,1393
+1404,Oil is needed every day.,Kinahanglan an langis sa adlaw-adlaw.,Ung lana kaipo ur aradw,train,1394
+1405,How much is the sugar?,Gurano an presyo kan asukal?,Appila yung asukar,train,1395
+1406,I will buy sugar.,Magbakal ako nin asukal.,Mabakar ako asukar,test,1396
+1407,There is plenty of sugar in the store.,Dakul an asukal sa tindahan.,Grabing asukar sa baray,train,1397
+1408,Do you still have sugar?,May asukal pa ba kamo?,Ikan pa kamo asukar,train,1398
+1409,We have sugar at home.,May asukal kami sa harong.,Ikan kaming asukar sabaray,train,1399
+1410,Sugar is needed every day.,Kinahanglan an asukal sa adlaw-adlaw.,Ung asukar kaipo ur ardaw,train,1400
+1411,How much is the salt?,Gurano an presyo kan asin?,Apila man yung asin,train,1401
+1412,I will buy salt.,Magbakal ako nin asin.,Mabakar ako ning asin,test,1402
+1413,There is plenty of salt in the store.,Dakul an asin sa tindahan.,Dakor ning asin sa baray,train,1403
+1414,Do you still have salt?,May asin pa ba kamo?,Ikan pa kamo asin,train,1404
+1415,We have salt at home.,May asin kami sa harong.,Ika kaming gatas sa baray,val,1405
+1416,Salt is needed every day.,Kinahanglan an asin sa adlaw-adlaw.,Yung asin kaipo ur ardaw,train,1406
+1417,How much is the milk?,Gurano an presyo kan gatas?,Apila man yun gatas,val,1407
+1418,I will buy milk.,Magbakal ako nin gatas.,Mabakar ako ning gatas,train,1408
+1419,There is plenty of milk in the store.,Dakul an gatas sa tindahan.,Dakor ning gatas sa baray,train,1409
+1420,Do you still have milk?,May gatas pa ba kamo?,Ikan pa kamong gatas sa baray,val,1410
+1421,We have milk at home.,May gatas kami sa harong.,Ikan kaming gatas sa baray,train,1411
+1422,Milk is needed every day.,Kinahanglan an gatas sa adlaw-adlaw.,Yung gatas kaipo ur ardaw,train,1412
+1423,How much is the banana?,Gurano an presyo kan saging?,Apila man yung saging,test,1413
+1424,I will buy banana.,Magbakal ako nin saging.,Mabakr ako ning saging,train,1414
+1425,There is plenty of banana in the store.,Dakul an saging sa tindahan.,Dakor ning saging sa baray,train,1415
+1426,Do you still have banana?,May saging pa ba kamo?,Ikan pa kamong saging,train,1416
+1427,We have banana at home.,May saging kami sa harong.,Yung saging kaipo ur ardaw,train,1417
+1428,Banana is needed every day.,Kinahanglan an saging sa adlaw-adlaw.,,train,1418
+1429,How much is the coconut?,Gurano an presyo kan niyog?,Apila yung lubi,train,1419
+1430,I will buy coconut.,Magbakal ako nin niyog.,Mabakr akong lubi,train,1420
+1431,There is plenty of coconut in the store.,Dakul an niyog sa tindahan.,Dakor lubi sa tindahan,train,1421
+1432,Do you still have coconut?,May niyog pa ba kamo?,Ika pa kamo ning lubi,train,1422
+1433,We have coconut at home.,May niyog kami sa harong.,Ikan kaming lubi sa baray,test,1423
+1434,Coconut is needed every day.,Kinahanglan an niyog sa adlaw-adlaw.,Yung lubi kaipuha ur ardaw,val,1424
+1435,How much is the corn?,Gurano an presyo kan mais?,Apila man yung mais,train,1425
+1436,I will buy corn.,Magbakal ako nin mais.,Mabakar ako ning mani,test,1426
+1437,There is plenty of corn in the store.,Dakul an mais sa tindahan.,Dakor nin mais sa tindahan,train,1427
+1438,Do you still have corn?,May mais pa ba kamo?,Iakn pa kamong mais,train,1428
+1439,We have corn at home.,May mais kami sa harong.,Ikan kaming mais sa baray,test,1429
+1440,Corn is needed every day.,Kinahanglan an mais sa adlaw-adlaw.,Yung mais kaipo ur ardaw,train,1430
+1441,How much is the wood?,Gurano an presyo kan kahoy?,Apila man yung kahoy,train,1431
+1442,I will buy wood.,Magbakal ako nin kahoy.,Mabakar ako ning kahoy,train,1432
+1443,There is plenty of wood in the store.,Dakul an kahoy sa tindahan.,Kadakor ning kahoy sa baray,train,1433
+1444,Do you still have wood?,May kahoy pa ba kamo?,Ikan pa kamo ning kahoy,train,1434
+1445,We have wood at home.,May kahoy kami sa harong.,Ikan kaming kahoy sa baray,val,1435
+1446,Wood is needed every day.,Kinahanglan an kahoy sa adlaw-adlaw.,Yung kahoy kaipuhan ur ardaw,train,1436
+1447,How much is the seed?,Gurano an presyo kan binhi?,Apila yung punla,train,1437
+1448,I will buy seed.,Magbakal ako nin binhi.,Mabakra akong punla,train,1438
+1449,There is plenty of seed in the store.,Dakul an binhi sa tindahan.,Dakor punla sa baray,train,1439
+1450,Do you still have seed?,May binhi pa ba kamo?,Ikan pa kamong punla sainyo?,train,1440
+1451,We have seed at home.,May binhi kami sa harong.,Ikan kaming punla s abaray,train,1441
+1452,Seed is needed every day.,Kinahanglan an binhi sa adlaw-adlaw.,Yung punla kaipuhan ur ardaw,train,1442
+1453,How much is the fertilizer?,Gurano an presyo kan abono?,Apila yung abuno,val,1443
+1454,I will buy fertilizer.,Magbakal ako nin abono.,Mabakar akong abuno,test,1444
+1455,There is plenty of fertilizer in the store.,Dakul an abono sa tindahan.,Dakor ning abuno sa tindahan,train,1445
+1456,Do you still have fertilizer?,May abono pa ba kamo?,Ikan pa kamong bahog,train,1446
+1457,We have fertilizer at home.,May abono kami sa harong.,Ikan kaming bahog sa baray,train,1447
+1458,Fertilizer is needed every day.,Kinahanglan an abono sa adlaw-adlaw.,Yung abuno kaipuhan ur ardaw,train,1448
+1459,How much is the animal feed?,Gurano an presyo kan feeds?,Pila man yung halaga ning bahog,train,1449
+1460,I will buy animal feed.,Magbakal ako nin feeds.,Mabakar ako ning bahog,val,1450
+1461,There is plenty of animal feed in the store.,Dakul an feeds sa tindahan.,Dakor ning bahog sa tindahan,train,1451
+1462,Do you still have animal feed?,May feeds pa ba kamo?,Ikan pa kamo parok sa baray?,test,1452
+1463,We have animal feed at home.,May feeds kami sa harong.,Ikan kaming parok na igabahog sa baray,val,1453
+1464,Animal feed is needed every day.,Kinahanglan an feeds sa adlaw-adlaw.,Pag bahog sa parok permi kaipo ur ardaw,test,1454
+1465,How much is the egg?,Gurano an presyo kan itlog?,Pilang sugok,train,1455
+1466,I will buy egg.,Magbakal ako nin itlog.,Mabkar ako ning sugok,val,1456
+1467,There is plenty of egg in the store.,Dakul an itlog sa tindahan.,Dakor sugok sa tindahan,train,1457
+1468,Do you still have egg?,May itlog pa ba kamo?,Ikan pa kamo sugok?,train,1458
+1469,We have egg at home.,May itlog kami sa harong.,Ikan kaming sugok sa baray,train,1459
+1470,My mother is preparing breakfast for the family.,So sakuyang ina nag handa ning pamahawan ning pamilya,Yung mama ko nag handa ning pamahawan,test,1460
+1471,My father went to the farm early this morning.,So sakuyang ama nag punta sa bukid ning agap.,Yung papa ko nag punta sa burod ning agap,test,1461
+1472,We will clean the house this afternoon.,Malinig kami ning harong sa udto.,Lilimpyahan namo yung baray nintong udto,train,1462
+1473,My younger brother is feeding the chickens.,So sakuyang nguhod gapakakan nin manok.,Yung nguhod kong pugto igabahog yung mga manok,train,1463
+1474,Please close the door before you leave.,Pakisarado ang pinto bago ka maghali.,Paki sara yung pwertahan pag hari mo,train,1464
+1475,I forgot to bring my umbrella.,Nalingawan ko magdala nin paying.,Nalimutan ko idara yung paying ko,test,1465
+1476,We need to buy vegetables at the market.,Kaipuhan ta magbakal utan sa saod.,Kaipuhan ta magbakar ning gulay sa saod,train,1466
+1477,The fishermen returned home with their catch.,So parapanila nag uli dala an saindang dakop.,Yung para isda nagparibod na dar ayung kiyang nakuha,train,1467
+1478,The farmer planted rice in the field.,So para uma nagtanom ning paloy sa bukid.,Yung para uma nag tanaman ning paray sa uma,test,1468
+1479,The plants need water every day.,An pananom gakaipo nin tubig urualdaw.,Yung pananom gakaipo ning baribhi uruardaw,train,1469
+1480,My neighbor is building a new house.,So samuyang kanatad gapagibo nin bagong harong.,Yung kapitbahay namo gapatindog ning bagong baray,val,1470
+1481,The children are playing near the river.,Gapaninyaw an mga kaakian halani sa salog.,Gapaninyaw yung mga bata sa sarog,test,1471
+1482,Please wait for the bus at the terminal.,Paki hurat na sana an bus sa terminal.,Mag hurat ka ning bus sa terminal,test,1472
+1483,The road to the village is very narrow.,Maisot an agihan masiring sa village.,Yung agihan papuntang vllage mapiot,train,1473
+1484,We arrived at the school before the class started.,Nag abot kami eskwelahan bago pa man mag puon an klase.,Nag abot kami sa ekwelahan bago pa mag sugna yung klase,train,1474
+1485,The teacher asked us to answer the questions.,So maestra igsabihan kami na simbagan ang hapot.,Igsabihan kami ning maestro na simbagan namo yung hingunay,train,1475
+1486,I studied hard because I wanted to pass.,Nag adal ako tad gusto ko makapasa,Nag adar ako tad gusto ko makapasa,test,1476
+1487,My friend invited me to their birthday celebration.,Ig imbitaran kami nin sakuyan barkada sa selebrasyon.,Yung barkada ko ig imbitaran ako,train,1477
+1488,We should respect our elders.,Dapat natong igalang ang satuyang kamagurangan.,Dapat tang igarang yung mga magurang sa ato,val,1478
+1489,Everyone helped clean the community hall.,Nagtabang an gabos maglinig sa community hall.,Nag tabang sa pag limpya ning komunidad ang gabos,train,1479
+1490,The health worker visited our neighborhood yesterday.,An health worker nag bisita samuyang kanatad kaso udma.,Yung health worker nag bisita sa among kapitbahay kahapon,test,1480
+1491,"I have a headache, so I need to rest.","Maludog an payo ko, -kaya mapahimgalo ako.",Ikan akong kalintura kaya kaipuhan ko magpahingaro,test,1481
+1492,Please take your medicine after eating.,Painom an saimongbulong pakakaon.,Paki inom yung burong mo pakakaon,train,1482
+1493,My grandmother likes telling stories about the past.,An sakuyang lola mahilig mag istorya nin mga nakaagi.,Yung lola ko gusto magpar istorya ning mga manungod sa nakaagi,train,1483
+1494,We visited our relatives during the holiday.,Igabisita namo an samuyang kapamilyang kapag holiday.,Iga bisita namo yung kamag anak namo kpag bakasyon,test,1484
+1495,The electricity went out last night.,Nawaran nin kuryente kasu udma.,Nawaran ning kuryenti kahapon,test,1485
+1496,Please charge my phone before we leave.,Paki saksak ang sakuyang selpon bago kita maghali,Paki charge yung selpon ko bago kamo mag hari,test,1486
+1497,I cannot find my keys anywhere.,Dai ko nahahanap an sakuyang susi maski na sain,Mae ko nahahnap yung susi maski siin,train,1487
+1498,The dog is barking outside the house.,So ayam gatahol sa luwas kan halong,Ga layat yung ayam sa luwas ning baray,test,1488
+1499,We must keep our surroundings clean.,Dapat panalitihon ang kapalibutan na malinig.,Dapat perming malinig an palibot,train,1489
+1500,Do not throw garbage into the river.,Dae magsabod nin basura sa ilog.,Mae magsabod ning basura sa sarog,val,1490
+1501,The community will hold a meeting tomorrow.,Mapa miting an komunidad sa aga.,Yung komunidad mapa miting sa aga,test,1491

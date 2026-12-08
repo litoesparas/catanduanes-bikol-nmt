@@ -1,0 +1,4 @@
+column,sentences,tokens,types,TTR,root_TTR,hapax_share_of_types,mean_len_words,median_len_words,max_len_words,nllb_subwords_per_word
+english,1492,9105,1201,0.1319,12.59,0.485,6.1,6.0,20,1.139
+southern,1491,8020,1481,0.1847,16.54,0.59,5.38,5.0,17,1.393
+northern,1491,7729,1523,0.1971,17.32,0.565,5.18,4.0,15,1.375

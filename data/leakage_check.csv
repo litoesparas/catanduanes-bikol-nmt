@@ -1,0 +1,7 @@
+text_space,split_a,split_b,shared_sentences
+english,train,val,0
+english,train,test,0
+english,val,test,0
+bikol (either dialect),train,val,0
+bikol (either dialect),train,test,0
+bikol (either dialect),val,test,0

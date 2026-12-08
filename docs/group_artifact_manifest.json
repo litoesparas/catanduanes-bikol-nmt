@@ -1,0 +1,31 @@
+{
+  "origin": "Group files supplied on 8 December 2026; original dataset and splits retained at user request.",
+  "files": {
+    "bikol_nmt.py": "46234afdf693fd91b1fba65a50a5ea1d06bbee7a4b51bdfc0dc00e0f27b09a3f",
+    "train.py": "b6184d95c48bc0b9f55f62cfd9036fe23955e746b477922610d59c281e6cc8b1",
+    "adapter/adapter_config.json": "3c51dac67eb1dd8961fa7f4bd3041706c488260a675f41ceddca7868ce306839",
+    "adapter/adapter_model.safetensors": "6094c83eb99826ab6de56e1a58a539004d9dfe17164d3d25a2a51b50e0f0cc8f",
+    "adapter/sentencepiece.bpe.model": "14bb8dfb35c0ffdea7bc01e56cea38b9e3d5efcdcb9c251d6b40538e1aab555a",
+    "adapter/special_tokens_map.json": "992bd4ed610d644d6823081937bcc91bb8878dd556cea4ae5327f2480361330e",
+    "adapter/tokenizer.json": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665",
+    "adapter/tokenizer_config.json": "d1aa8c3697d3e35674f97b5b7e9c99d22b010f528e80140257d97316be90d044",
+    "adapter/train_config.json": "4ee1ecd22b7b0fdc7efe9a8800e3ea7d3bc92a734d7f5772c2120bc57fed60f2",
+    "data/cleaned_parallel_corpus.csv": "80f159ab2e3b1481d0ce90af0cf3f33ef6e51ff3123aa121cc53d80724205aa9",
+    "data/cleaned_parallel_corpus.json": "1767ce46a6df7f4688c41fbfa62851fa35549d1dc5ff3a331cd680b176d3c567",
+    "data/cleaning_report.json": "20289bcb41e00cb39a28b1497dce9245fdffd99c3cec088731fb01ad09c647fe",
+    "data/flagged_rows_for_review.csv": "1b9a4b5f8d41bd9a7ee94d2a519645c751e01a7e29469a7d8cc75476758b9250",
+    "data/leakage_check.csv": "446d63c6d8718c808fd8c785ff43b4b9a83d0b906eb91d562494fc4f402a2472",
+    "data/raw_corpus.csv": "42ead501254ac7f65d6370ec1b3b49c8e30e84f5e4c43afc4d73487df08292da",
+    "data/spelling_variant_candidates.csv": "e511a0a29e35cde760747dee32849d759ffec169ffbd3c9dbda94296b42e5f55",
+    "results/sample_translations_val.csv": "9a72687a8f30a063d1a594687d6544818425c5e608064dab053ecf766f6e7a72",
+    "results/training_log.csv": "eeae283c91be7819cf893a29e802cf99b44f0ce7a8200c0f08e0fe3ecfa02c73",
+    "data/analysis/vocab_overlap.csv": "e154a8a3ddcab9e97064ad5d48ff6e7e2683d08a948b5a27e34b728379c5050a",
+    "data/analysis/vocab_stats.csv": "2971148aa8b1c8fee27cd7e3d30fd0c8ee9551e94a25aff606012bd975bb26ed",
+    "data/splits/test.csv": "a0f8c5d50c2e2f39057cc095ccfcd5ef48054c974c629a915b36e093f3495e90",
+    "data/splits/train.csv": "200f03e0e3c9faddc83352fcc0a77b2fbc4e2ca5fbe29eaba528cd01c35da23a",
+    "data/splits/val.csv": "54203edd5bb05d44b6b8d5c5c6b3368ec2e24351ddcb6c494e9dca0dcc05db8f"
+  },
+  "base_revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+  "language_mapping": "Original bcl_Latn maps to <unk> ID3; preserved for checkpoint compatibility, not claimed as native NLLB support.",
+  "training_provenance": "Original notebook and exact original package versions not provided; adapter weights and logs supplied by group."
+}

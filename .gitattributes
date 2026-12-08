@@ -1,0 +1,2 @@
+# Preserve exact frozen CSV and adapter bytes across platforms.
+* -text
