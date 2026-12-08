@@ -2,7 +2,7 @@
 
 Catanduanes Bikol translation between English and the Southern and Northern dialects, using an NLLB LoRA adapter. The project includes the original training notebook, a local web interface, an API, feedback storage and evaluation scripts. The existing dataset, splits and adapter are retained.
 
-**Current status:** training outputs and component checks are included; final model evaluation is pending. See `SUBMISSION_STATUS.txt` for the remaining steps.
+**Current status:** real baseline/LoRA evaluation, CPU latency, adapter reload and API results are recorded in `results/`. Browser-control evidence is a separately labelled UI fixture test. AI-assisted error annotations are included. Cover fields remain blank at the user's request. See `SUBMISSION_STATUS.txt` before uploading.
 
 ## Contents
 
@@ -66,7 +66,7 @@ The API returns status, translated text, a token-probability score, measured inf
 
 ## Measure final performance
 
-After fixing the evaluation protocol, run:
+The recorded evaluation is complete. To reproduce it without overwriting the recorded results, use the supplementary notebook to reconstruct a separate project folder with fresh results, then run there:
 
 ```powershell
 .\.venv\Scripts\python.exe evaluate.py --batch-size 8
@@ -88,15 +88,15 @@ Use `notebooks/Bikol_NMT_Phase1_2_Colab_Original.ipynb` to inspect the group's o
 
 The original notebook has export output and an interactive translation cell that can reuse an in-memory model; it does not prove a fresh disk reload. It has no final held-out baseline/LoRA scores or API latency benchmark. Its `bcl_Latn` support claim remains in the original source but is contradicted by the tokenizer check documented above.
 
-Open the supplementary `notebooks/Appendix_C_Full_Code.ipynb` in Jupyter from the extracted project folder for the added application/evaluation workflow. It reconstructs complete source into a separate folder. Training is optional and disabled. Neither notebook was rerun during this review. Appendix C of the report prints the complete original code cells and the added application/evaluation source without duplicating the matching training modules.
+Open the supplementary `notebooks/Appendix_C_Full_Code.ipynb` in Jupyter from the extracted project folder for the added application/evaluation workflow. It reconstructs complete source into a separate folder. Training is optional and disabled. The original notebook was not rerun. The added evaluation code was executed separately; its results and versions are recorded in `results/evaluation_manifest.json`. Appendix C of the report prints the complete original code cells and the added application/evaluation source without duplicating the matching training modules.
 
 The dataset and splits are fixed at the user's instruction. No data collection, row replacement, reconciliation or retraining is planned in this package; existing counts and flags remain documented limitations.
 
-Fill the report cover, review the reflection/AI disclosure, and keep unmeasured results visibly unavailable. The report must not present unit-test output, validation samples or supplied training losses as a measured test-set comparison.
+Fill the report cover and actual repository link, then review the reflection and AI-assisted error annotations. The report separates the new held-out results from the original validation sample diagnostic and from UI fixture tests.
 
 ## Repository and LMS submission
 
-1. Create a GitHub/GitLab repository on your account. Use a visibility/access setting your instructor can open.
+1. Open your existing GitHub/GitLab repository. Check that your instructor can open it.
 2. Upload the project contents, including subfolders. Do not upload `.venv/`, `runtime/`, API keys or passwords.
 3. Confirm corpus/model redistribution permission. The NLLB base has its own CC-BY-NC-4.0 terms; retain attribution. No full base weights are bundled here.
 4. Upload the adapter files (or create a ZIP of `adapter/`) as a repository release if required and insert the actual release/repository URLs in the report.
@@ -114,4 +114,15 @@ The local assembly history, if included, records only actual current assembly wo
 - FastAPI testing: https://fastapi.tiangolo.com/tutorial/testing/
 - PyTorch installation: https://pytorch.org/get-started/locally/
 
-AI assistance was used for assembly, diagnostics, new application/evaluation code, notebook reconstruction and report drafting. See Section 7 and the file manifests; the group must disclose any additional tools it used.
+AI assistance was used for assembly, diagnostics, application/evaluation code, notebook reconstruction, error annotations and report drafting. See Section 7 and the file manifests; the group must disclose any additional tools it used.
+
+## Recorded test results
+
+Southern Catanduanes Bikol to English, 223 frozen test rows per condition, greedy decoding and batch size 8.
+
+| Model | BLEU | chrF++ | TER (lower is better) |
+|---|---:|---:|---:|
+| baseline | 3.945 | 19.438 | 118.790 |
+| lora | 45.712 | 58.577 | 45.409 |
+
+See `results/evaluation_manifest.json` for metric signatures and versions, `test_predictions.csv` for all outputs, and `latency.csv` for CPU timing. The LoRA means exceed the 300 ms target at all three measured input lengths. `error_analysis_reviewed.csv` contains 40 AI-assisted annotations, not independent native-speaker validation. The source, references and splits were not changed.
