@@ -7,3 +7,4 @@ runtime/
 node_modules/
 base_model/
 *.partial
+~$*

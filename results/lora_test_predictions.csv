@@ -1,0 +1,224 @@
+source_row,source_text,reference,prediction
+3,Kamusta ka?,How are you?,How are you?
+8,So ina galuto ning kakanon.,The mother is cooking food.,Mother is cooking food.
+15,So mga tawo galakaw ss dalan.,The people are walking on the road.,The people are walking along the road.
+16,Gadakop ning sila yung mangingisda.,The fisherman is catching fish.,They are catching the fisherman.
+25,Pwede mo akong tuwangan?,Can you help me?,Can you help me?
+41,Nag-andam ning pamahaw si Nanay.,Mother prepared breakfast.,Mother prepared breakfast.
+45,Nagkakawat ang mga aki sa luwas.,The children are playing outside.,The children are playing outside.
+53,Nagngirisi ang mga aki sa istorya.,The children laughed at the story.,The children sang about the story.
+56,Nag-aadal ang estudyante para sa eksaminasyon.,The student is reviewing for the examination.,The student is studying for the examination.
+63,Nagbabaribi ning mga tanom si Nanay.,Mother is watering the plants.,Mother cultivated plants.
+66,Nagbiyahe ang sakong manoy pasiring sa Virac.,My older brother traveled to Virac.,My niece travelled to Virac.
+67,Nagbayad ako para sa sakong binakal.,I paid for my purchase.,I paid for my purchase.
+90,Inapon ning sakong manoy ang basura.,My older brother threw away the garbage.,My older sister is dumping the trash.
+95,Nagbati ang mga estudyante sa maestra.,The students greeted the teacher.,The students listened to the teacher.
+98,Nagtaas ning kamot ang estudyante.,The student raised a hand.,The student raised his hand.
+116,Binari niya ang mga tanom. ),He watered the plants.,He planted the plants.
+120,Nagtabang ang mga aki sa pag-ani.,The children helped with the harvest.,The children helped with the harvesting.
+122,Nag-andam siya ning hikot.,He prepared the fishing net.,He prepared rice.
+132,Nagpapangadyi ang pamilya kada Domingo.,The family prays every Sunday.,The family meets every Sunday.
+133,Nagtipon ang mga tawo para sa Misa.,The people gathered for Mass.,The people gathered for Mass.
+137,"Halat muna, may nalingawan ako sa itaas.","Hold on, I forgot something upstairs.","Please, there's something left at the top."
+140,Nag-text na daw sinda kung anong oras sinda maabot?,Did they text what time they're arriving?,Have they texted already what time they will arrive?
+143,Hain na daw ang sakong tsinelas?,Where could my slippers be?,Where is my celery?
+144,"Atiyan na lang naton yan ayuson, pagal pa ako.","Let's fix that later, I'm still tired.","Let's just fix that, I'm still waiting."
+147,"Sige na, mag-enot ka na sa sainda.","Go ahead, you go ahead of them.","Alright, just give them a hug."
+148,Basi maubusan kita kung maghaloy pa kita.,We might run out if we take too long.,Let's finish if we still have some time left.
+163,Kumusta na daw sinda duman?,How are they doing over there anyway?,How are they doing here?
+165,Harani na daw kita? Nananakit na ang hawak ko.,Are we close yet? My body's getting sore.,Are we even close? My fingernail is already sore.
+177,Dai ko man aram kung nata nagin arog kaiyan.,I don't know either why it turned out like that.,I don't even know if that's what happened.
+180,"Kamamata ko pa lang man, nagtuturog-turog pa.","I just woke up too, still sleepy.","I'm still awake, still sleeping."
+188,Kaabot-abot ko pa lang man hali sa luwas.,I just got home from outside too.,I only managed to get to the outside.
+191,Maray ka talaga kaiyan.,You're really good at that.,You really are beautiful like that.
+193,Basi mahuri kita kung maghaloy pa kita.,We might be late if wew take any longer.,Let's wait until we're late.
+200,Binakal mo na ang mga kaipuhan?,Did you already buy what's needed?,Have you finished filling the needs?
+208,Ang rikas naubos kaito.,That ran out so fast.,The rope is broken right now.
+211,Kadakul na naman ning tanga digdi.,There are so many ants here again.,There's plenty of food here again.
+219,Sa aga na lang yan.,That can just be tomorrow.,That's only in the morning.
+226,Nakaturug sinda sa tukawan.,They fell asleep on the chair.,They came from the right.
+230,"Okay lang, wara man nabari.","It's all good, nothing broke.","All right, there's no sign of anything going wrong."
+231,Maghugas muna ako ning kamot.,I'll wash my hands first.,I will wash my hands first.
+236,Nahiling ko sinda kanina harani sa tindahan.,I saw them earlier near the store.,I saw them earlier near the store.
+249,Medyo maluya ang signal digdi sa laog.,The signal is kinda weak inside here.,The signal here is a little weak.
+257,Pakihiling tabi kung nakasara na ang kalan.,Please check if the stove is turn off already.,Please check if the shelf is already closed.
+259,Medyo hugak ako magluto ngunyan na banggi.,I'm feeling a bit lazy to cook tonight.,I am a bit tired cooking today.
+264,Ang rikas magdaragko ning mga aki ngunyan.,Kids seems to grow up so fast nowadays.,The children are singing right now.
+272,Sabihan mo ako pag nakauli ka na sa harong.,Let me know once you get home.,Tell me when you are home.
+285,Ang sawsawan garo kaipuhan pa ning diit na timpla.,The dipping sauce seems to need a bit more seasoning.,Just a few more need a little bit of a treat.
+287,Kanina pa sinda naghahalat sa lindong.,They've been waiting in the shade for a while now.,They already wait at the shed.
+294,Hain naton ibubutang ang mga gulay?,Where are we going to put the vegetables.,Where do we put the vegetables?
+315,"Dai mo yan pagbayaan sa saldang, basi matunaw.","Don't leave that in the sun, it might melt.","Don't leave that on the beach, it will melt."
+320,Dagdagan mo pa ning diit na tubig.,Add just a little more water.,Add even a little more water.
+325,"Dai ka na maghadit, maabot na man sinda atiyan.","Don't worry anymore, they're coming soon too.","Don't worry anymore, they'll be coming soon."
+328,Nahiling mo na ang mga bagong tanom sa gilid?,Have you seen the new plants along the side yet?,Have you seen the new plants by the side?
+329,"Dai mo muna yan pagnami-namitan, mapapaso ang dila mo.","Don't taste that yet, you'll burn your tongue.","Don't touch that, your tongue will get cold."
+332,Basi mawara kita kung warang palatandaan.,We might get lost if there are no landmarks.,Let's get lost without any signs.
+335,Nata garo naghihidali ka nang maghali?,Why do you seem like you're in a rush to leave.,Are you waiting for lunch?
+336,Nakakasupog kung maghagad pa kita ning dagdag.,It's embarrassing if we ask for more.,It's a shame if we still need more.
+340,Probaran mo muna namitan bago ka magtaram ning arog kaiyan.,Try tasting it before you say something like that.,Try it first before you start feeling like that.
+352,Igwa ka pang klase o trabaho atiyan na hapon?,Do you still have class or work later this afternoon.,Do you still have class or work to do this afternoon?
+367,Hakuton mo na ang mga sinampay bago mag-ambon.,Bring in the laundry before it drizzles.,Just look at the seeds before they start ripening.
+395,Huli guminana yung sakuyang tugang ning inot sa pagkanta.,My younger sister won a first place in singing.,My older brother took a long rest from singing.
+416,hain ka masakay ning dyip o ban pauli sa Virac atiyan?,Where will you ride a jeepney or van going back to Virac later?,Where do you buy rice or banana from going to Virac today?
+420,Wara pa sa harong si manoy hali pa kanina pang aga.,My sibling has not come home since this morning.,"Uncle is still home today, but he/she is going home early."
+438,Kadakul ning nagkikiskis na bitoon sa langit ngunyan na banggi.,Many stars are twinkling in the sky tonight.,There are so many bright stars in the sky this afternoon.
+441,"Paalam sa saindong gabos, buda mag-ingat sa pag-uli.","Goodbye, everyone, and take care on your way home.","Take your time, take care when you go home."
+442,Habo kong maghali sa luwas ngunyan ta mainit ang panahon.,I don't feel like going outside today because the weather is hot.,I don't want to go outside now because the weather is hot.
+444,Nag-eskwela kami nin aga.,We go to school early.,We went to school this morning.
+447,Igwa kaming eksam sa matematika ngunyan.,We have a mathematics exam today.,We passed the math exam today.
+449,Sinusunod namon ang mga surundon sa klasrum.,We follow the classroom rules.,We follow the instructions at the classroom.
+456,Dai nagduman sa eskwelahan ang sakong amigo/amiga ngunyan ta may helang.,My friend did not attend school today because he or she was sick.,My friend didn't go to school because he/she was having trouble.
+458,Nagkua ako ning makapal na habol ta malipot ang duros.,I got a thick blanket because the wind was cold.,I bought a heavy bag because the pain is heavy.
+460,Nahiling mi ang halas harani sa likod ning harong.,We saw a snake near the back of the house.,We saw the snake near the back of the house.
+466,Dai ka magbakal ning alak kung wara man lang okasyon.,Don't buy alcohol if there is no occasion.,Don't buy wine if there's no occasion.
+469,"Bawal magmura, lalo na kung may mga aking nagdangog harani.","Swearing is bad, especially when there are children listening nearby.","Swimming is not allowed, especially if my friends are nearby."
+475,Dai ta dapat husgaran ang iba base sa hitsura ta bako iyan ang nagpapahiling kung sisay sinda.,We should not judge others by their appearance because it does not define their character.,Let us not judge others based on their looks because that's not what determines who they are.
+477,Nagtanom ako ning manlain-lain na gulay sa natad para igwa kaming maani.,I planted different kinds of vegetables in our yard so that we would have something to harvest.,I planted many different vegetables in the fields to give us food.
+478,Maugmang nagsasayaw ang mga kabataan sa entablado mantang nagtutugtog ang banda.,The young people are happily dancing on the stage while the band is playing.,The young people danced beautifully on the stage while the band played.
+480,"Anong ngaran mo, buda taga sain ka?","What is your name, and where are you from?","What is your name, where are you from?"
+485,"Dai mo paglaktawan ang pagkakan, lalo na kung busy ka sa pag-aadal.","Don't skip meals, especially when you are busy studying.","Don't forget to eat, especially if you are busy with studying."
+505,Maraot ang namit ning pagkakan,The food tastes bad,The sweet taste of food is bad
+508,Dai ko aram ang sinasabi mo,I don't know what you're saying,I don't know what you're talking about
+511,San ka maabot digdi?,When will you arive here?,When will you get there?
+519,Malinig hilingon ang bado mo,Your clothes look clean,Your clothes are clean.
+523,Hugak ako,I feel lazy,I am hungry
+525,Hain ka na?,Where are you?,Where are you now?
+532,Tainong tinampo ini hali digdi?,Which way is it from here?,Who put that here?
+556,Maugma ang gabos ngunyan,Everyone is happy today,The road is nice now
+557,Kadakul ning tawo sa saod,There are many people at the market,There is plenty of people in the market.
+559,Uya ako sa harong,I am at home,I is at the house.
+560,Nakaistar sa tahaw ang lamesa,The table standa in middle,The table is set on the table
+564,Pindoton ko ang ilawan,I am turning off the light,I am lighting the light
+566,Igwa kaming ayam sa harong,We have dog at home,We have a dog at home.
+570,Mainit sa laog ning harong,Its hot inside the house,It's hot in the house.
+582,Mahal ang pagkakan duman,The food there is expensive,The food is expensive.
+588,Magkaon kita sa luwas,Let's eat outside,Let us eat outside.
+589,Dai ako kumakan ning karne,I don't eat meat,I don't eat meat
+611,Pakiabot tabi ning tubig.,Please give me water.,Please pass the water.
+619,Magluwas ako.,I am going outside.,I will go outside.
+621,Pakitukaw.,Please sit down.,Wake up.
+631,Nakasara ang bintana.,The window is closed.,The window is closed.
+650,Nagdadangog ang mga estudyante.,The students are listening.,The students listened.
+659,Magdangog kang maray.,Listen carefully.,Listen to the play.
+665,Ngunyan an na aldaw,What day is it?,This is the day
+667,Pagal ako,I'm tired,I am a child
+684,Awat kana duman sa saod,You were at the market for a long time.,Come from the market
+685,Dae ko daw alam pigapalatalam mo,I don't know what you're talking about.,I don't know what you're talking about
+693,Ano kana,How are you?,What is that?
+700,Ga adal pako,I'm still studying.,I am learning from myself
+713,Magparibod kana ta banggi na,Come home because it's already night,Wait here because it's already dark
+716,Dae akong aki,I don't have a child,I don't have any children
+720,Magbakal ka ng ulamon,Go buy a dish / viand already,You will buy fish.
+728,Mahali ka na naman,You're leaving again,Come on back
+753,Magpunta na kamo uya,Come here already / You all come here now,Come here already
+761,Bagi kang ayam,You look like a dog,Give it to the dog
+766,Dae ta man baga isi no ano talaga nagyare sainda,I really don't know what really happened to them.,We don't even know what really happened to them.
+767,Dae mo an pagpangisgan ta diman an isi,"Don't keep scolding him/her over and over, because he/she doesn't even know anything anyway",Don't fish that there's no fish there
+769,Dae talaga an malaog ta dae bagang imo na dala,He/She really won't go in / won't go to school because he/she doesn't have any money with him/her.,It really doesn't work that way because you don't have any left over
+773,Igwa ba talaga laog o dai ta yapay sugotan man sana huba ako ni ate Vea,Is there really class or not? Because Ate Vea keeps teasing / joking with me.,Is that really lame or not because what did sister Vea tell me?
+784,Mas gurang ka baga sainya tangata gipay alog nya ika kaan,"You're older than him/her, right? So why is he/she treating you like that?",You look bigger than him/her because he/she gave you something to give.
+790,Naduduhay na ako,I feel like taking a dump,I'm already broke
+791,Dae an sinda makakua,They won't be able to get,They can't get it
+801,Sain sya inaki,Where was he/she born?,Where is he/she from?
+803,Bako man an uya gailok,He/She doesn't live here.,That's not even there
+804,"Bako ko an aki, aki an ni madi",That's my friend's child.,"I don't have any children, it's not my children"
+807,Bako man nime an kahangan,That's not even a container.,That's not the reason
+814,Dae ta man baga matatalam na hiniwas nya ta dai man nita nahiling,We can't really say he/she touched it since we didn't see it.,It looks like he/she didn't know that he/she was going to get out because he/she didn't see that.
+839,May tubig sa gripo.,There is water in the faucet.,There is water in the faucet.
+846,Gutom na ako.,I am hungry.,I am hungry.
+850,Malamig an tubig.,The water is cold.,The water is cold.
+868,Dakul an tawo sa merkado.,There are many people at the market.,There is plenty of people in the market.
+890,Huri na ako.,I am late.,I'm late.
+895,Makulog an uran.,The rain is heavy.,The rain is heavy.
+896,Mahangin sa baybayon.,It is windy at the beach.,It's so hot on the beach.
+897,Makusog an hangin.,The wind is strong.,The wind is strong.
+909,Dai maghaboy nin basura sa salog.,Do not throw trash on the ground.,Don't throw trash on the floor.
+923,Taga-Virac ako.,I am from Virac.,I came from Virac.
+930,Pwede mo ba akong tabangan?,Can you help me?,Can you help me?
+932,Wara nin problema.,There is no problem.,There's no problem.
+954,Hale kami sa merkado.,We came from the market.,We came from the market.
+957,Hale kita sa merkado.,We came from the market.,We came from the market.
+962,Yaon ako sa eskwelahan.,I is at the school.,I is at the school.
+966,Hale ikaw sa eskwelahan.,You came from the school.,You came from the school.
+967,Maadto siya sa eskwelahan.,He/She will go to the school.,He/She will go to the school.
+971,Yaon kami sa eskwelahan.,We is at the school.,We is at the school.
+974,Yaon kita sa eskwelahan.,We is at the school.,We is at the school.
+978,Hale an mga aki sa eskwelahan.,The children came from the school.,The children came from the school.
+1004,Yaon siya sa ospital.,He/She is at the hospital.,He/She is at the hospital.
+1012,Maadto an mga aki sa ospital.,The children will go to the hospital.,The children will go to the hospital.
+1018,Maadto ikaw sa pantalan.,You will go to the port.,You will go to the port.
+1022,Yaon siya sa pantalan.,He/She is at the port.,He/She is at the port.
+1052,Yaon ako sa harong.,I is at the house.,I is at the house.
+1055,Yaon ikaw sa harong.,You is at the house.,You is at the house.
+1060,Maadto kami sa harong.,We will go to the house.,We will go to the house.
+1063,Maadto kita sa harong.,We will go to the house.,We will go to the house.
+1067,Yaon an mga aki sa harong.,The children is at the house.,The children is at the house.
+1069,Maadto ako sa uma.,I will go to the farm.,I will go to the farm.
+1105,Maadto ako sa sentro.,I will go to the town center.,I will go to the town center.
+1109,Yaon ikaw sa sentro.,You is at the town center.,You is at the town center.
+1150,Maadto kami sa parke.,We will go to the park.,We will go to the park.
+1151,Yaon kami sa parke.,We is at the park.,We is at the park.
+1153,Maadto kita sa parke.,We will go to the park.,We will go to the park.
+1154,Yaon kita sa parke.,We is at the park.,We is at the park.
+1160,Yaon ako sa kusina.,I is at the kitchen.,I is at the kitchen.
+1194,Hale an mga aki sa kwarto.,The children came from the bedroom.,The children came from the room.
+1210,Maadto an mga aki sa opisina.,The children will go to the office.,The children will go to the office.
+1213,Maadto ako sa bukid.,I will go to the mountain.,I will go to the mountain.
+1216,Maadto ikaw sa bukid.,You will go to the mountain.,You will go to the mountain.
+1223,Yaon kami sa bukid.,We is at the mountain.,We is at the mountain.
+1226,Yaon kita sa bukid.,We is at the mountain.,We is at the mountain.
+1231,Maadto ako sa sapa.,I will go to the creek.,I will go to the creek.
+1235,Yaon ikaw sa sapa.,You is at the creek.,You is at the creek.
+1238,Yaon siya sa sapa.,He/She is at the creek.,He/She is at the creek.
+1242,Hale kami sa sapa.,We came from the creek.,We came from the creek.
+1245,Hale kita sa sapa.,We came from the creek.,We came from the creek.
+1258,Maadto kami sa tindahan.,We will go to the store.,We will go to the store.
+1259,Yaon kami sa tindahan.,We is at the store.,We is at the store.
+1260,Hale kami sa tindahan.,We came from the store.,We came from the store.
+1261,Maadto kita sa tindahan.,We will go to the store.,We will go to the store.
+1262,Yaon kita sa tindahan.,We is at the store.,We is at the store.
+1263,Hale kita sa tindahan.,We came from the store.,We came from the store.
+1285,Maadto ako sa librarya.,I will go to the library.,I will go to the library.
+1310,Magbakal ako nin isda.,I will buy fish.,I will buy fish.
+1313,May isda kami sa harong.,We have fish at home.,We have fish at home.
+1316,Magbakal ako nin utan.,I will buy vegetables.,I will buy vegetables.
+1317,Dakul an utan sa tindahan.,There is plenty of vegetables in the store.,There is plenty of vegetables in the store.
+1320,Kinahanglan an utan sa adlaw-adlaw.,Vegetables is needed every day.,Vegetables is needed every day.
+1323,Dakul an karne sa tindahan.,There is plenty of meat in the store.,There is plenty of meat in the store.
+1328,Magbakal ako nin tubig.,I will buy water.,I will buy water.
+1329,Dakul an tubig sa tindahan.,There is plenty of water in the store.,There is plenty of water in the store.
+1333,Gurano an presyo kan kape?,How much is the coffee?,How much is the coffee?
+1334,Magbakal ako nin kape.,I will buy coffee.,I will buy coffee.
+1346,Magbakal ako nin prutas.,I will buy fruit.,I will buy fruit.
+1360,May libro pa ba kamo?,Do you still have book?,Do you still have a book?
+1363,Gurano an presyo kan lapis?,How much is the pencil?,How much is the pencil?
+1366,May lapis pa ba kamo?,Do you still have pencil?,Do you still have a pencil?
+1370,Magbakal ako nin papel.,I will buy paper.,I will buy paper.
+1379,May damit kami sa harong.,We have clothes at home.,We have clothes at home.
+1390,May payong pa ba kamo?,Do you still have umbrella?,Do you still have an umbrella?
+1391,May payong kami sa harong.,We have umbrella at home.,We have an umbrella at home.
+1399,Gurano an presyo kan langis?,How much is the oil?,How much is the oil?
+1406,Magbakal ako nin asukal.,I will buy sugar.,I will buy sugar.
+1412,Magbakal ako nin asin.,I will buy salt.,I will buy salt.
+1423,Gurano an presyo kan saging?,How much is the banana?,How much is the banana?
+1433,May niyog kami sa harong.,We have coconut at home.,We have coconut at home.
+1436,Magbakal ako nin mais.,I will buy corn.,I will buy corn.
+1439,May mais kami sa harong.,We have corn at home.,We have corn at home.
+1454,Magbakal ako nin abono.,I will buy fertilizer.,I will buy fertilizer.
+1462,May feeds pa ba kamo?,Do you still have animal feed?,Do you still have feeds?
+1464,Kinahanglan an feeds sa adlaw-adlaw.,Animal feed is needed every day.,Feeds is needed every day.
+1470,So sakuyang ina nag handa ning pamahawan ning pamilya,My mother is preparing breakfast for the family.,My mother is ready to leave the family
+1471,So sakuyang ama nag punta sa bukid ning agap.,My father went to the farm early this morning.,My father went to the mountain in the morning.
+1475,Nalingawan ko magdala nin paying.,I forgot to bring my umbrella.,I forgot to bring payment.
+1478,So para uma nagtanom ning paloy sa bukid.,The farmer planted rice in the field.,The farmer planted palm oil on the mountain.
+1481,Gapaninyaw an mga kaakian halani sa salog.,The children are playing near the river.,The children are swimming near the floor.
+1482,Paki hurat na sana an bus sa terminal.,Please wait for the bus at the terminal.,Please wait for the bus at the terminal.
+1486,Nag adal ako tad gusto ko makapasa,I studied hard because I wanted to pass.,I am studying and I want to pass.
+1490,An health worker nag bisita samuyang kanatad kaso udma.,The health worker visited our neighborhood yesterday.,The health worker visited me every day.
+1491,"Maludog an payo ko, -kaya mapahimgalo ako.","I have a headache, so I need to rest.","My head hurts, so I'll get wet."
+1494,Igabisita namo an samuyang kapamilyang kapag holiday.,We visited our relatives during the holiday.,We visited our family during the holidays.
+1495,Nawaran nin kuryente kasu udma.,The electricity went out last night.,Electricity is powered by electricity today.
+1496,Paki saksak ang sakuyang selpon bago kita maghali,Please charge my phone before we leave.,Please turn off my phone before we go
+1498,So ayam gatahol sa luwas kan halong,The dog is barking outside the house.,The dog is playing outside.
+1501,Mapa miting an komunidad sa aga.,The community will hold a meeting tomorrow.,The community gathered early in the morning.

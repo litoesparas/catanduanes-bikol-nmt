@@ -1,0 +1,51 @@
+source_row,source_sentence,reference,baseline_output,system_output,sentence_chrfpp,error_category,note,review_status
+728,Mahali ka na naman,You're leaving again,[ south] Where the meat is.,Come on back,3.0487804878048776,,,needs_review
+693,Ano kana,How are you?,"[south] Yes, yes.",What is that?,5.57802713987474,,,needs_review
+667,Pagal ako,I'm tired,[south] According to my heart,I am a child,6.097560975609757,,,needs_review
+621,Pakitukaw.,Please sit down.,[south] Pakitukaw.,Wake up.,6.2953995157385,,,needs_review
+790,Naduduhay na ako,I feel like taking a dump,Naduduhay and ako.,I'm already broke,7.309988274171199,,,needs_review
+523,Hugak ako,I feel lazy,[south] Hugak ako,I am hungry,8.333333333333332,,,needs_review
+700,Ga adal pako,I'm still studying.,[south] Ga adal pako,I am learning from myself,8.599557302601248,,,needs_review
+767,Dae mo an pagpangisgan ta diman an isi,"Don't keep scolding him/her over and over, because he/she doesn't even know anything anyway",[south] Dae mo an pinggan ta diman an isi,Don't fish that there's no fish there,9.399333089850474,,,needs_review
+264,Ang rikas magdaragko ning mga aki ngunyan.,Kids seems to grow up so fast nowadays.,[] Ang rikas magdaragko and the aki ngunyan.,The children are singing right now.,9.51794873328807,,,needs_review
+208,Ang rikas naubos kaito.,That ran out so fast.,Ang rikas naubos kaito.,The rope is broken right now.,9.578480075263919,,,needs_review
+335,Nata garo naghihidali ka nang maghali?,Why do you seem like you're in a rush to leave.,What is the size of the hill?,Are you waiting for lunch?,9.753774278239973,,,needs_review
+761,Bagi kang ayam,You look like a dog,[south] Give it as a chicken,Give it to the dog,10.357245068479246,,,needs_review
+720,Magbakal ka ng ulamon,Go buy a dish / viand already,[ south] Magbakal ka ng ulamon,You will buy fish.,10.89306381549013,,,needs_review
+556,Maugma ang gabos ngunyan,Everyone is happy today,[ south] Maugma ang gabos ngunyan,The road is nice now,11.577940917882891,,,needs_review
+803,Bako man an uya gailok,He/She doesn't live here.,[south] There is a man named Aya Gailok.,That's not even there,12.748231903710192,,,needs_review
+147,"Sige na, mag-enot ka na sa sainda.","Go ahead, you go ahead of them.","[south] Well, you may not be able to survive.","Alright, just give them a hug.",14.52721414431746,,,needs_review
+219,Sa aga na lang yan.,That can just be tomorrow.,[] Sa aga na lang yan.,That's only in the morning.,14.859370406975303,,,needs_review
+193,Basi mahuri kita kung maghaloy pa kita.,We might be late if wew take any longer.,"So, the Mahuri kita kung maghaloy on the kita.",Let's wait until we're late.,14.964314861737318,,,needs_review
+200,Binakal mo na ang mga kaipuhan?,Did you already buy what's needed?,[south] Do you have the skills?,Have you finished filling the needs?,15.284363469400569,,,needs_review
+148,Basi maubusan kita kung maghaloy pa kita.,We might run out if we take too long.,[] So maubusan kita kung maghaloy on kita.,Let's finish if we still have some time left.,16.390837897673162,,,needs_review
+559,Uya ako sa harong,I am at home,Go to my sa harong.,I is at the house.,17.35159343245563,,,needs_review
+287,Kanina pa sinda naghahalat sa lindong.,They've been waiting in the shade for a while now.,[south] Kanina pa sinda naghahalat sa lindong.,They already wait at the shed.,17.38404025406575,,,needs_review
+1491,"Maludog an payo ko, -kaya mapahimgalo ako.","I have a headache, so I need to rest.","Maludog an payo ko, -like the one you're looking for.","My head hurts, so I'll get wet.",18.05100052501257,,,needs_review
+420,Wara pa sa harong si manoy hali pa kanina pang aga.,My sibling has not come home since this morning.,[south] Wara pa sa harong si manoy is the status of kanina pang aga.,"Uncle is still home today, but he/she is going home early.",18.19713763224448,,,needs_review
+226,Nakaturug sinda sa tukawan.,They fell asleep on the chair.,[] Nakaturug did not have a seat.,They came from the right.,18.752403980059196,,,needs_review
+230,"Okay lang, wara man nabari.","It's all good, nothing broke.","[ south] Okay lang, the war man is on the move.","All right, there's no sign of anything going wrong.",19.3613310575979,,,needs_review
+804,"Bako ko an aki, aki an ni madi",That's my friend's child.,"[] There is no blood, there is no blood.","I don't have any children, it's not my children",19.395562742226566,,,needs_review
+285,Ang sawsawan garo kaipuhan pa ning diit na timpla.,The dipping sauce seems to need a bit more seasoning.,[south] Ang sawsawan garo kaipuhan pa ning diit na templa.,Just a few more need a little bit of a treat.,20.47894601548263,,,needs_review
+665,Ngunyan an na aldaw,What day is it?,[ south] Ngunyan an and day,This is the day,20.617094044627706,,,needs_review
+532,Tainong tinampo ini hali digdi?,Which way is it from here?,[south] Tainong tinampo this is a state of digdi?,Who put that here?,20.6773068064008,,,needs_review
+791,Dae an sinda makakua,They won't be able to get,[south] Dae an sinda makakua is a small village.,They can't get it,21.127500179659414,,,needs_review
+259,Medyo hugak ako magluto ngunyan na banggi.,I'm feeling a bit lazy to cook tonight.,[south] Medyo hugak is a magluto ngunyan and a banggi.,I am a bit tired cooking today.,21.344589783985537,,,needs_review
+367,Hakuton mo na ang mga sinampay bago mag-ambon.,Bring in the laundry before it drizzles.,[] Hakuton you and the sinampay bago-ambon.,Just look at the seeds before they start ripening.,21.79867736923137,,,needs_review
+332,Basi mawara kita kung warang palatandaan.,We might get lost if there are no landmarks.,[south] So it's about an hour before we get to the palace.,Let's get lost without any signs.,22.09973567004009,,,needs_review
+143,Hain na daw ang sakong tsinelas?,Where could my slippers be?,[south] Where is daw ang sakong tsinelas?,Where is my celery?,22.779909999540433,,,needs_review
+272,Sabihan mo ako pag nakauli ka na sa harong.,Let me know once you get home.,[south] Sabihan mo mo when i am going to build a sa harong.,Tell me when you are home.,24.374069785894182,,,needs_review
+90,Inapon ning sakong manoy ang basura.,My older brother threw away the garbage.,[ south] Inapon ning sakong manoy is the garbage.,My older sister is dumping the trash.,24.815644924832004,,,needs_review
+137,"Halat muna, may nalingawan ako sa itaas.","Hold on, I forgot something upstairs.","Halat muna, may you be able to find your way up there.","Please, there's something left at the top.",25.44053472792126,,,needs_review
+188,Kaabot-abot ko pa lang man hali sa luwas.,I just got home from outside too.,[south] Kaabot-abot is not a man's state.,I only managed to get to the outside.,25.53506419844293,,,needs_review
+177,Dai ko man aram kung nata nagin arog kaiyan.,I don't know either why it turned out like that.,[south] Dai ko man aram kung nata has become arog kaiyan.,I don't even know if that's what happened.,25.564139405990264,,,needs_review
+395,Huli guminana yung sakuyang tugang ning inot sa pagkanta.,My younger sister won a first place in singing.,[south] Huli guminana yung sakuyang tugang ning inot sa pagkanta.,My older brother took a long rest from singing.,25.62213612329711,,,needs_review
+684,Awat kana duman sa saod,You were at the market for a long time.,Awat kana duman sa saod is a city in southern India.,Come from the market,26.329747509635542,,,needs_review
+773,Igwa ba talaga laog o dai ta yapay sugotan man sana huba ako ni ate Vea,Is there really class or not? Because Ate Vea keeps teasing / joking with me.,[south] I really do not know if it is possible to make a good impression on the man who is very much in love with me and Vea.,Is that really lame or not because what did sister Vea tell me?,27.176739405154887,,,needs_review
+458,Nagkua ako ning makapal na habol ta malipot ang duros.,I got a thick blanket because the wind was cold.,[south] Nagkua ako ning makapal and habol ta malipot ang duros.,I bought a heavy bag because the pain is heavy.,27.78993192509258,,,needs_review
+769,Dae talaga an malaog ta dae bagang imo na dala,He/She really won't go in / won't go to school because he/she doesn't have any money with him/her.,[] Dae is really an malaog ta dae bagang imo na dala,It really doesn't work that way because you don't have any left over,28.319943150202537,,,needs_review
+416,hain ka masakay ning dyip o ban pauli sa Virac atiyan?,Where will you ride a jeepney or van going back to Virac later?,[south] where is the massacre and the ban on Paul's death in Virac atiyan?,Where do you buy rice or banana from going to Virac today?,28.997273805116063,,,needs_review
+336,Nakakasupog kung maghagad pa kita ning dagdag.,It's embarrassing if we ask for more.,[south] Nakakasupog kung maghagad is the first book in the dagdag.,It's a shame if we still need more.,29.84263185077204,,,needs_review
+784,Mas gurang ka baga sainya tangata gipay alog nya ika kaan,"You're older than him/her, right? So why is he/she treating you like that?",[ south] Mas gurang ka baga sainya tangata gipay alog nya ika kaan,You look bigger than him/her because he/she gave you something to give.,29.972405912862882,,,needs_review
+1495,Nawaran nin kuryente kasu udma.,The electricity went out last night.,[ south] Nawaran nin electricity use udma.,Electricity is powered by electricity today.,30.003422690830867,,,needs_review
+814,Dae ta man baga matatalam na hiniwas nya ta dai man nita nahiling,We can't really say he/she touched it since we didn't see it.,[south] Dae ta man baga matatalam and hiniwas nya ta dai man nita nahiling,It looks like he/she didn't know that he/she was going to get out because he/she didn't see that.,30.82455832327699,,,needs_review

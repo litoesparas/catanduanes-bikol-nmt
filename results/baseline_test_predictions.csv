@@ -1,0 +1,224 @@
+source_row,source_text,reference,prediction
+3,Kamusta ka?,How are you?,[south] How are you?
+8,So ina galuto ning kakanon.,The mother is cooking food.,So ina galuto ning kanon is the way.
+15,So mga tawo galakaw ss dalan.,The people are walking on the road.,So people were walking down the street.
+16,Gadakop ning sila yung mangingisda.,The fisherman is catching fish.,[south] Gadakop ning sila is the mangingisda.
+25,Pwede mo akong tuwangan?,Can you help me?,[south] Can you please come with me?
+41,Nag-andam ning pamahaw si Nanay.,Mother prepared breakfast.,[south] Nag-andam and in the morning Nanay.
+45,Nagkakawat ang mga aki sa luwas.,The children are playing outside.,[] Nagkakawat the Akis in the south.
+53,Nagngirisi ang mga aki sa istorya.,The children laughed at the story.,[] The Greek Akki are the story.
+56,Nag-aadal ang estudyante para sa eksaminasyon.,The student is reviewing for the examination.,Nag-aadal is a student for the exam.
+63,Nagbabaribi ning mga tanom si Nanay.,Mother is watering the plants.,[] Nagbabaribi and the villages are Nanay.
+66,Nagbiyahe ang sakong manoy pasiring sa Virac.,My older brother traveled to Virac.,[ south] Nagbiyahe ang sakong manoy pasiring as Virac.
+67,Nagbayad ako para sa sakong binakal.,I paid for my purchase.,[south] Nagpayako for the sakong binakal.
+90,Inapon ning sakong manoy ang basura.,My older brother threw away the garbage.,[ south] Inapon ning sakong manoy is the garbage.
+95,Nagbati ang mga estudyante sa maestra.,The students greeted the teacher.,[ south] Students are trained as teachers.
+98,Nagtaas ning kamot ang estudyante.,The student raised a hand.,[south] The student is not a student.
+116,Binari niya ang mga tanom. ),He watered the plants.,[ south] Binary is the root of the tree.)
+120,Nagtabang ang mga aki sa pag-ani.,The children helped with the harvest.,[south] The Akis are not as attractive as the women.
+122,Nag-andam siya ning hikot.,He prepared the fishing net.,[south] Nag-andam siya ning hikot.
+132,Nagpapangadyi ang pamilya kada Domingo.,The family prays every Sunday.,[south] My family goes to dinner every Sunday.
+133,Nagtipon ang mga tawo para sa Misa.,The people gathered for Mass.,[south] People gathered for Mass.
+137,"Halat muna, may nalingawan ako sa itaas.","Hold on, I forgot something upstairs.","Halat muna, may you be able to find your way up there."
+140,Nag-text na daw sinda kung anong oras sinda maabot?,Did they text what time they're arriving?,[south] Nag-text in daw sinda kung what time will it be?
+143,Hain na daw ang sakong tsinelas?,Where could my slippers be?,[south] Where is daw ang sakong tsinelas?
+144,"Atiyan na lang naton yan ayuson, pagal pa ako.","Let's fix that later, I'm still tired.","Atiyan na lang nam yan ayuson, by the way."
+147,"Sige na, mag-enot ka na sa sainda.","Go ahead, you go ahead of them.","[south] Well, you may not be able to survive."
+148,Basi maubusan kita kung maghaloy pa kita.,We might run out if we take too long.,[] So maubusan kita kung maghaloy on kita.
+163,Kumusta na daw sinda duman?,How are they doing over there anyway?,How are you doing with your breasts?
+165,Harani na daw kita? Nananakit na ang hawak ko.,Are we close yet? My body's getting sore.,[] Harani and daw kita? Nananakit and ang hawak him.
+177,Dai ko man aram kung nata nagin arog kaiyan.,I don't know either why it turned out like that.,[south] Dai ko man aram kung nata has become arog kaiyan.
+180,"Kamamata ko pa lang man, nagtuturog-turog pa.","I just woke up too, still sleepy.","Kamamata ko lang man, the man who is not a man."
+188,Kaabot-abot ko pa lang man hali sa luwas.,I just got home from outside too.,[south] Kaabot-abot is not a man's state.
+191,Maray ka talaga kaiyan.,You're really good at that.,[ south] Maray is really a kaiyan.
+193,Basi mahuri kita kung maghaloy pa kita.,We might be late if wew take any longer.,"So, the Mahuri kita kung maghaloy on the kita."
+200,Binakal mo na ang mga kaipuhan?,Did you already buy what's needed?,[south] Do you have the skills?
+208,Ang rikas naubos kaito.,That ran out so fast.,Ang rikas naubos kaito.
+211,Kadakul na naman ning tanga digdi.,There are so many ants here again.,Kadakul is still alive and well.
+219,Sa aga na lang yan.,That can just be tomorrow.,[] Sa aga na lang yan.
+226,Nakaturug sinda sa tukawan.,They fell asleep on the chair.,[] Nakaturug did not have a seat.
+230,"Okay lang, wara man nabari.","It's all good, nothing broke.","[ south] Okay lang, the war man is on the move."
+231,Maghugas muna ako ning kamot.,I'll wash my hands first.,Maghugas in the hand and the hand.
+236,Nahiling ko sinda kanina harani sa tindahan.,I saw them earlier near the store.,[] Nahiling ko sinda kanina harani as a shop.
+249,Medyo maluya ang signal digdi sa laog.,The signal is kinda weak inside here.,[south] The signal is a signal signal of the sea.
+257,Pakihiling tabi kung nakasara na ang kalan.,Please check if the stove is turn off already.,[south] Pakihiling or kung nakasara with ang kalan.
+259,Medyo hugak ako magluto ngunyan na banggi.,I'm feeling a bit lazy to cook tonight.,[south] Medyo hugak is a magluto ngunyan and a banggi.
+264,Ang rikas magdaragko ning mga aki ngunyan.,Kids seems to grow up so fast nowadays.,[] Ang rikas magdaragko and the aki ngunyan.
+272,Sabihan mo ako pag nakauli ka na sa harong.,Let me know once you get home.,[south] Sabihan mo mo when i am going to build a sa harong.
+285,Ang sawsawan garo kaipuhan pa ning diit na timpla.,The dipping sauce seems to need a bit more seasoning.,[south] Ang sawsawan garo kaipuhan pa ning diit na templa.
+287,Kanina pa sinda naghahalat sa lindong.,They've been waiting in the shade for a while now.,[south] Kanina pa sinda naghahalat sa lindong.
+294,Hain naton ibubutang ang mga gulay?,Where are we going to put the vegetables.,Where can we put the vegetables?
+315,"Dai mo yan pagbayaan sa saldang, basi matunaw.","Don't leave that in the sun, it might melt.","If you leave the water as salt, it will melt."
+320,Dagdagan mo pa ning diit na tubig.,Add just a little more water.,[] Dagdagan mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo mo
+325,"Dai ka na maghadit, maabot na man sinda atiyan.","Don't worry anymore, they're coming soon too.","If you are a maghadit, you will reach and you will not be able to listen."
+328,Nahiling mo na ang mga bagong tanom sa gilid?,Have you seen the new plants along the side yet?,How do you feel about the newly planted fields in Gilead?
+329,"Dai mo muna yan pagnami-namitan, mapapaso ang dila mo.","Don't taste that yet, you'll burn your tongue.","If you were here with the women of Namitan, your parents would cry for you."
+332,Basi mawara kita kung warang palatandaan.,We might get lost if there are no landmarks.,[south] So it's about an hour before we get to the palace.
+335,Nata garo naghihidali ka nang maghali?,Why do you seem like you're in a rush to leave.,What is the size of the hill?
+336,Nakakasupog kung maghagad pa kita ning dagdag.,It's embarrassing if we ask for more.,[south] Nakakasupog kung maghagad is the first book in the dagdag.
+340,Probaran mo muna namitan bago ka magtaram ning arog kaiyan.,Try tasting it before you say something like that.,[south] The test is to be carried out in a manner that is not too difficult to follow.
+352,Igwa ka pang klase o trabaho atiyan na hapon?,Do you still have class or work later this afternoon.,[ south] Do you go to class or do a job in Japanese?
+367,Hakuton mo na ang mga sinampay bago mag-ambon.,Bring in the laundry before it drizzles.,[] Hakuton you and the sinampay bago-ambon.
+395,Huli guminana yung sakuyang tugang ning inot sa pagkanta.,My younger sister won a first place in singing.,[south] Huli guminana yung sakuyang tugang ning inot sa pagkanta.
+416,hain ka masakay ning dyip o ban pauli sa Virac atiyan?,Where will you ride a jeepney or van going back to Virac later?,[south] where is the massacre and the ban on Paul's death in Virac atiyan?
+420,Wara pa sa harong si manoy hali pa kanina pang aga.,My sibling has not come home since this morning.,[south] Wara pa sa harong si manoy is the status of kanina pang aga.
+438,Kadakul ning nagkikiskis na bitoon sa langit ngunyan na banggi.,Many stars are twinkling in the sky tonight.,[south] Kadakul is also known as Nakikiskis and Bitoon sa langit ngunyan na banggi.
+441,"Paalam sa saindong gabos, buda mag-ingat sa pag-uli.","Goodbye, everyone, and take care on your way home.","[south] Paalam sa saindong gabos, buddha mag-ingat sa pag-uli."
+442,Habo kong maghali sa luwas ngunyan ta mainit ang panahon.,I don't feel like going outside today because the weather is hot.,[south] Habo kong maghali sa luwas ngunyan to warm the weather.
+444,Nag-eskwela kami nin aga.,We go to school early.,My school is a school.
+447,Igwa kaming eksam sa matematika ngunyan.,We have a mathematics exam today.,[south] We were taking the math exam in the morning.
+449,Sinusunod namon ang mga surundon sa klasrum.,We follow the classroom rules.,[ south] We follow the surundons of the classroom.
+456,Dai nagduman sa eskwelahan ang sakong amigo/amiga ngunyan ta may helang.,My friend did not attend school today because he or she was sick.,[ south] Dai nagduman sa schoolhan ang sakong amigo/amiga ngunyan ta may helang.
+458,Nagkua ako ning makapal na habol ta malipot ang duros.,I got a thick blanket because the wind was cold.,[south] Nagkua ako ning makapal and habol ta malipot ang duros.
+460,Nahiling mi ang halas harani sa likod ning harong.,We saw a snake near the back of the house.,[] Nahiling my hand to the harani behind the harong.
+466,Dai ka magbakal ning alak kung wara man lang okasyon.,Don't buy alcohol if there is no occasion.,[south] Dai ka magbakal and drink kung war and lang occasion.
+469,"Bawal magmura, lalo na kung may mga aking nagdangog harani.","Swearing is bad, especially when there are children listening nearby.","Bawal magmura, under the kung may kings are now in Harani."
+475,Dai ta dapat husgaran ang iba base sa hitsura ta bako iyan ang nagpapahiling kung sisay sinda.,We should not judge others by their appearance because it does not define their character.,[] May we be able to understand the basic nature of the look of the baby that is making it look good.
+477,Nagtanom ako ning manlain-lain na gulay sa natad para igwa kaming maani.,I planted different kinds of vegetables in our yard so that we would have something to harvest.,[south] Nagtanom ako ning manlain-lain and gulay sa natad to igwa kami maani.
+478,Maugmang nagsasayaw ang mga kabataan sa entablado mantang nagtutugtog ang banda.,The young people are happily dancing on the stage while the band is playing.,[south] Maugmang nagsasayaw the youth as entablado mantang nagtutugtang ang band.
+480,"Anong ngaran mo, buda taga sain ka?","What is your name, and where are you from?","[south] What is your name, buddha taga sain ka?"
+485,"Dai mo paglaktawan ang pagkakan, lalo na kung busy ka sa pag-aadal.","Don't skip meals, especially when you are busy studying.","[south] Let your people enjoy your time, especially when you are busy with your time."
+505,Maraot ang namit ning pagkakan,The food tastes bad,[south] Maraot ang namit and pagkakan
+508,Dai ko aram ang sinasabi mo,I don't know what you're saying,[south] I wish I knew what you were saying.
+511,San ka maabot digdi?,When will you arive here?,[south] Do you know when digdi will arrive?
+519,Malinig hilingon ang bado mo,Your clothes look clean,[south] Malinig hilingon ang is still here.
+523,Hugak ako,I feel lazy,[south] Hugak ako
+525,Hain ka na?,Where are you?,Where are you?
+532,Tainong tinampo ini hali digdi?,Which way is it from here?,[south] Tainong tinampo this is a state of digdi?
+556,Maugma ang gabos ngunyan,Everyone is happy today,[ south] Maugma ang gabos ngunyan
+557,Kadakul ning tawo sa saod,There are many people at the market,[south] Kadakul and the man in the saod
+559,Uya ako sa harong,I am at home,Go to my sa harong.
+560,Nakaistar sa tahaw ang lamesa,The table standa in middle,[ south] Nakaistar sa tahaw ang lamesa
+564,Pindoton ko ang ilawan,I am turning off the light,[ south] Pindoton ko ang ilawan is located in the south of the country.
+566,Igwa kaming ayam sa harong,We have dog at home,[ south] Igwa koing chicken sa harong
+570,Mainit sa laog ning harong,Its hot inside the house,[ south] Mainit sa laog in harong
+582,Mahal ang pagkakan duman,The food there is expensive,[ south] Mahal ang pagkakan duman is located in the south of the country.
+588,Magkaon kita sa luwas,Let's eat outside,[south] Magkaon is the third largest city in the country.
+589,Dai ako kumakan ning karne,I don't eat meat,[south] Give me the songs of the century
+611,Pakiabot tabi ning tubig.,Please give me water.,[south] Pakiabot or ning water.
+619,Magluwas ako.,I am going outside.,[south] Magluwas is my home.
+621,Pakitukaw.,Please sit down.,[south] Pakitukaw.
+631,Nakasara ang bintana.,The window is closed.,[ south] Nakasara ang window.
+650,Nagdadangog ang mga estudyante.,The students are listening.,[south] The students are not in attendance.
+659,Magdangog kang maray.,Listen carefully.,[ south] Magdangog is a mary.
+665,Ngunyan an na aldaw,What day is it?,[ south] Ngunyan an and day
+667,Pagal ako,I'm tired,[south] According to my heart
+684,Awat kana duman sa saod,You were at the market for a long time.,Awat kana duman sa saod is a city in southern India.
+685,Dae ko daw alam pigapalatalam mo,I don't know what you're talking about.,[south] Dae ko daw is the symbol of the pigapalatalalam mo.
+693,Ano kana,How are you?,"[south] Yes, yes."
+700,Ga adal pako,I'm still studying.,[south] Ga adal pako
+713,Magparibod kana ta banggi na,Come home because it's already night,[south] Magparibod or ta banggi and
+716,Dae akong aki,I don't have a child,[south] Dae akong aki
+720,Magbakal ka ng ulamon,Go buy a dish / viand already,[ south] Magbakal ka ng ulamon
+728,Mahali ka na naman,You're leaving again,[ south] Where the meat is.
+753,Magpunta na kamo uya,Come here already / You all come here now,[ south] Magpunta and kamo go
+761,Bagi kang ayam,You look like a dog,[south] Give it as a chicken
+766,Dae ta man baga isi no ano talaga nagyare sainda,I really don't know what really happened to them.,[south] Dae ta man baga isi no ano really greatare sainda
+767,Dae mo an pagpangisgan ta diman an isi,"Don't keep scolding him/her over and over, because he/she doesn't even know anything anyway",[south] Dae mo an pinggan ta diman an isi
+769,Dae talaga an malaog ta dae bagang imo na dala,He/She really won't go in / won't go to school because he/she doesn't have any money with him/her.,[] Dae is really an malaog ta dae bagang imo na dala
+773,Igwa ba talaga laog o dai ta yapay sugotan man sana huba ako ni ate Vea,Is there really class or not? Because Ate Vea keeps teasing / joking with me.,[south] I really do not know if it is possible to make a good impression on the man who is very much in love with me and Vea.
+784,Mas gurang ka baga sainya tangata gipay alog nya ika kaan,"You're older than him/her, right? So why is he/she treating you like that?",[ south] Mas gurang ka baga sainya tangata gipay alog nya ika kaan
+790,Naduduhay na ako,I feel like taking a dump,Naduduhay and ako.
+791,Dae an sinda makakua,They won't be able to get,[south] Dae an sinda makakua is a small village.
+801,Sain sya inaki,Where was he/she born?,[south] Sain sya inaki
+803,Bako man an uya gailok,He/She doesn't live here.,[south] There is a man named Aya Gailok.
+804,"Bako ko an aki, aki an ni madi",That's my friend's child.,"[] There is no blood, there is no blood."
+807,Bako man nime an kahangan,That's not even a container.,There is no man in a prison.
+814,Dae ta man baga matatalam na hiniwas nya ta dai man nita nahiling,We can't really say he/she touched it since we didn't see it.,[south] Dae ta man baga matatalam and hiniwas nya ta dai man nita nahiling
+839,May tubig sa gripo.,There is water in the faucet.,[ south] May water sa gripo.
+846,Gutom na ako.,I am hungry.,[ south] Gutom and ako.
+850,Malamig an tubig.,The water is cold.,[ south] Enemyig an water.
+868,Dakul an tawo sa merkado.,There are many people at the market.,[ south] Dakul a man in the market.
+890,Huri na ako.,I am late.,Huri and Ako.
+895,Makulog an uran.,The rain is heavy.,[south] Makulog an uranium.
+896,Mahangin sa baybayon.,It is windy at the beach.,[south] Mahangin is on the coast.
+897,Makusog an hangin.,The wind is strong.,[ south] Makusog an wind.
+909,Dai maghaboy nin basura sa salog.,Do not throw trash on the ground.,[south] Dai maghaboy and garbage sa salog.
+923,Taga-Virac ako.,I am from Virac.,[ south] Taga-Virac is my home.
+930,Pwede mo ba akong tabangan?,Can you help me?,[south] Can you help me?
+932,Wara nin problema.,There is no problem.,[ south] There's a problem.
+954,Hale kami sa merkado.,We came from the market.,[ south] Hale kami sa market.
+957,Hale kita sa merkado.,We came from the market.,[] Hale kita sa market.
+962,Yaon ako sa eskwelahan.,I is at the school.,[ south] Yaon is not a schoolboy.
+966,Hale ikaw sa eskwelahan.,You came from the school.,[ south] Hale you're a schoolboy.
+967,Maadto siya sa eskwelahan.,He/She will go to the school.,[ south] I'm going to school.
+971,Yaon kami sa eskwelahan.,We is at the school.,[ south] Yaon kami as a schoolboy.
+974,Yaon kita sa eskwelahan.,We is at the school.,[ south] Yaon kita as a schoolboy.
+978,Hale an mga aki sa eskwelahan.,The children came from the school.,[ south] Hale an aki are as school.
+1004,Yaon siya sa ospital.,He/She is at the hospital.,[ south] Yaon left the hospital.
+1012,Maadto an mga aki sa ospital.,The children will go to the hospital.,I'm going to the hospital.
+1018,Maadto ikaw sa pantalan.,You will go to the port.,[ south] I'm going to get you a pair of pants.
+1022,Yaon siya sa pantalan.,He/She is at the port.,[ south] Yaon left the pant.
+1052,Yaon ako sa harong.,I is at the house.,[ south] Yaon ako sa harong.
+1055,Yaon ikaw sa harong.,You is at the house.,[ south] Yaon is the harong.
+1060,Maadto kami sa harong.,We will go to the house.,[ south] Maadto kami sa harong.
+1063,Maadto kita sa harong.,We will go to the house.,[ south] Maadto kita sa harong.
+1067,Yaon an mga aki sa harong.,The children is at the house.,[ south] Yaon an aki sa harong.
+1069,Maadto ako sa uma.,I will go to the farm.,[ south] I'm going to the same place.
+1105,Maadto ako sa sentro.,I will go to the town center.,[ south] I'm going to the center.
+1109,Yaon ikaw sa sentro.,You is at the town center.,[ south] Yaon you are the center.
+1150,Maadto kami sa parke.,We will go to the park.,[ south] We went to the park.
+1151,Yaon kami sa parke.,We is at the park.,Yaon kami is a park.
+1153,Maadto kita sa parke.,We will go to the park.,[ south] I'm going to the park.
+1154,Yaon kita sa parke.,We is at the park.,Yaon kita sa park.
+1160,Yaon ako sa kusina.,I is at the kitchen.,[ south] Yaon ako sa kitchen.
+1194,Hale an mga aki sa kwarto.,The children came from the bedroom.,[ south] Hale and the Akis in the room.
+1210,Maadto an mga aki sa opisina.,The children will go to the office.,I'm going to the office.
+1213,Maadto ako sa bukid.,I will go to the mountain.,I'm going to the mountains.
+1216,Maadto ikaw sa bukid.,You will go to the mountain.,[] I'm going to the mountains.
+1223,Yaon kami sa bukid.,We is at the mountain.,[] Yaon kami is in the mountains.
+1226,Yaon kita sa bukid.,We is at the mountain.,[ south] Yaon kita is a mountain.
+1231,Maadto ako sa sapa.,I will go to the creek.,I'm going to the south.
+1235,Yaon ikaw sa sapa.,You is at the creek.,[ south] Now you're as good as your last.
+1238,Yaon siya sa sapa.,He/She is at the creek.,[ south] Yaon siya sa sapa.
+1242,Hale kami sa sapa.,We came from the creek.,[ south] Hale kami sa sapa.
+1245,Hale kita sa sapa.,We came from the creek.,[ south] Hale kita sa sapa.
+1258,Maadto kami sa tindahan.,We will go to the store.,[ south] We went to the store.
+1259,Yaon kami sa tindahan.,We is at the store.,[ south] Yaon kami sa shop.
+1260,Hale kami sa tindahan.,We came from the store.,[south] Hale kami is a shop.
+1261,Maadto kita sa tindahan.,We will go to the store.,[south] I'm going to the store.
+1262,Yaon kita sa tindahan.,We is at the store.,[ south] Yaon kita sa shop.
+1263,Hale kita sa tindahan.,We came from the store.,[south] Hale is a shopkeeper.
+1285,Maadto ako sa librarya.,I will go to the library.,I'm going to the library.
+1310,Magbakal ako nin isda.,I will buy fish.,Magbakal is a fish.
+1313,May isda kami sa harong.,We have fish at home.,[] May fish kami sa harong.
+1316,Magbakal ako nin utan.,I will buy vegetables.,Magbakal is a small town.
+1317,Dakul an utan sa tindahan.,There is plenty of vegetables in the store.,Dakul an utan sa shop.
+1320,Kinahanglan an utan sa adlaw-adlaw.,Vegetables is needed every day.,I need a daily bath.
+1323,Dakul an karne sa tindahan.,There is plenty of meat in the store.,Dakul an karne sa shop.
+1328,Magbakal ako nin tubig.,I will buy water.,Magbakal is the water.
+1329,Dakul an tubig sa tindahan.,There is plenty of water in the store.,[ south] Dakul an water shop.
+1333,Gurano an presyo kan kape?,How much is the coffee?,[south] Gurano a price on coffee?
+1334,Magbakal ako nin kape.,I will buy coffee.,Magbakal is a coffee shop.
+1346,Magbakal ako nin prutas.,I will buy fruit.,Magbakal is a fruit.
+1360,May libro pa ba kamo?,Do you still have book?,[ south] Can the book be given to you?
+1363,Gurano an presyo kan lapis?,How much is the pencil?,[ south] Gurano a price on lapis?
+1366,May lapis pa ba kamo?,Do you still have pencil?,Can I have a pencil on my arm?
+1370,Magbakal ako nin papel.,I will buy paper.,Magbakal is a paper.
+1379,May damit kami sa harong.,We have clothes at home.,May with kami sa harong.
+1390,May payong pa ba kamo?,Do you still have umbrella?,[ south] May payong pa ba kamo?
+1391,May payong kami sa harong.,We have umbrella at home.,May payong kami sa harong.
+1399,Gurano an presyo kan langis?,How much is the oil?,[ south] Gurano a price on langis?
+1406,Magbakal ako nin asukal.,I will buy sugar.,Magbakal is a sugar.
+1412,Magbakal ako nin asin.,I will buy salt.,[ south] Magbakal is a salt.
+1423,Gurano an presyo kan saging?,How much is the banana?,Is the price going up?
+1433,May niyog kami sa harong.,We have coconut at home.,May you and my son sa harong.
+1436,Magbakal ako nin mais.,I will buy corn.,Magbakal is a cornfield.
+1439,May mais kami sa harong.,We have corn at home.,May mais kami sa harong.
+1454,Magbakal ako nin abono.,I will buy fertilizer.,Magbakal is a city of abono.
+1462,May feeds pa ba kamo?,Do you still have animal feed?,Can feeds on the baby?
+1464,Kinahanglan an feeds sa adlaw-adlaw.,Animal feed is needed every day.,[] [south] Needs a feeds every day.
+1470,So sakuyang ina nag handa ning pamahawan ning pamilya,My mother is preparing breakfast for the family.,So sakuyang ina nag handa and pamahawan ni family are the same.
+1471,So sakuyang ama nag punta sa bukid ning agap.,My father went to the farm early this morning.,So sakuyang ama nag punta sa mountain ning agap.
+1475,Nalingawan ko magdala nin paying.,I forgot to bring my umbrella.,[ south] Nalingawan ko magdala nin paying.
+1478,So para uma nagtanom ning paloy sa bukid.,The farmer planted rice in the field.,So for a country to be a mountain.
+1481,Gapaninyaw an mga kaakian halani sa salog.,The children are playing near the river.,[south] Gapaninyaw an kaakian halani sa salog.
+1482,Paki hurat na sana an bus sa terminal.,Please wait for the bus at the terminal.,[ south] Paki hurat na sana an bus sa terminal.
+1486,Nag adal ako tad gusto ko makapasa,I studied hard because I wanted to pass.,[south] Nag adal ako tad gusto ko makapasa or to pass by
+1490,An health worker nag bisita samuyang kanatad kaso udma.,The health worker visited our neighborhood yesterday.,[ south] A health worker nag visited samuyang kanatad kaso udma.
+1491,"Maludog an payo ko, -kaya mapahimgalo ako.","I have a headache, so I need to rest.","Maludog an payo ko, -like the one you're looking for."
+1494,Igabisita namo an samuyang kapamilyang kapag holiday.,We visited our relatives during the holiday.,[south] Igabisita namo an samuyang kapamilyang when the holiday.
+1495,Nawaran nin kuryente kasu udma.,The electricity went out last night.,[ south] Nawaran nin electricity use udma.
+1496,Paki saksak ang sakuyang selpon bago kita maghali,Please charge my phone before we leave.,[south] Paksak saksak ang sakuyang cell phone bago kita maghali is the first phone to be used in the country.
+1498,So ayam gatahol sa luwas kan halong,The dog is barking outside the house.,So chicken gatahol sa luwas kan halong is a good example of this.
+1501,Mapa miting an komunidad sa aga.,The community will hold a meeting tomorrow.,[ south] Map of a community meeting in the past.

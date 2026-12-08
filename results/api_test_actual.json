@@ -1,0 +1,23 @@
+{
+  "request": {
+    "source_text": "Ano an saimong ngaran?",
+    "source_lang": "bcl_South",
+    "target_lang": "eng_Latn"
+  },
+  "response": {
+    "status": "success",
+    "translation_id": "414df43f-7bbd-49cd-ade5-1b5612809836",
+    "translated_text": "What is your name?",
+    "confidence_score": 0.9876580238342285,
+    "source_tokens": 12,
+    "output_tokens": 8,
+    "inference_latency_ms": 423.9534999942407,
+    "batch_size": 1,
+    "confidence_description": "Mean generated-token probability; not probability of correct translation."
+  },
+  "feedback_response": {
+    "status": "success",
+    "feedback_id": 1
+  },
+  "test_kind": "Real adapter inference through actual API handler; validation sentence."
+}

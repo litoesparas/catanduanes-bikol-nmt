@@ -1,0 +1,7 @@
+model,input_tokens,runs,mean_latency_ms,min_latency_ms,max_latency_ms,within_300ms,input_construction
+baseline,10,3,512.2627333427469,501.3048000400886,519.7996000060812,False,Repeated validation-style greeting; timing excludes loading; batch size 1.
+baseline,26,3,3024.4411000361047,2993.1951999897137,3051.8812000518665,False,Repeated validation-style greeting; timing excludes loading; batch size 1.
+baseline,50,3,3062.7379666548222,3021.644699969329,3096.6832999838516,False,Repeated validation-style greeting; timing excludes loading; batch size 1.
+lora,10,3,315.13686668283,304.3120000511408,332.54089998081326,False,Repeated validation-style greeting; timing excludes loading; batch size 1.
+lora,26,3,1261.4567999650415,1248.3014999888837,1278.9737998973578,False,Repeated validation-style greeting; timing excludes loading; batch size 1.
+lora,50,3,3357.9083333412805,3119.8580999625847,3575.9957000846043,False,Repeated validation-style greeting; timing excludes loading; batch size 1.

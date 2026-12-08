@@ -13,12 +13,17 @@ def write(p,rows):
 def main():
     args=argparse.ArgumentParser();args.add_argument('--batch-size',type=int,default=8);args.add_argument('--serve-after',action='store_true');a=args.parse_args()
     results=ROOT/'results';test=read(ROOT/'data/splits/test.csv');val=read(ROOT/'data/splits/val.csv')
-    protocol={'source_lang':'bcl_South','target_lang':'eng_Latn','scope':'Primary direction Southern Catanduanes Bikol to English; original four-direction training retained.','test_sha256':digest(ROOT/'data/splits/test.csv'),'adapter_sha256':digest(ROOT/'adapter/adapter_model.safetensors'),'config':json.loads((ROOT/'runtime_config.json').read_text()),'batch_size':a.batch_size,'original_training_reexecuted':False}
+    protocol={'source_lang':'bcl_South','target_lang':'eng_Latn','scope':'Primary direction Southern Catanduanes Bikol to English; original four-direction training retained.','test_sha256':digest(ROOT/'data/splits/test.csv'),'adapter_sha256':digest(ROOT/'adapter/adapter_model.safetensors'),'config':json.loads((ROOT/'runtime_config.json').read_text()),'batch_size':a.batch_size,'original_training_reexecuted':False,'code_sha256':{n:digest(ROOT/n) for n in ['evaluate.py','ml_runtime.py','main.py']}}
     if (results/'evaluation_manifest.json').exists():raise SystemExit('Evaluation already completed; refusing to overwrite frozen test evidence.')
     progress=results/'evaluation_protocol.json'
     if progress.exists() and json.loads(progress.read_text())!=protocol:raise SystemExit('Cached test predictions have a different protocol. Do not mix runs.')
     progress.write_text(json.dumps(protocol,indent=2),encoding='utf-8')
-    print('Loading original base model and group adapter...',flush=True);engine=Engine()
+    print('Loading original base model and group adapter...',flush=True)
+    load_start=time.perf_counter();engine=Engine();loaded=time.perf_counter()-load_start
+    reload_output=engine.translate(val[0]['southern'],'bcl_South','eng_Latn')
+    reload_report={'status':'PASS','source_split':'validation','source_text':val[0]['southern'],'reference':val[0]['english'],'actual_response':reload_output,'model_load_seconds':loaded,'hardware':platform.processor(),'device':engine.device,'dtype':str(engine.dtype),'language_mapping':'original bcl_Latn -> <unk> ID3 retained','weights_origin':'provided group adapter; no retraining','test_kind':'Fresh Engine loaded base and adapter from disk in evaluation process, then translated a validation sentence.'}
+    (results/'model_reload_check.json').write_text(json.dumps(reload_report,indent=2,ensure_ascii=False),encoding='utf-8')
+    print('Fresh model reload and validation translation passed.',flush=True)
     from sacrebleu.metrics import BLEU,CHRF,TER
     metrics=[BLEU(),CHRF(word_order=2),TER()]
     predictions={};score_rows=[];signatures={}

@@ -1,0 +1,23 @@
+{
+  "source_lang": "bcl_South",
+  "target_lang": "eng_Latn",
+  "scope": "Primary direction Southern Catanduanes Bikol to English; original four-direction training retained.",
+  "test_sha256": "a0f8c5d50c2e2f39057cc095ccfcd5ef48054c974c629a915b36e093f3495e90",
+  "adapter_sha256": "6094c83eb99826ab6de56e1a58a539004d9dfe17164d3d25a2a51b50e0f0cc8f",
+  "config": {
+    "base_model": "facebook/nllb-200-distilled-600M",
+    "base_revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+    "adapter_path": "adapter",
+    "num_beams": 1,
+    "max_new_tokens": 64,
+    "torch_threads": 4,
+    "language_mapping": "original_unk_proxy"
+  },
+  "batch_size": 8,
+  "original_training_reexecuted": false,
+  "code_sha256": {
+    "evaluate.py": "9d11f5222ba4b0cddda921876568f8a847e5624990aae7d6250ff158a41672c8",
+    "ml_runtime.py": "f0bb192be9d66ff6f89739581aae6f8c37d8ae3a2e69deb4fc59d73ab7f5aafe",
+    "main.py": "591cea6acdc05b9028e0f8dc7915672ab9f04420ec334ce4c41b321fe503bf7b"
+  }
+}

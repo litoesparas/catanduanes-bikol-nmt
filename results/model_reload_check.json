@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "source_split": "validation",
+  "source_text": "Ano an saimong ngaran?",
+  "reference": "What is your name?",
+  "actual_response": {
+    "translated_text": "What is your name?",
+    "confidence_score": 0.9876580238342285,
+    "source_tokens": 12,
+    "output_tokens": 8,
+    "inference_latency_ms": 659.79469998274,
+    "batch_size": 1
+  },
+  "model_load_seconds": 9.5944879000308,
+  "hardware": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "language_mapping": "original bcl_Latn -> <unk> ID3 retained",
+  "weights_origin": "provided group adapter; no retraining",
+  "test_kind": "Fresh Engine loaded base and adapter from disk in evaluation process, then translated a validation sentence."
+}

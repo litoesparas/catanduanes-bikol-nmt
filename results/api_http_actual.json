@@ -1,0 +1,25 @@
+{
+  "request": {
+    "source_text": "Ano an saimong ngaran?",
+    "source_lang": "bcl_South",
+    "target_lang": "eng_Latn"
+  },
+  "response": {
+    "status": "success",
+    "translation_id": "d47ee45e-50b9-4806-a263-373a3ccf032c",
+    "translated_text": "What is your name?",
+    "confidence_score": 0.9876580238342285,
+    "source_tokens": 12,
+    "output_tokens": 8,
+    "inference_latency_ms": 434.94429998099804,
+    "batch_size": 1,
+    "confidence_description": "Mean generated-token probability; not probability of correct translation."
+  },
+  "http_status": 200,
+  "feedback_response": {
+    "status": "success",
+    "feedback_id": 2
+  },
+  "feedback_http_status": 201,
+  "test_kind": "Real HTTP request to Uvicorn/FastAPI with actual adapter inference and SQLite feedback; validation sentence."
+}

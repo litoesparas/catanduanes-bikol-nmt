@@ -2,6 +2,6 @@
   "name": "catanduanes-bikol-ui-checks",
   "version": "0.1.0",
   "private": true,
-  "scripts": {"test:ui": "node tests/test_ui.cjs"},
+  "scripts": {"test:ui": "node tests/test_ui.cjs", "test:live": "node tests/check_live_ui.cjs"},
   "devDependencies": {"playwright": "1.62.1"}
 }

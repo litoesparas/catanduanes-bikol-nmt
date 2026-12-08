@@ -1,0 +1,14 @@
+{
+  "feedback_test_count": 2,
+  "example": {
+    "source_text": "Ano an saimong ngaran?",
+    "output": "What is your name?",
+    "source_lang": "bcl_South",
+    "target_lang": "eng_Latn",
+    "timestamp": "2026-12-08T16:25:57.847710+00:00",
+    "category": "other",
+    "comment": "Real HTTP integration check with actual adapter; functionality report, not a confirmed model error.",
+    "suggested_translation": ""
+  },
+  "test_kind": "Actual adapter inference; feedback functionality test, not proof of model error."
+}

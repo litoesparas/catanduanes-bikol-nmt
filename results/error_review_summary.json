@@ -1,0 +1,24 @@
+{
+  "sample_size": 40,
+  "condition": "LoRA",
+  "test_rows": 223,
+  "counts": {
+    "untranslated_tokens": 0,
+    "morphology": 2,
+    "word_order": 0,
+    "meaning": 38
+  },
+  "selection": "Purposeful examples with substantive lexical/meaning or grammatical differences; not a random sample or an estimated population error rate.",
+  "annotation_scope": "AI-assisted review against the actual source, reference and model output. Independent native-speaker validation is not claimed.",
+  "fourth_category": "meaning: lexical substitutions, omitted core information, changed time/location/participants, or changed speech act not explained by the three structural categories.",
+  "zero_counts": "Zero untranslated-token and word-order cases in the selected log; categories were not filled with invented examples.",
+  "not_counted_as_errors_examples": [
+    "272: Tell me when you are home.",
+    "475: Do not judge others by their looks.",
+    "611: Please pass the water.",
+    "890: I am / I'm late."
+  ],
+  "dataset_and_references_changed": false,
+  "test_predictions_sha256": "6b99c3977776e1f42d0042bebfbd87b7eb72eaba9c0024d31a65d20511e22083",
+  "reviewed_csv_sha256": "7c2b94351a02ec719c7c46116ae3bab9a0d1b428167497b484d88320867f0474"
+}
