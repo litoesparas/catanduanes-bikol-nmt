@@ -1,6 +1,6 @@
 {
   "stage": "Pre-submission draft; final model evaluation deferred by user",
-  "verified_at_utc": "2026-12-08T14:57:29.036865+00:00",
+  "verified_at_utc": "2026-12-08T15:04:36.747568+00:00",
   "frozen_artifacts_sha256_pass": 23,
   "python_syntax_files_pass": 11,
   "notebook_schema_pass": true,
@@ -19,7 +19,7 @@
     "static/index.html",
     "tests/test_ui.cjs"
   ],
-  "main_report_prose_words": 2476,
+  "main_report_prose_words": 2443,
   "report_pages_visually_inspected": [
     1,
     2,
@@ -57,14 +57,15 @@
     34,
     35,
     36,
-    37,
-    38
+    37
   ],
+  "layout_review_method": "Inspected changed final pages; remaining rendered page bodies match previously inspected page bodies pixel-for-pixel. Pagination changed from 38 to 37 pages.",
+  "language_edit_scope": "Plain-language report and README; required disclosure and all evidence retained.",
   "original_colab_notebook_included_unchanged": true,
   "original_colab_review": "results/original_notebook_review.json",
   "appendix_c_code_lines_exact_match": 1253,
   "dataset_changes_planned": false,
-  "report_sha256": "c44802f2a79076a9296403e019202c10b7d9340f1b3a13b181eebccb476dfc52",
+  "report_sha256": "45706e06f60fa825f688c423830036765a4b9c0c760015475161c2f6e37543d5",
   "normalized_split_leakage": 0,
   "ui_controls_pass": true,
   "model_inference_tested": false,

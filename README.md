@@ -1,8 +1,8 @@
 # Catanduanes Bikol NMT capstone
 
-This project packages the group's existing NLLB LoRA adapter and original data splits, with a local web interface, API, feedback storage and reproducible evaluation code. The dataset was not reconciled with another workbook and training was not repeated.
+Catanduanes Bikol translation between English and the Southern and Northern dialects, using an NLLB LoRA adapter. The project includes the original training notebook, a local web interface, an API, feedback storage and evaluation scripts. The existing dataset, splits and adapter are retained.
 
-**Read `SUBMISSION_STATUS.txt` before submitting.** Files and logs being present do not establish completed model evaluation. The report distinguishes supplied training evidence, executed checks and unavailable measurements.
+**Current status:** training outputs and component checks are included; final model evaluation is pending. See `SUBMISSION_STATUS.txt` for the remaining steps.
 
 ## Contents
 
