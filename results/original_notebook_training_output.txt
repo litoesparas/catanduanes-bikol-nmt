@@ -1,0 +1,48 @@
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+
+Trainable params: 2,359,296 / 617,433,088 (0.382%)
+epoch  1 | train 4.0293 | val 2.2037 | *best* | 45s
+epoch  2 | train 2.2146 | val 1.7272 | *best* | 37s
+epoch  3 | train 1.9025 | val 1.5960 | *best* | 38s
+epoch  4 | train 1.7395 | val 1.5275 | *best* | 38s
+epoch  5 | train 1.6341 | val 1.4720 | *best* | 38s
+epoch  6 | train 1.5519 | val 1.4358 | *best* | 37s
+epoch  7 | train 1.4860 | val 1.4102 | *best* | 37s
+epoch  8 | train 1.4247 | val 1.3875 | *best* | 37s
+epoch  9 | train 1.3671 | val 1.3821 | *best* | 37s
+epoch 10 | train 1.3211 | val 1.3631 | *best* | 37s
+epoch 11 | train 1.2904 | val 1.3569 | *best* | 36s
+epoch 12 | train 1.2555 | val 1.3415 | *best* | 36s
+epoch 13 | train 1.2236 | val 1.3420 |  | 37s
+epoch 14 | train 1.1932 | val 1.3382 | *best* | 37s
+epoch 15 | train 1.1761 | val 1.3367 | *best* | 37s
+epoch 16 | train 1.1552 | val 1.3344 | *best* | 37s
+epoch 17 | train 1.1371 | val 1.3323 | *best* | 37s
+epoch 18 | train 1.1192 | val 1.3355 |  | 37s
+epoch 19 | train 1.1092 | val 1.3369 |  | 37s
+epoch 20 | train 1.1022 | val 1.3374 |  | 37s
+Restored best checkpoint (val loss 1.3323)
+
+<Figure size 825x418 with 1 Axes>
+    epoch  train_loss  val_loss  val_ppl        lr  seconds   best
+0       1      4.0293    2.2037     9.06  0.000250     45.2   True
+1       2      2.2146    1.7272     5.63  0.000287     37.3   True
+2       3      1.9025    1.5960     4.93  0.000271     37.9   True
+3       4      1.7395    1.5275     4.61  0.000255     38.2   True
+4       5      1.6341    1.4720     4.36  0.000239     38.1   True
+5       6      1.5519    1.4358     4.20  0.000223     37.4   True
+6       7      1.4860    1.4102     4.10  0.000207     37.4   True
+7       8      1.4247    1.3875     4.00  0.000191     37.1   True
+8       9      1.3671    1.3821     3.98  0.000176     36.9   True
+9      10      1.3211    1.3631     3.91  0.000160     36.8   True
+10     11      1.2904    1.3569     3.88  0.000144     36.4   True
+11     12      1.2555    1.3415     3.82  0.000128     36.5   True
+12     13      1.2236    1.3420     3.83  0.000112     36.8  False
+13     14      1.1932    1.3382     3.81  0.000096     36.6   True
+14     15      1.1761    1.3367     3.81  0.000080     36.8   True
+15     16      1.1552    1.3344     3.80  0.000064     36.7   True
+16     17      1.1371    1.3323     3.79  0.000048     36.8   True
+17     18      1.1192    1.3355     3.80  0.000032     36.7  False
+18     19      1.1092    1.3369     3.81  0.000016     36.7  False
+19     20      1.1022    1.3374     3.81  0.000000     36.7  False

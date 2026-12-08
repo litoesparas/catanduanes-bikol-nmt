@@ -13,7 +13,9 @@ This project packages the group's existing NLLB LoRA adapter and original data s
 - `main.py`, `static/index.html`: FastAPI translation interface and SQLite feedback.
 - `evaluate.py`: primary Southern Bikol to English baseline/adapter test comparison, latency and actual API check.
 - `audit_data.py`, `plot_loss.py`: independent split audit and plot of supplied training logs.
-- `notebooks/Appendix_C_Full_Code.ipynb`: reconstructed full code notebook, not the original training notebook.
+- `notebooks/Bikol_NMT_Phase1_2_Colab_Original.ipynb`: original Colab notebook, preserved byte-for-byte with saved training and validation outputs.
+- `notebooks/Appendix_C_Full_Code.ipynb`: supplementary reconstructed notebook for the complete application/evaluation code.
+- `results/original_notebook_review.json`: checks matching original notebook code, losses, cleaning report and validation samples to the supplied files.
 - `results/`: logs, audits, figure and any actual measured results.
 - `GroupName_Surnames_Capstone_Report.docx`: report using the instructor's Part B structure. Fill the cover and rename it to the required student/group naming pattern.
 
@@ -31,7 +33,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pytest tests -q
 ```
 
-The CPU PyTorch command is for CPU Windows. GPU machines should install the appropriate PyTorch build for their driver. `requirements-lock.txt`, when present, records the actual assembly/check environment. The historical group's package versions and hardware were not supplied.
+The CPU PyTorch command is for CPU Windows. GPU machines should install the appropriate PyTorch build for their driver. `requirements-lock.txt`, when present, records the actual assembly/check environment. The original notebook metadata names a T4 GPU and its saved output reports CUDA. It does not provide a complete historical package lock or independently verified hardware record.
 
 For a quick web preview without the ML stack, install `requirements-web.txt` and run `main.py`. The page can open, but real translation still needs the full model and ML dependencies. Optional browser QA uses Node.js, `npm install`, Microsoft Edge, and `npm run test:ui` after starting `python tests/serve_fixture.py` in another terminal. That server is explicitly a UI fixture on port8765, not the real translator. The production app uses port8000.
 
@@ -82,7 +84,13 @@ The original code's `bcl_Latn` string is **not** an NLLB language token: it maps
 
 ## Notebook and report
 
-Open `notebooks/Appendix_C_Full_Code.ipynb` in Jupyter or a compatible notebook editor from the extracted project folder. It contains the complete code and reconstructs it into a separate folder. Original training is optional and disabled. No claim is made that the historical group notebook or a fresh Colab run was reproduced.
+Use `notebooks/Bikol_NMT_Phase1_2_Colab_Original.ipynb` to inspect the group's original Phase 1/2 Colab work and saved outputs. It was copied without modification or rerunning. Its two embedded Python files match the supplied source, all 20 saved loss rows match the CSV, all 20 displayed validation samples match the supplied sample CSV, and its cleaning report matches the JSON. Cell execution counts are mixed; a fresh sequential run is not established. Original Colab stream-output metadata includes an extra property, so strict nbformat validation flags it; validation allowing those Colab properties passes. The unmodified notebook is retained as evidence.
+
+The original notebook has export output and an interactive translation cell that can reuse an in-memory model; it does not prove a fresh disk reload. It has no final held-out baseline/LoRA scores or API latency benchmark. Its `bcl_Latn` support claim remains in the original source but is contradicted by the tokenizer check documented above.
+
+Open the supplementary `notebooks/Appendix_C_Full_Code.ipynb` in Jupyter from the extracted project folder for the added application/evaluation workflow. It reconstructs complete source into a separate folder. Training is optional and disabled. Neither notebook was rerun during this review. Appendix C of the report prints the complete original code cells and the added application/evaluation source without duplicating the matching training modules.
+
+The dataset and splits are fixed at the user's instruction. No data collection, row replacement, reconciliation or retraining is planned in this package; existing counts and flags remain documented limitations.
 
 Fill the report cover, review the reflection/AI disclosure, and keep unmeasured results visibly unavailable. The report must not present unit-test output, validation samples or supplied training losses as a measured test-set comparison.
 

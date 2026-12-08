@@ -1,0 +1,101 @@
+{
+  "origin": "C:\\Users\\John\\Downloads\\Bikol_NMT_Phase1_2_Colab (1).ipynb",
+  "packaged_notebook": "notebooks/Bikol_NMT_Phase1_2_Colab_Original.ipynb",
+  "sha256": "6b7ee76e2b25c203f60cf10ffe19838c83ef78ff85f1501a81f41358abf5acb1",
+  "copied_without_modification": true,
+  "cell_count": 22,
+  "strict_nbformat_schema_valid": false,
+  "schema_valid_allowing_colab_extra_properties": true,
+  "schema_note": "Colab saved an extra metadata property on a stream output; original bytes preserved.",
+  "code_executed_during_review": false,
+  "embedded_source_matches_ignoring_trailing_whitespace": {
+    "bikol_nmt.py": true,
+    "train.py": true
+  },
+  "saved_training_loss_rows_matching_csv": 20,
+  "saved_sample_rows_matching_csv": 20,
+  "saved_cleaning_report_matches_json": true,
+  "saved_split_sizes_match": [
+    1045,
+    224,
+    223
+  ],
+  "gpu_metadata": "T4",
+  "saved_device_output": "cuda",
+  "hardware_scope": "Notebook metadata and supplied saved output; no independent hardware measurement.",
+  "execution_counts_monotonic": false,
+  "execution_counts": [
+    [
+      1,
+      21
+    ],
+    [
+      3,
+      22
+    ],
+    [
+      4,
+      23
+    ],
+    [
+      5,
+      24
+    ],
+    [
+      7,
+      25
+    ],
+    [
+      8,
+      26
+    ],
+    [
+      10,
+      27
+    ],
+    [
+      12,
+      28
+    ],
+    [
+      13,
+      29
+    ],
+    [
+      15,
+      30
+    ],
+    [
+      16,
+      12
+    ],
+    [
+      17,
+      13
+    ],
+    [
+      19,
+      14
+    ],
+    [
+      20,
+      15
+    ],
+    [
+      21,
+      38
+    ]
+  ],
+  "chronology_scope": "Mixed execution counts show a saved interactive session; a fresh sequential run was not verified.",
+  "final_held_out_baseline_lora_metrics_present": false,
+  "actual_api_latency_present": false,
+  "export_output_present": true,
+  "fresh_model_reload_proven": false,
+  "reload_scope": "Last cell may reuse an in-memory model; saved output alone does not prove a fresh disk reload.",
+  "original_notebook_false_language_claim": "Original bcl_Latn support claim is retained unchanged as source evidence; actual tokenizer check maps it to unknown ID3.",
+  "images_extracted": [
+    "original_notebook_vocabulary_lengths.png",
+    "original_notebook_training_loss.png"
+  ],
+  "dataset_and_splits_changed": false
+}
