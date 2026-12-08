@@ -1,0 +1,13 @@
+{
+  "test_kind": "Isolated UI/API fixture, not a model translation or confirmed model error.",
+  "feedback_test_count": 2,
+  "example": {
+    "source_text": "Kumusta ka?",
+    "output": "UI TEST ONLY: this text checks the copy and feedback controls.",
+    "source_lang": "bcl_South",
+    "target_lang": "eng_Latn",
+    "category": "other",
+    "comment": "UI fixture test only; no real model output was evaluated.",
+    "timestamp": "2026-12-08T14:36:58.436933+00:00"
+  }
+}

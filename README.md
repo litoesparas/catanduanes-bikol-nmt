@@ -33,6 +33,8 @@ py -3.12 -m venv .venv
 
 The CPU PyTorch command is for CPU Windows. GPU machines should install the appropriate PyTorch build for their driver. `requirements-lock.txt`, when present, records the actual assembly/check environment. The historical group's package versions and hardware were not supplied.
 
+For a quick web preview without the ML stack, install `requirements-web.txt` and run `main.py`. The page can open, but real translation still needs the full model and ML dependencies. Optional browser QA uses Node.js, `npm install`, Microsoft Edge, and `npm run test:ui` after starting `python tests/serve_fixture.py` in another terminal. That server is explicitly a UI fixture on port8765, not the real translator. The production app uses port8000.
+
 ## Download and verify the base model
 
 The LoRA adapter is approximately 9.46 MB and is not a complete standalone model. The matching public NLLB base weights are approximately 2.46 GB. A slow download does not mean the adapter is being retrained.
@@ -89,7 +91,7 @@ Fill the report cover, review the reflection/AI disclosure, and keep unmeasured 
 1. Create a GitHub/GitLab repository on your account. Use a visibility/access setting your instructor can open.
 2. Upload the project contents, including subfolders. Do not upload `.venv/`, `runtime/`, API keys or passwords.
 3. Confirm corpus/model redistribution permission. The NLLB base has its own CC-BY-NC-4.0 terms; retain attribution. No full base weights are bundled here.
-4. Upload the adapter archive as a repository release if required and insert the actual release/repository URLs in the report.
+4. Upload the adapter files (or create a ZIP of `adapter/`) as a repository release if required and insert the actual release/repository URLs in the report.
 5. Test the repository link in a private browser window. Fill names/IDs/section/instructor/date and rename the report as instructed.
 6. Upload the report to the LMS, paste the repository link and save the confirmation screenshot.
 

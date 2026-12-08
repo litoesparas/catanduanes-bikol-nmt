@@ -4,5 +4,6 @@ __pycache__/
 runtime/
 *.pyc
 .env
+node_modules/
 base_model/
 *.partial

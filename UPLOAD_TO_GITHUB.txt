@@ -9,7 +9,7 @@ REPOSITORY AND LMS UPLOAD — DO AFTER REVIEWING SUBMISSION_STATUS.txt
    git remote add origin YOUR_ACTUAL_REPOSITORY_URL
    git push -u origin main
    Do not replace YOUR_ACTUAL_REPOSITORY_URL with a made-up link in the report.
-6. Upload the supplied adapter ZIP as a repository release if the instructor requires a release link.
+6. Upload the adapter files (or create a ZIP of adapter/) as a repository release if the instructor requires a release link.
 7. Fill the real repository/release URLs and cover fields in the report. Rename it to:
    GroupName_Surname1_Surname2_Capstone_Report.docx
    Put members' surnames in alphabetical order, following the instructor's pattern.

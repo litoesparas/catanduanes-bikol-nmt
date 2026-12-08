@@ -4,7 +4,7 @@ const fs=require('node:fs/promises');const path=require('node:path');
 (async()=>{
  const root=path.resolve(__dirname,'..');const output=path.join(root,'results/figures');await fs.mkdir(output,{recursive:true});
  const browser=await chromium.launch({channel:process.env.BIKOL_TEST_BROWSER||'msedge',headless:true});
- const context=await browser.newContext({viewport:{width:1280,height:930},permissions:['clipboard-read','clipboard-write']});
+ const context=await browser.newContext({viewport:{width:900,height:930},permissions:['clipboard-read','clipboard-write']});
  const page=await context.newPage();let originalClipboard=null;
  try{
   await page.goto('http://127.0.0.1:8765');

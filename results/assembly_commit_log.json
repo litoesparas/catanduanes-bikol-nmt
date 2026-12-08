@@ -1,0 +1,14 @@
+[
+  {
+    "sha": "bfb26753cdc43e72da91dbf90d48a8292d3e0213",
+    "date": "2026-12-08",
+    "message": "Preserve supplied group corpus, splits, adapter and training evidence",
+    "files": "26 files; full paths in assembly_git_log.txt"
+  },
+  {
+    "sha": "748bd4960dad5b7248acd863e9f89826ac10e270",
+    "date": "2026-12-08",
+    "message": "Add application, reproducible checks, reconstructed notebook and report draft",
+    "files": "28 files; full paths in assembly_git_log.txt"
+  }
+]
