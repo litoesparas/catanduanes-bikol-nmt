@@ -12,10 +12,11 @@ Completed
 - Original Colab notebook preserved unchanged; supplementary code notebook updated.
 - Report updated with measured evidence and required AI disclosure.
 
-Before uploading
+Before LMS submission
 1. Fill the report's cover fields, retained blank by prior request, and rename it as required.
-2. Insert/check the actual repository and adapter-release URLs if not already filled.
-3. Upload these updated files to the repository; an earlier uploaded package will lack the new results.
+2. Repository uploaded and linked in the report: https://github.com/litoesparas/catanduanes-bikol-nmt
+   Adapter files are in adapter/ in this private repository. A separate release has not been created.
+3. Commit and push any later cover edits so the repository and submitted report match.
 4. Review the reflection, AI disclosure and error annotations against your group's experience.
 5. Check instructor access, upload the report to the LMS, paste the repository link and keep confirmation.
 

@@ -1,6 +1,6 @@
 {
   "stage": "Measured evaluation package; cover fields retained blank by user request",
-  "verified_at_utc": "2026-12-08T16:40:55.255256+00:00",
+  "verified_at_utc": "2026-12-08T17:22:44.174198+00:00",
   "original_artifacts_sha256_pass": 23,
   "test_rows_per_condition": 223,
   "metrics_conditions": [
@@ -37,12 +37,12 @@
     "tests/check_live_api.py"
   ],
   "report_prose_words": 2441,
-  "report_sha256": "c41b40cd5bc94cdf4bec560ca385a7b2f485bb656b4e33cea02213f747d02ff7",
+  "report_sha256": "6b565986222485479115b3af660866b82355090c4ea62b3474c5fe50f86e4749",
   "appendix_c_code_lines_exact_match": 1317,
   "metric_scores_independently_recomputed_pass": true,
   "appendix_a_rows_exact_match": 40,
   "report_pages_reviewed": 44,
-  "layout_review": "Changed pages inspected; unchanged code pages matched previously inspected rendered page bodies pixel-for-pixel.",
+  "layout_review": "Repository link changes on pages 6, 12 and 13 visually inspected. Remaining 41 pages matched previously inspected rendered pages pixel-for-pixel.",
   "cover_fields": "Blank by user request",
   "fresh_colab_clone_test_performed": false,
   "scope": "Artifact integrity and recorded checks. Does not claim an original multi-week Git history or independently validated source permissions."

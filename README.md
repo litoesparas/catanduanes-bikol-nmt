@@ -92,18 +92,24 @@ Open the supplementary `notebooks/Appendix_C_Full_Code.ipynb` in Jupyter from th
 
 The dataset and splits are fixed at the user's instruction. No data collection, row replacement, reconciliation or retraining is planned in this package; existing counts and flags remain documented limitations.
 
-Fill the report cover and actual repository link, then review the reflection and AI-assisted error annotations. The report separates the new held-out results from the original validation sample diagnostic and from UI fixture tests.
+Fill the report cover, then review the reflection and AI-assisted error annotations. The verified repository link is included in the report. The report separates the new held-out results from the original validation sample diagnostic and from UI fixture tests.
 
 ## Repository and LMS submission
 
-1. Open your existing GitHub/GitLab repository. Check that your instructor can open it.
-2. Upload the project contents, including subfolders. Do not upload `.venv/`, `runtime/`, API keys or passwords.
+1. Open the private repository linked below. Grant the instructor access and check that they can open it.
+2. The project contents have been uploaded through SSH. Commit and push any later cover edits. Do not upload `.venv/`, `runtime/`, API keys or passwords.
 3. Confirm corpus/model redistribution permission. The NLLB base has its own CC-BY-NC-4.0 terms; retain attribution. No full base weights are bundled here.
 4. Upload the adapter files (or create a ZIP of `adapter/`) as a repository release if required and insert the actual release/repository URLs in the report.
-5. Test the repository link in a private browser window. Fill names/IDs/section/instructor/date and rename the report as instructed.
+5. Verify access while signed in to the instructor’s invited GitHub account. Fill names/IDs/section/instructor/date and rename the report as instructed.
 6. Upload the report to the LMS, paste the repository link and save the confirmation screenshot.
 
 The local assembly history, if included, records only actual current assembly work. It does not replace or fabricate the group's earlier weekly commits.
+
+## Repository
+
+[https://github.com/litoesparas/catanduanes-bikol-nmt](https://github.com/litoesparas/catanduanes-bikol-nmt)
+
+The repository is private. The instructor must be granted access before submission. Code, notebooks, datasets, evaluation results and adapter files are included. Adapter files: [https://github.com/litoesparas/catanduanes-bikol-nmt/tree/main/adapter](https://github.com/litoesparas/catanduanes-bikol-nmt/tree/main/adapter). No separate adapter release has been created.
 
 ## Sources
 
