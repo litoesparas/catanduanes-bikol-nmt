@@ -37,15 +37,17 @@
     "tests/check_live_api.py"
   ],
   "report_prose_words": 2172,
-  "report_sha256": "33c654bc6e9b3b581db7b6aafb4f025f01a20e197f2eb86b45a7d4969ea77d3b",
+  "report_sha256": "dd83ae55711e22e27ab73d9cdb923e4d6d43d92432c711a2186a502d016e738a",
   "appendix_c_code_lines_exact_match": 1317,
   "metric_scores_independently_recomputed_pass": true,
   "appendix_a_rows_exact_match": 40,
   "report_pages_reviewed": 44,
-  "layout_review": "All changed pages inspected; unchanged appendix pages exactly match previously reviewed pixels.",
+  "layout_review": "All final Microsoft Word export pages visually inspected.",
   "cover_fields": "Group 4 names and supplied IDs, BSCS 4D, John Gregory Bola, December 9, 2026; James and Benson IDs blank",
   "fresh_colab_clone_test_performed": false,
   "scope": "Artifact integrity and recorded checks. Does not claim an original multi-week Git history or independently validated source permissions.",
   "report_file": "Group4_Gepiga_Rima_Sandagon_Sarmiento_Capstone_Report.docx",
-  "report_updated_utc": "2026-12-09T02:40:59.362891+00:00"
+  "report_updated_utc": "2026-12-09T02:40:59.362891+00:00",
+  "saved_by": "Microsoft Office Word 16.0",
+  "created_in_new_blank_Word_document": true
 }

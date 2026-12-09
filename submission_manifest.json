@@ -1,5 +1,5 @@
 {
-  "package": "Group 4 Catanduanes Bikol NMT",
+  "package": "Capstone_Evaluated_2026_12_09",
   "files": [
     {
       "path": ".gitattributes",
@@ -138,8 +138,8 @@
     },
     {
       "path": "Group4_Gepiga_Rima_Sandagon_Sarmiento_Capstone_Report.docx",
-      "bytes": 254431,
-      "sha256": "33c654bc6e9b3b581db7b6aafb4f025f01a20e197f2eb86b45a7d4969ea77d3b"
+      "bytes": 269250,
+      "sha256": "dd83ae55711e22e27ab73d9cdb923e4d6d43d92432c711a2186a502d016e738a"
     },
     {
       "path": "main.py",
@@ -318,8 +318,8 @@
     },
     {
       "path": "results/package_verification.json",
-      "bytes": 2157,
-      "sha256": "c0c943863d0c351d1091e2075ec149dcd1a11381c444d282a7e21c1c096477c2"
+      "bytes": 2211,
+      "sha256": "8e26e514352bd1dc6dbbc94ea3c789c2cf414ca5d00d375eebedd75f10a1bf7d"
     },
     {
       "path": "results/provided_sample_diagnostic.csv",
@@ -328,8 +328,8 @@
     },
     {
       "path": "results/report_verification.json",
-      "bytes": 1242,
-      "sha256": "5f54e3314c35ad54bf04abc1684775548bda77185c0e0989158b4aaa50792db7"
+      "bytes": 1652,
+      "sha256": "6d6cfbc994f332e083db95c41fa2f917ed75f6cc0abbeb98aee342617d3ed6ab"
     },
     {
       "path": "results/sample_translations_val.csv",

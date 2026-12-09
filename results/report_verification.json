@@ -1,7 +1,7 @@
 {
   "status": "PASS",
   "report": "Group4_Gepiga_Rima_Sandagon_Sarmiento_Capstone_Report.docx",
-  "report_sha256": "33c654bc6e9b3b581db7b6aafb4f025f01a20e197f2eb86b45a7d4969ea77d3b",
+  "report_sha256": "dd83ae55711e22e27ab73d9cdb923e4d6d43d92432c711a2186a502d016e738a",
   "main_text_words": 2172,
   "required_range": [
     2000,
@@ -37,7 +37,32 @@
     43,
     44
   ],
-  "remaining_pages_identical_to_prior_review": [
+  "source_artifact_hashes_unchanged": 23,
+  "appendix_A_rows": 40,
+  "appendix_C_code_paragraphs": 1317,
+  "missing_student_IDs": [
+    "James S. Gepiga",
+    "Benson Rima"
+  ],
+  "repository_visibility": "private",
+  "fresh_Colab_run_performed": false,
+  "every_page_visually_reviewed": true,
+  "pages_reviewed_after_wording_update": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
     16,
     17,
     18,
@@ -64,15 +89,14 @@
     39,
     40,
     41,
-    42
+    42,
+    43,
+    44
   ],
-  "source_artifact_hashes_unchanged": 23,
-  "appendix_A_rows": 40,
-  "appendix_C_code_paragraphs": 1317,
-  "missing_student_IDs": [
-    "James S. Gepiga",
-    "Benson Rima"
-  ],
-  "repository_visibility": "private",
-  "fresh_Colab_run_performed": false
+  "saved_by": "Microsoft Office Word 16.0",
+  "created_in_new_blank_Word_document": true,
+  "paragraph_and_table_text_preserved": true,
+  "images_preserved": true,
+  "main_font": "Times New Roman",
+  "main_font_size_pt": 12
 }
