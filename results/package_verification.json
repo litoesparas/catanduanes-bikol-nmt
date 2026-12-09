@@ -1,5 +1,5 @@
 {
-  "stage": "Measured evaluation package; cover fields retained blank by user request",
+  "stage": "Group 4 report formatted; two student IDs remain blank",
   "verified_at_utc": "2026-12-08T17:22:44.174198+00:00",
   "original_artifacts_sha256_pass": 23,
   "test_rows_per_condition": 223,
@@ -36,14 +36,16 @@
     "tests/check_live_ui.cjs",
     "tests/check_live_api.py"
   ],
-  "report_prose_words": 2441,
-  "report_sha256": "6b565986222485479115b3af660866b82355090c4ea62b3474c5fe50f86e4749",
+  "report_prose_words": 2172,
+  "report_sha256": "33c654bc6e9b3b581db7b6aafb4f025f01a20e197f2eb86b45a7d4969ea77d3b",
   "appendix_c_code_lines_exact_match": 1317,
   "metric_scores_independently_recomputed_pass": true,
   "appendix_a_rows_exact_match": 40,
   "report_pages_reviewed": 44,
-  "layout_review": "Repository link changes on pages 6, 12 and 13 visually inspected. Remaining 41 pages matched previously inspected rendered pages pixel-for-pixel.",
-  "cover_fields": "Blank by user request",
+  "layout_review": "All changed pages inspected; unchanged appendix pages exactly match previously reviewed pixels.",
+  "cover_fields": "Group 4 names and supplied IDs, BSCS 4D, John Gregory Bola, December 9, 2026; James and Benson IDs blank",
   "fresh_colab_clone_test_performed": false,
-  "scope": "Artifact integrity and recorded checks. Does not claim an original multi-week Git history or independently validated source permissions."
+  "scope": "Artifact integrity and recorded checks. Does not claim an original multi-week Git history or independently validated source permissions.",
+  "report_file": "Group4_Gepiga_Rima_Sandagon_Sarmiento_Capstone_Report.docx",
+  "report_updated_utc": "2026-12-09T02:40:59.362891+00:00"
 }

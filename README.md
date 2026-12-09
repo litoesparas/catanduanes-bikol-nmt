@@ -2,7 +2,7 @@
 
 Catanduanes Bikol translation between English and the Southern and Northern dialects, using an NLLB LoRA adapter. The project includes the original training notebook, a local web interface, an API, feedback storage and evaluation scripts. The existing dataset, splits and adapter are retained.
 
-**Current status:** real baseline/LoRA evaluation, CPU latency, adapter reload and API results are recorded in `results/`. Browser-control evidence is a separately labelled UI fixture test. AI-assisted error annotations are included. Cover fields remain blank at the user's request. See `SUBMISSION_STATUS.txt` before uploading.
+**Current status:** real baseline/LoRA evaluation, CPU latency, adapter reload and API results are recorded in `results/`. Browser-control evidence is a separately labelled UI fixture test. AI-assisted error annotations are included. The Group 4 cover is filled; James S. Gepiga's and Benson Rima's student IDs remain blank. See `SUBMISSION_STATUS.txt` before uploading.
 
 ## Contents
 
@@ -17,7 +17,7 @@ Catanduanes Bikol translation between English and the Southern and Northern dial
 - `notebooks/Appendix_C_Full_Code.ipynb`: supplementary reconstructed notebook for the complete application/evaluation code.
 - `results/original_notebook_review.json`: checks matching original notebook code, losses, cleaning report and validation samples to the supplied files.
 - `results/`: logs, audits, figure and any actual measured results.
-- `GroupName_Surnames_Capstone_Report.docx`: report using the instructor's Part B structure. Fill the cover and rename it to the required student/group naming pattern.
+- `Group4_Gepiga_Rima_Sandagon_Sarmiento_Capstone_Report.docx`: Group 4 report using the instructor's Part B structure. Add the two remaining student IDs before submission.
 
 ## Windows setup
 
@@ -92,7 +92,7 @@ Open the supplementary `notebooks/Appendix_C_Full_Code.ipynb` in Jupyter from th
 
 The dataset and splits are fixed at the user's instruction. No data collection, row replacement, reconciliation or retraining is planned in this package; existing counts and flags remain documented limitations.
 
-Fill the report cover, then review the reflection and AI-assisted error annotations. The verified repository link is included in the report. The report separates the new held-out results from the original validation sample diagnostic and from UI fixture tests.
+Add the two missing student IDs, then review the reflection and AI-assisted error annotations. The verified repository link is included in the report. The report separates the new held-out results from the original validation sample diagnostic and from UI fixture tests.
 
 ## Repository and LMS submission
 
@@ -100,7 +100,7 @@ Fill the report cover, then review the reflection and AI-assisted error annotati
 2. The project contents have been uploaded through SSH. Commit and push any later cover edits. Do not upload `.venv/`, `runtime/`, API keys or passwords.
 3. Confirm corpus/model redistribution permission. The NLLB base has its own CC-BY-NC-4.0 terms; retain attribution. No full base weights are bundled here.
 4. Upload the adapter files (or create a ZIP of `adapter/`) as a repository release if required and insert the actual release/repository URLs in the report.
-5. Verify access while signed in to the instructor’s invited GitHub account. Fill names/IDs/section/instructor/date and rename the report as instructed.
+5. Verify access while signed in to the instructor’s invited GitHub account. The report has the Group 4 names, course, section, instructor and date. Add the two missing student IDs.
 6. Upload the report to the LMS, paste the repository link and save the confirmation screenshot.
 
 The local assembly history, if included, records only actual current assembly work. It does not replace or fabricate the group's earlier weekly commits.

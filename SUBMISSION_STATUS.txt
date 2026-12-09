@@ -13,7 +13,7 @@ Completed
 - Report updated with measured evidence and required AI disclosure.
 
 Before LMS submission
-1. Fill the report's cover fields, retained blank by prior request, and rename it as required.
+1. Group 4 report: Group4_Gepiga_Rima_Sandagon_Sarmiento_Capstone_Report.docx. Add James S. Gepiga's and Benson Rima's missing student IDs.
 2. Repository uploaded and linked in the report: https://github.com/litoesparas/catanduanes-bikol-nmt
    Adapter files are in adapter/ in this private repository. A separate release has not been created.
 3. Commit and push any later cover edits so the repository and submitted report match.

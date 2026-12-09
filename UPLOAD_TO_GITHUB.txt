@@ -5,9 +5,9 @@ UPDATE YOUR EXISTING REPOSITORY AND SUBMIT THE REPORT
    Preserve the repository's existing history. Do not force-push unrelated local assembly history over it.
 3. Do not upload runtime/, .venv/, node_modules/, .git/, temporary Word lock files, credentials or the full base weights.
 4. Keep or update the adapter release/link as required. The adapter files are in adapter/.
-5. In the report, fill your cover details and actual repository/release URLs. Those fields are still blank.
+5. The Group 4 cover is filled. Add James S. Gepiga's and Benson Rima's student IDs; repository links are included.
 6. Review the AI-assisted error annotations and reflection. CPU latency did not meet 300 ms.
-7. Rename the report to GroupName_Surname1_Surname2_Capstone_Report.docx, with member surnames in alphabetical order.
+7. The correctly named report is Group4_Gepiga_Rima_Sandagon_Sarmiento_Capstone_Report.docx.
 8. Open the repository link in a private browser window to check instructor access.
 9. Upload the Word report or PDF to the LMS and paste the repository link in its submission box.
 10. Save the submission confirmation screenshot.
